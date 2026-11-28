@@ -1,19 +1,7 @@
 {
  "month": "2026-11",
- "used": 110,
+ "used": 112,
  "log": [
-  {
-   "t": "2026-11-21T09:57:27.058Z",
-   "path": "/odds-by-tournaments",
-   "status": 200,
-   "hdr": {}
-  },
-  {
-   "t": "2026-11-21T15:34:44.746Z",
-   "path": "/odds-by-tournaments",
-   "status": 200,
-   "hdr": {}
-  },
   {
    "t": "2026-11-21T15:34:46.715Z",
    "path": "/odds-by-tournaments",
@@ -361,13 +349,25 @@
    "path": "/odds-by-tournaments",
    "status": 200,
    "hdr": {}
+  },
+  {
+   "t": "2026-11-28T22:46:06.597Z",
+   "path": "/odds-by-tournaments",
+   "status": 200,
+   "hdr": {}
+  },
+  {
+   "t": "2026-11-28T22:46:08.630Z",
+   "path": "/odds-by-tournaments",
+   "status": 200,
+   "hdr": {}
   }
  ],
  "lastFetch": {
-  "at": "2026-11-28T16:21:55.836Z",
+  "at": "2026-11-28T22:46:04.686Z",
   "kind": "evening",
-  "fixtures": 152,
-  "updated": 12,
+  "fixtures": 117,
+  "updated": 2,
   "unmatched": [],
   "noTournament": []
  },
@@ -381,6 +381,6 @@
   "2026-11-25": 8,
   "2026-11-26": 7,
   "2026-11-27": 15,
-  "2026-11-28": 7
+  "2026-11-28": 9
  }
 }
