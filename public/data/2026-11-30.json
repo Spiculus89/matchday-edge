@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T17:18:38.176Z",
+  "updated": "2026-11-30T17:20:24.839Z",
   "updateNote": "Morning update: 11 games (Serie A, La Liga, Super Lig incl. Besiktas-Galatasaray, Ekstraklasa, Liga Portugal, plus Odense-Nordsjaelland, Lillestrom-HamKam and Craiova-Dinamo added at the user's request). Rotowire predicted XIs and absences for Lecce-Atalanta, Cagliari-Milan and Espanyol-Getafe; no Premier League or European games today. Other lineups pending.",
   "matches": [
     {
@@ -2084,7 +2084,7 @@
         "name": "FC Nordsjaelland",
         "short": "Nordsjaelland"
       },
-      "context": "Not priced yet: added at the user’s request after the morning odds fetch; the 18:15 Warsaw odds run prices this league, so until then these are fair numbers only, don't bet from them. Odense score 1.25 and concede 1.4 per game over their last 20 league games, Nordsjaelland 1.85 and 1.1 (football-data.co.uk results; it has no corners or cards for this league). No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off.",
+      "context": "Odense score 1.25 and concede 1.4 per game over their last 20 league games, Nordsjaelland 1.85 and 1.1 (football-data.co.uk results; it has no corners or cards for this league). Confirmed XIs from ESPN. Pinnacle prices from 30 Nov 17:18 UTC.",
       "news": [],
       "lineups": {
         "status": "confirmed",
@@ -2671,14 +2671,14 @@
       "competition": "Eliteserien (Norway)",
       "kickoff": "2026-11-30T18:00:00.000Z",
       "home": {
-        "name": "Lillestrom SK",
+        "name": "Lillestroem SK",
         "short": "Lillestrom"
       },
       "away": {
         "name": "HamKam",
         "short": "HamKam"
       },
-      "context": "Not priced yet: added at the user’s request after the morning odds fetch; the 18:15 Warsaw odds run prices this league, so until then these are fair numbers only, don't bet from them. Lillestrom score 1.4 and concede 1.55 per game over their last 20 league games, HamKam 1.3 and 2.05 (football-data.co.uk results; it has no corners or cards for this league). No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off.",
+      "context": "Lillestrom score 1.4 and concede 1.55 per game over their last 20 league games, HamKam 1.3 and 2.05 (football-data.co.uk results; it has no corners or cards for this league). No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off. Pinnacle prices from 30 Nov 17:18 UTC.",
       "news": [],
       "lineups": {
         "status": "pending",
@@ -2690,6 +2690,10 @@
         }
       },
       "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-11-30 17:18 UTC",
+          "url": "https://oddspapi.io/"
+        },
         {
           "title": "football-data.co.uk results and match stats (Lillestrom, HamKam: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
@@ -2716,6 +2720,102 @@
           "gf": 1.24,
           "ga": 2.18
         }
+      },
+      "odds": {
+        "h": 1.74,
+        "d": 4.5,
+        "a": 4.33,
+        "ou": {
+          "0.5": [
+            1.032,
+            19.69
+          ],
+          "1.5": [
+            1.177,
+            5.31
+          ],
+          "2.5": [
+            1.555,
+            2.56
+          ],
+          "3.5": [
+            2.43,
+            1.606
+          ],
+          "4.5": [
+            4.18,
+            1.251
+          ]
+        },
+        "btts": [
+          1.595,
+          2.46
+        ],
+        "ah": [
+          {
+            "line": -1.5,
+            "home": 2.94,
+            "away": 1.44
+          },
+          {
+            "line": -1,
+            "home": 2.27,
+            "away": 1.699
+          },
+          {
+            "line": -0.5,
+            "home": 1.729,
+            "away": 2.22
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.549,
+            2.37
+          ],
+          "10.5": [
+            1.925,
+            1.884
+          ],
+          "11.5": [
+            2.4,
+            1.534
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-11-30 17:18 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 1.81,
+          "d": 3.96,
+          "a": 4.1,
+          "ou": {
+            "1.5": [
+              1.13,
+              5.4
+            ],
+            "2.5": [
+              1.48,
+              2.53
+            ],
+            "3.5": [
+              2.26,
+              1.59
+            ],
+            "4.5": [
+              3.93,
+              1.22
+            ],
+            "5.5": [
+              7.65,
+              1.06
+            ]
+          },
+          "btts": [
+            1.5,
+            2.5
+          ],
+          "text": "1X2 1.81/3.96/4.1, O/U 2.5 1.48/2.53"
+        }
       }
     },
     {
@@ -2730,7 +2830,7 @@
         "name": "FC Dinamo Bucuresti 1948",
         "short": "Dinamo Bucuresti"
       },
-      "context": "Not priced yet: added at the user’s request after the morning odds fetch; the 18:15 Warsaw odds run prices this league, so until then these are fair numbers only, don't bet from them. No form source found (football-data.co.uk has no Romanian league), so the model works from the prices alone. No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off.",
+      "context": "No form source found (football-data.co.uk has no Romanian league), so the model works from the prices alone. No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off. Pinnacle prices from 30 Nov 17:18 UTC.",
       "news": [],
       "lineups": {
         "status": "pending",
