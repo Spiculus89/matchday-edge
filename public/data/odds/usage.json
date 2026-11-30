@@ -1,19 +1,7 @@
 {
  "month": "2026-11",
- "used": 120,
+ "used": 122,
  "log": [
-  {
-   "t": "2026-11-22T22:27:03.781Z",
-   "path": "/odds-by-tournaments",
-   "status": 200,
-   "hdr": {}
-  },
-  {
-   "t": "2026-11-22T22:27:05.945Z",
-   "path": "/odds-by-tournaments",
-   "status": 200,
-   "hdr": {}
-  },
   {
    "t": "2026-11-22T22:27:07.554Z",
    "path": "/odds-by-tournaments",
@@ -361,16 +349,26 @@
    "path": "/odds-by-tournaments",
    "status": 200,
    "hdr": {}
+  },
+  {
+   "t": "2026-11-30T20:29:08.911Z",
+   "path": "/odds-by-tournaments",
+   "status": 200,
+   "hdr": {}
+  },
+  {
+   "t": "2026-11-30T20:29:10.749Z",
+   "path": "/odds-by-tournaments",
+   "status": 200,
+   "hdr": {}
   }
  ],
  "lastFetch": {
-  "at": "2026-11-30T17:18:55.598Z",
+  "at": "2026-11-30T20:29:07.195Z",
   "kind": "evening",
-  "fixtures": 119,
-  "updated": 9,
-  "unmatched": [
-   "football:lil-ham"
-  ],
+  "fixtures": 128,
+  "updated": 1,
+  "unmatched": [],
   "noTournament": []
  },
  "daily": {
@@ -385,6 +383,6 @@
   "2026-11-27": 15,
   "2026-11-28": 9,
   "2026-11-29": 5,
-  "2026-11-30": 3
+  "2026-11-30": 5
  }
 }
