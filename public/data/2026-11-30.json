@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T08:52:13.553Z",
-  "updateNote": "Morning update: 8 games (Serie A, La Liga, Super Lig incl. Besiktas-Galatasaray, Ekstraklasa, Liga Portugal). Rotowire predicted XIs and absences for Lecce-Atalanta, Cagliari-Milan and Espanyol-Getafe; no Premier League or European games today. Other lineups pending.",
+  "updated": "2026-11-30T16:32:17.459Z",
+  "updateNote": "Morning update: 11 games (Serie A, La Liga, Super Lig incl. Besiktas-Galatasaray, Ekstraklasa, Liga Portugal, plus Odense-Nordsjaelland, Lillestrom-HamKam and Craiova-Dinamo added at the user's request). Rotowire predicted XIs and absences for Lecce-Atalanta, Cagliari-Milan and Espanyol-Getafe; no Premier League or European games today. Other lineups pending.",
   "matches": [
     {
       "id": "goz-tra",
@@ -2072,6 +2072,135 @@
           "ga": 1.6
         }
       }
+    },
+    {
+      "id": "ode-nor",
+      "competition": "Superliga (Denmark)",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "home": {
+        "name": "Odense Boldklub",
+        "short": "Odense"
+      },
+      "away": {
+        "name": "FC Nordsjaelland",
+        "short": "Nordsjaelland"
+      },
+      "context": "Not priced yet: added at the user’s request after the morning odds fetch; the 18:15 Warsaw odds run prices this league, so until then these are fair numbers only, don't bet from them. Odense score 1.25 and concede 1.4 per game over their last 20 league games, Nordsjaelland 1.85 and 1.1 (football-data.co.uk results; it has no corners or cards for this league). No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Odense, Nordsjaelland: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.25,
+          "ga": 1.4,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.85,
+          "ga": 1.1,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.2,
+          "ga": 1.33
+        },
+        "away": {
+          "gf": 2.07,
+          "ga": 1.2
+        }
+      }
+    },
+    {
+      "id": "lil-ham",
+      "competition": "Eliteserien (Norway)",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "home": {
+        "name": "Lillestrom SK",
+        "short": "Lillestrom"
+      },
+      "away": {
+        "name": "HamKam",
+        "short": "HamKam"
+      },
+      "context": "Not priced yet: added at the user’s request after the morning odds fetch; the 18:15 Warsaw odds run prices this league, so until then these are fair numbers only, don't bet from them. Lillestrom score 1.4 and concede 1.55 per game over their last 20 league games, HamKam 1.3 and 2.05 (football-data.co.uk results; it has no corners or cards for this league). No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Lillestrom, HamKam: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.4,
+          "ga": 1.55,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.3,
+          "ga": 2.05,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.5,
+          "ga": 1.5
+        },
+        "away": {
+          "gf": 1.24,
+          "ga": 2.18
+        }
+      }
+    },
+    {
+      "id": "cra-din",
+      "competition": "Superliga (Romania)",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "home": {
+        "name": "CS Universitatea Craiova",
+        "short": "Univ. Craiova"
+      },
+      "away": {
+        "name": "FC Dinamo Bucuresti 1948",
+        "short": "Dinamo Bucuresti"
+      },
+      "context": "Not priced yet: added at the user’s request after the morning odds fetch; the 18:15 Warsaw odds run prices this league, so until then these are fair numbers only, don't bet from them. No form source found (football-data.co.uk has no Romanian league), so the model works from the prices alone. No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": []
     },
     {
       "id": "cag-mil",
