@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T17:20:24.839Z",
+  "updated": "2026-11-30T17:23:02.378Z",
   "updateNote": "Morning update: 11 games (Serie A, La Liga, Super Lig incl. Besiktas-Galatasaray, Ekstraklasa, Liga Portugal, plus Odense-Nordsjaelland, Lillestrom-HamKam and Craiova-Dinamo added at the user's request). Rotowire predicted XIs and absences for Lecce-Atalanta, Cagliari-Milan and Espanyol-Getafe; no Premier League or European games today. Other lineups pending.",
   "matches": [
     {
@@ -651,7 +651,7 @@
         "name": "Atalanta BC",
         "short": "Atalanta"
       },
-      "context": "Rotowire's predicted XIs. Lecce are without Ivan Ilic, Mohamed Kaba, S. Pierotti; Atalanta miss M. Carnesecchi, Isak Hien, O. Kossounou, G. Raspadori. Lecce score 0.95 and concede 1.75 per game over their last 20 league games, Atalanta 1.55 and 1.65. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 29 Nov 23:06 UTC.",
+      "context": "Rotowire's predicted XIs. Lecce are without Ivan Ilic, Mohamed Kaba, S. Pierotti; Atalanta miss M. Carnesecchi, Isak Hien, O. Kossounou, G. Raspadori. Lecce score 0.95 and concede 1.75 per game over their last 20 league games, Atalanta 1.55 and 1.65. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 30 Nov 17:18 UTC.",
       "odds": {
         "h": 4.49,
         "d": 4.17,
@@ -1326,7 +1326,7 @@
         "name": "Galatasaray Istanbul",
         "short": "Galatasaray"
       },
-      "context": "Besiktas score 1.95 and concede 1.2 per game over their last 20 league games, Galatasaray 2.2 and 1.4. No team news dated for this game turned up this morning (searches returned older previews), so lineups are pending; the Lineups Action fills ESPN's confirmed XIs before kick-off and the automatic player list already leaves out players ESPN lists as injured. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 29 Nov 23:06 UTC.",
+      "context": "Besiktas score 1.95 and concede 1.2 per game over their last 20 league games, Galatasaray 2.2 and 1.4. No team news dated for this game turned up this morning (searches returned older previews), so lineups are pending; the Lineups Action fills ESPN's confirmed XIs before kick-off and the automatic player list already leaves out players ESPN lists as injured. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 30 Nov 17:18 UTC.",
       "odds": {
         "h": 2.12,
         "d": 3.72,
@@ -1937,7 +1937,7 @@
         "name": "KS Cracovia Krakow",
         "short": "Cracovia"
       },
-      "context": "Korona score 0.9 and concede 1.4 per game over their last 20 league games, Cracovia 1.2 and 1.45. No team news dated for this game turned up this morning (searches returned older previews), so lineups are pending; the Lineups Action fills ESPN's confirmed XIs before kick-off. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 29 Nov 23:06 UTC.",
+      "context": "Korona score 0.9 and concede 1.4 per game over their last 20 league games, Cracovia 1.2 and 1.45. Confirmed XIs from the clubs (via transfery.info). Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 30 Nov 17:18 UTC.",
       "odds": {
         "h": 2.2,
         "d": 3.57,
@@ -2031,12 +2031,37 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
+        "source": "Official XIs via transfery.info (30 Nov, 17:56 CET)",
         "home": {
-          "xi": []
+          "xi": [
+            "Dziekoński",
+            "Barczak",
+            "Rubezić",
+            "Mosór",
+            "Pięczek",
+            "Mena",
+            "Hellebrand",
+            "Remacle",
+            "Nono",
+            "Błanik",
+            "Bąk"
+          ]
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Madejski",
+            "Kakabadze",
+            "Perković",
+            "Traore",
+            "Burlet",
+            "Piła",
+            "Selan",
+            "Knap",
+            "Berte",
+            "Hasić",
+            "Nordas"
+          ]
         }
       },
       "sources": [
@@ -2047,6 +2072,10 @@
         {
           "title": "football-data.co.uk results and match stats (Korona Kielce, Cracovia: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "transfery.info: official Korona Kielce v Cracovia lineups (30 Nov)",
+          "url": "https://transfery.info/aktualnosci/oto-wybrancy-roberta-kolendowicza-i-aleksandara-vukovicia-ekstraklasa-sklady-na-korona-kielce-cracovia-oficjalnie/287905"
         }
       ],
       "form20": {
@@ -2678,7 +2707,7 @@
         "name": "HamKam",
         "short": "HamKam"
       },
-      "context": "Lillestrom score 1.4 and concede 1.55 per game over their last 20 league games, HamKam 1.3 and 2.05 (football-data.co.uk results; it has no corners or cards for this league). No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off. Pinnacle prices from 30 Nov 17:18 UTC.",
+      "context": "Lillestrom score 1.4 and concede 1.55 per game over their last 20 league games, HamKam 1.3 and 2.05 (football-data.co.uk results; it has no corners or cards for this league). No team news checked; lineups pending (ESPN doesn’t list this game and no confirmed XIs were found). Pinnacle prices from 30 Nov 17:18 UTC.",
       "news": [],
       "lineups": {
         "status": "pending",
@@ -2830,18 +2859,50 @@
         "name": "FC Dinamo Bucuresti 1948",
         "short": "Dinamo Bucuresti"
       },
-      "context": "No form source found (football-data.co.uk has no Romanian league), so the model works from the prices alone. No team news checked; lineups are pending and the Lineups Action fills ESPN’s confirmed XIs before kick-off. Pinnacle prices from 30 Nov 17:18 UTC.",
+      "context": "No form source found (football-data.co.uk has no Romanian league), so the model works from the prices alone. XIs from Prosport’s starting-lineups block (one source, ESPN doesn’t cover this league); referee Horatiu Fesnic. Pinnacle prices from 30 Nov 17:18 UTC.",
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "Prosport \"Echipele de start\" (30 Nov, 18:43 Romanian time; one source, not cross-checked)",
         "home": {
-          "xi": []
+          "formation": "3-4-3",
+          "xi": [
+            "L. Popescu",
+            "Romanchuk",
+            "Rus",
+            "Screciu",
+            "Mora",
+            "Băluță",
+            "Cicâldău",
+            "Bancu",
+            "D. Matei",
+            "Elisor",
+            "Baiaram"
+          ]
         },
         "away": {
-          "xi": []
+          "formation": "4-4-2",
+          "xi": [
+            "Bellaarouch",
+            "Benavides",
+            "Pascual",
+            "Stoinov",
+            "Opruț",
+            "Armstrong",
+            "Soro",
+            "Mărginean",
+            "Cîrjan",
+            "Musi",
+            "Karamoko"
+          ]
         }
       },
-      "sources": [],
+      "sources": [
+        {
+          "title": "Prosport live: Universitatea Craiova v Dinamo, starting XIs (30 Nov)",
+          "url": "https://www.prosport.ro/fotbal-intern/superliga/craiova-dinamo-live-20579583"
+        }
+      ],
       "odds": {
         "h": 1.869,
         "d": 3.68,
@@ -2899,6 +2960,10 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-11-30 17:18 UTC"
+      },
+      "referee": {
+        "name": "Horatiu Fesnic",
+        "note": "Named by Prosport and Golazo; no card rates (football-data.co.uk has no Romanian league)."
       }
     },
     {
@@ -2913,7 +2978,7 @@
         "name": "AC Milan",
         "short": "Milan"
       },
-      "context": "Rotowire's predicted XIs. Cagliari are without M. Felici, J. Liteta; Milan miss D. Bartesaghi, S. Chukwueze, M. Gabbia, R. Loftus-Cheek, Luka Modric, S. Pavlovic, A. Saelemaekers, P. Terracciano. Cagliari have Michel Adopo, Paul Mendy, Yerry Mina, Harry Winks as doubts, Milan have F. Camarda, Goncalo Ramos. Cagliari score 0.95 and concede 1.4 per game over their last 20 league games, Milan 1.7 and 1.3. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 29 Nov 23:06 UTC.",
+      "context": "Rotowire's predicted XIs. Cagliari are without M. Felici, J. Liteta; Milan miss D. Bartesaghi, S. Chukwueze, M. Gabbia, R. Loftus-Cheek, Luka Modric, S. Pavlovic, A. Saelemaekers, P. Terracciano. Cagliari have Michel Adopo, Paul Mendy, Yerry Mina, Harry Winks as doubts, Milan have F. Camarda, Goncalo Ramos. Cagliari score 0.95 and concede 1.4 per game over their last 20 league games, Milan 1.7 and 1.3. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 30 Nov 17:18 UTC.",
       "odds": {
         "h": 5.26,
         "d": 3.77,
@@ -3579,7 +3644,7 @@
         "name": "Getafe CF",
         "short": "Getafe"
       },
-      "context": "Rotowire's predicted XIs. Espanyol are without A. Calatrava Torrado, Kike, C. Riedel (suspended); Getafe miss J. Boselli Graf, D. Carvajal, Juanmi, C. Uche, D. Dakonam (suspended). Espanyol have U. Gonzalez de Zarate as doubts. Espanyol score 1 and concede 1.05 per game over their last 20 league games, Getafe 0.65 and 1.35. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 29 Nov 23:06 UTC.",
+      "context": "Rotowire's predicted XIs. Espanyol are without A. Calatrava Torrado, Kike, C. Riedel (suspended); Getafe miss J. Boselli Graf, D. Carvajal, Juanmi, C. Uche, D. Dakonam (suspended). Espanyol have U. Gonzalez de Zarate as doubts. Espanyol score 1 and concede 1.05 per game over their last 20 league games, Getafe 0.65 and 1.35. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 30 Nov 17:18 UTC.",
       "odds": {
         "h": 2.14,
         "d": 3.16,
@@ -4191,7 +4256,7 @@
         "name": "SC Braga",
         "short": "Braga"
       },
-      "context": "Casa Pia score 0.55 and concede 1.65 per game over their last 20 league games, Braga 1.25 and 1.1. No team news dated for this game turned up this morning (searches returned older previews), so lineups are pending; the Lineups Action fills ESPN's confirmed XIs before kick-off and the automatic player list already leaves out players ESPN lists as injured. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 29 Nov 23:06 UTC.",
+      "context": "Casa Pia score 0.55 and concede 1.65 per game over their last 20 league games, Braga 1.25 and 1.1. No team news dated for this game turned up this morning (searches returned older previews), so lineups are pending; the Lineups Action fills ESPN's confirmed XIs before kick-off and the automatic player list already leaves out players ESPN lists as injured. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 30 Nov 17:18 UTC.",
       "odds": {
         "h": 7.56,
         "d": 4.53,
@@ -4851,7 +4916,7 @@
         "name": "FC Famalicao",
         "short": "Famalicao"
       },
-      "context": "Benfica score 2.55 and concede 0.95 per game over their last 20 league games, Famalicao 1.35 and 1.1. No team news dated for this game turned up this morning (searches returned older previews), so lineups are pending; the Lineups Action fills ESPN's confirmed XIs before kick-off and the automatic player list already leaves out players ESPN lists as injured. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 29 Nov 23:06 UTC.",
+      "context": "Benfica score 2.55 and concede 0.95 per game over their last 20 league games, Famalicao 1.35 and 1.1. No team news dated for this game turned up this morning (searches returned older previews), so lineups are pending; the Lineups Action fills ESPN's confirmed XIs before kick-off and the automatic player list already leaves out players ESPN lists as injured. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 30 Nov 17:18 UTC.",
       "odds": {
         "h": 1.168,
         "d": 8.66,
