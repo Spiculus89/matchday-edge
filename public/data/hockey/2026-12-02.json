@@ -1,0 +1,674 @@
+{
+  "date": "2026-12-02",
+  "updated": "2026-12-01T07:43:08.157Z",
+  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, injuries and players.",
+  "skeleton": true,
+  "games": [
+    {
+      "id": "fla-win",
+      "league": "NHL",
+      "start": "2026-12-02T00:00:00.000Z",
+      "home": {
+        "name": "Detroit Red Wings",
+        "short": "Wings",
+        "code": "WIN"
+      },
+      "away": {
+        "name": "Calgary Flames",
+        "short": "Flames",
+        "code": "FLA"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "ml": [
+          1.694,
+          2.3
+        ],
+        "total": {
+          "line": 5.5,
+          "o": 1.869,
+          "u": 2
+        },
+        "teamTotal": {
+          "home": {
+            "line": 3.5,
+            "o": 2.29,
+            "u": 1.653
+          },
+          "away": {
+            "line": 2.5,
+            "o": 1.854,
+            "u": 1.98
+          }
+        },
+        "reg": [
+          2.1,
+          4.16,
+          2.93
+        ],
+        "puck": {
+          "line": -1.5,
+          "h": 2.76,
+          "a": 1.492
+        },
+        "p1total": {
+          "line": 1.5,
+          "o": 1.869,
+          "u": 1.97
+        },
+        "totalReg": {
+          "line": 6,
+          "o": 2.28,
+          "u": 1.666
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-01 07:43 UTC"
+      },
+      "players": {
+        "home": [],
+        "away": []
+      },
+      "news": [],
+      "lineups": {
+        "status": "expected"
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-01 07:43 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "pan-isl",
+      "league": "NHL",
+      "start": "2026-12-02T00:00:00.000Z",
+      "home": {
+        "name": "New York Islanders",
+        "short": "Islanders",
+        "code": "ISL"
+      },
+      "away": {
+        "name": "Florida Panthers",
+        "short": "Panthers",
+        "code": "PAN"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "ml": [
+          2.2,
+          1.751
+        ],
+        "total": {
+          "line": 6,
+          "o": 2.05,
+          "u": 1.833
+        },
+        "teamTotal": {
+          "home": {
+            "line": 2.5,
+            "o": 1.781,
+            "u": 2.08
+          },
+          "away": {
+            "line": 3.5,
+            "o": 2.34,
+            "u": 1.621
+          }
+        },
+        "reg": [
+          2.81,
+          4.09,
+          2.19
+        ],
+        "puck": {
+          "line": 1.5,
+          "h": 1.448,
+          "a": 2.93
+        },
+        "p1total": {
+          "line": 1.5,
+          "o": 1.877,
+          "u": 1.961
+        },
+        "totalReg": {
+          "line": 6,
+          "o": 2.24,
+          "u": 1.689
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-01 07:43 UTC"
+      },
+      "players": {
+        "home": [],
+        "away": []
+      },
+      "news": [],
+      "lineups": {
+        "status": "expected"
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-01 07:43 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "can-cap",
+      "league": "NHL",
+      "start": "2026-12-02T00:00:00.000Z",
+      "home": {
+        "name": "Washington Capitals",
+        "short": "Capitals",
+        "code": "CAP"
+      },
+      "away": {
+        "name": "Vancouver Canucks",
+        "short": "Canucks",
+        "code": "CAN"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "ml": [
+          1.31,
+          3.77
+        ],
+        "total": {
+          "line": 6.5,
+          "o": 1.833,
+          "u": 2.05
+        },
+        "teamTotal": {
+          "home": {
+            "line": 4.5,
+            "o": 2.31,
+            "u": 1.641
+          },
+          "away": {
+            "line": 2.5,
+            "o": 2.08,
+            "u": 1.775
+          }
+        },
+        "reg": [
+          1.523,
+          5.14,
+          4.84
+        ],
+        "puck": {
+          "line": -1.5,
+          "h": 1.787,
+          "a": 2.13
+        },
+        "p1total": {
+          "line": 2,
+          "o": 2.23,
+          "u": 1.684
+        },
+        "totalReg": {
+          "line": 6.5,
+          "o": 2.03,
+          "u": 1.826
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-01 07:43 UTC"
+      },
+      "players": {
+        "home": [],
+        "away": []
+      },
+      "news": [],
+      "lineups": {
+        "status": "expected"
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-01 07:43 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "sha-dev",
+      "league": "NHL",
+      "start": "2026-12-02T00:30:00.000Z",
+      "home": {
+        "name": "New Jersey Devils",
+        "short": "Devils",
+        "code": "DEV"
+      },
+      "away": {
+        "name": "San Jose Sharks",
+        "short": "Sharks",
+        "code": "SHA"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "ml": [
+          1.393,
+          3.23
+        ],
+        "total": {
+          "line": 6.5,
+          "o": 1.925,
+          "u": 1.943
+        },
+        "teamTotal": {
+          "home": {
+            "line": 3.5,
+            "o": 1.68,
+            "u": 2.24
+          },
+          "away": {
+            "line": 2.5,
+            "o": 1.98,
+            "u": 1.862
+          }
+        },
+        "reg": [
+          1.657,
+          4.7,
+          4.13
+        ],
+        "puck": {
+          "line": -1.5,
+          "h": 2.01,
+          "a": 1.877
+        },
+        "p1total": {
+          "line": 1.5,
+          "o": 1.684,
+          "u": 2.22
+        },
+        "totalReg": {
+          "line": 6,
+          "o": 1.8,
+          "u": 2.07
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-01 07:43 UTC"
+      },
+      "players": {
+        "home": [],
+        "away": []
+      },
+      "news": [],
+      "lineups": {
+        "status": "expected"
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-01 07:43 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "ava-bru",
+      "league": "NHL",
+      "start": "2026-12-02T01:00:00.000Z",
+      "home": {
+        "name": "Boston Bruins",
+        "short": "Bruins",
+        "code": "BRU"
+      },
+      "away": {
+        "name": "Colorado Avalanche",
+        "short": "Avalanche",
+        "code": "AVA"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "ml": [
+          2.1,
+          1.826
+        ],
+        "total": {
+          "line": 6,
+          "o": 1.909,
+          "u": 1.961
+        },
+        "teamTotal": {
+          "home": {
+            "line": 2.5,
+            "o": 1.653,
+            "u": 2.28
+          },
+          "away": {
+            "line": 3.5,
+            "o": 2.25,
+            "u": 1.675
+          }
+        },
+        "reg": [
+          2.62,
+          4.33,
+          2.25
+        ],
+        "puck": {
+          "line": 1.5,
+          "h": 1.438,
+          "a": 2.97
+        },
+        "p1total": {
+          "line": 1.5,
+          "o": 1.763,
+          "u": 2.1
+        },
+        "totalReg": {
+          "line": 6,
+          "o": 2.04,
+          "u": 1.826
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-01 07:43 UTC"
+      },
+      "players": {
+        "home": [],
+        "away": []
+      },
+      "news": [],
+      "lineups": {
+        "status": "expected"
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-01 07:43 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "sab-oil",
+      "league": "NHL",
+      "start": "2026-12-02T01:00:00.000Z",
+      "home": {
+        "name": "Edmonton Oilers",
+        "short": "Oilers",
+        "code": "OIL"
+      },
+      "away": {
+        "name": "Buffalo Sabres",
+        "short": "Sabres",
+        "code": "SAB"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "ml": [
+          1.719,
+          2.26
+        ],
+        "total": {
+          "line": 6.5,
+          "o": 1.925,
+          "u": 1.943
+        },
+        "teamTotal": {
+          "home": {
+            "line": 3.5,
+            "o": 2,
+            "u": 1.847
+          },
+          "away": {
+            "line": 2.5,
+            "o": 1.641,
+            "u": 2.31
+          }
+        },
+        "reg": [
+          2.11,
+          4.36,
+          2.83
+        ],
+        "puck": {
+          "line": -1.5,
+          "h": 2.69,
+          "a": 1.515
+        },
+        "p1total": {
+          "line": 1.5,
+          "o": 1.699,
+          "u": 2.2
+        },
+        "totalReg": {
+          "line": 6,
+          "o": 1.8,
+          "u": 2.07
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-01 07:43 UTC"
+      },
+      "players": {
+        "home": [],
+        "away": []
+      },
+      "news": [],
+      "lineups": {
+        "status": "expected"
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-01 07:43 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "sta-kra",
+      "league": "NHL",
+      "start": "2026-12-02T02:40:00.000Z",
+      "home": {
+        "name": "Seattle Kraken",
+        "short": "Kraken",
+        "code": "KRA"
+      },
+      "away": {
+        "name": "Dallas Stars",
+        "short": "Stars",
+        "code": "STA"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "ml": [
+          2.53,
+          1.584
+        ],
+        "total": {
+          "line": 6,
+          "o": 2.02,
+          "u": 1.862
+        },
+        "teamTotal": {
+          "home": {
+            "line": 2.5,
+            "o": 1.909,
+            "u": 1.925
+          },
+          "away": {
+            "line": 3.5,
+            "o": 2.12,
+            "u": 1.751
+          }
+        },
+        "reg": [
+          3.25,
+          4.24,
+          1.943
+        ],
+        "puck": {
+          "line": 1.5,
+          "h": 1.578,
+          "a": 2.52
+        },
+        "p1total": {
+          "line": 1.5,
+          "o": 1.847,
+          "u": 1.99
+        },
+        "totalReg": {
+          "line": 6,
+          "o": 2.19,
+          "u": 1.719
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-01 07:43 UTC"
+      },
+      "players": {
+        "home": [],
+        "away": []
+      },
+      "news": [],
+      "lineups": {
+        "status": "expected"
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-01 07:43 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "wil-duc",
+      "league": "NHL",
+      "start": "2026-12-02T03:00:00.000Z",
+      "home": {
+        "name": "Anaheim Ducks",
+        "short": "Ducks",
+        "code": "DUC"
+      },
+      "away": {
+        "name": "Minnesota Wild",
+        "short": "Wild",
+        "code": "WIL"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "ml": [
+          2.34,
+          1.671
+        ],
+        "total": {
+          "line": 6.5,
+          "o": 1.909,
+          "u": 1.961
+        },
+        "teamTotal": {
+          "home": {
+            "line": 2.5,
+            "o": 1.675,
+            "u": 2.24
+          },
+          "away": {
+            "line": 3.5,
+            "o": 1.961,
+            "u": 1.877
+          }
+        },
+        "reg": [
+          2.96,
+          4.3,
+          2.05
+        ],
+        "puck": {
+          "line": 1.5,
+          "h": 1.54,
+          "a": 2.62
+        },
+        "p1total": {
+          "line": 1.5,
+          "o": 1.704,
+          "u": 2.19
+        },
+        "totalReg": {
+          "line": 6,
+          "o": 1.806,
+          "u": 2.07
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-01 07:43 UTC"
+      },
+      "players": {
+        "home": [],
+        "away": []
+      },
+      "news": [],
+      "lineups": {
+        "status": "expected"
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-01 07:43 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "kni-kin",
+      "league": "NHL",
+      "start": "2026-12-02T03:00:00.000Z",
+      "home": {
+        "name": "Los Angeles Kings",
+        "short": "Kings",
+        "code": "KIN"
+      },
+      "away": {
+        "name": "Vegas Golden Knights",
+        "short": "Knights",
+        "code": "KNI"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "ml": [
+          2.12,
+          1.806
+        ],
+        "total": {
+          "line": 6,
+          "o": 1.884,
+          "u": 1.99
+        },
+        "teamTotal": {
+          "home": {
+            "line": 2.5,
+            "o": 1.657,
+            "u": 2.27
+          },
+          "away": {
+            "line": 3.5,
+            "o": 2.24,
+            "u": 1.675
+          }
+        },
+        "reg": [
+          2.68,
+          4.18,
+          2.25
+        ],
+        "puck": {
+          "line": 1.5,
+          "h": 1.438,
+          "a": 2.97
+        },
+        "p1total": {
+          "line": 1.5,
+          "o": 1.787,
+          "u": 2.07
+        },
+        "totalReg": {
+          "line": 6,
+          "o": 2.02,
+          "u": 1.84
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-01 07:43 UTC"
+      },
+      "players": {
+        "home": [],
+        "away": []
+      },
+      "news": [],
+      "lineups": {
+        "status": "expected"
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-01 07:43 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    }
+  ]
+}
