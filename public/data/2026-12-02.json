@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T08:54:34.050Z",
-  "updateNote": "Morning update: Premier League games with Rotowire's predicted XIs and absences; La Liga games without current team news (Rotowire's page is out of date); added Bochum-Augsburg and Frankfurt-Dortmund (DFB Pokal) and Como-Cremonese (Coppa Italia), unpriced until the 18:15 Warsaw odds run. The 18:00 Pokal ties (Kaiserslautern-Freiburg, Leverkusen-Leipzig) are left off because they kick off before that run can price them.",
+  "updated": "2026-12-02T15:44:06.859Z",
+  "updateNote": "Morning update (referees added on request): Premier League games with Rotowire's predicted XIs and absences; La Liga games without current team news (Rotowire's page is out of date); added Bochum-Augsburg and Frankfurt-Dortmund (DFB Pokal) and Como-Cremonese (Coppa Italia), unpriced until the 18:15 Warsaw odds run. The 18:00 Pokal ties (Kaiserslautern-Freiburg, Leverkusen-Leipzig) are left off because they kick off before that run can price them.",
   "matches": [
     {
       "id": "rea-rea",
@@ -15,7 +15,7 @@
         "name": "Real Madrid",
         "short": "Real Madrid"
       },
-      "context": "Rotowire's La Liga page still shows an old week and no current preview turned up this morning, so there is no team news yet; line-ups come about an hour before kick-off. Real Sociedad score 1.75 and concede 1.95 per game over their last 20 league games, Real Madrid 2.2 and 0.9. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire's La Liga page still shows an old week and no current preview turned up this morning, so there is no team news yet; line-ups come about an hour before kick-off. Real Sociedad score 1.75 and concede 1.95 per game over their last 20 league games, Real Madrid 2.2 and 0.9. Referee José María Sánchez Martínez: 5.57 yellows, 0.14 reds, 24.57 fouls per game over 7 games (small sample, the engine leans on its prior). Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 6.41,
         "d": 5.6,
@@ -145,6 +145,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Defensa Central: Sánchez Martínez to referee Real Sociedad-Real Madrid (1 Dec 2026)",
+          "url": "https://defensacentral.com/real-madrid-noticias/es-oficial-sanchez-martinez-arbitrara-real-sociedad-real-madrid-catalan-avalos-barrera-estara-en-var_347293_102.html"
+        },
+        {
+          "title": "FútbolFantasy: LaLiga 2026/27 referee statistics",
+          "url": "https://www.futbolfantasy.com/laliga/arbitros"
         }
       ],
       "form20": {
@@ -672,6 +680,15 @@
           "goals": 32,
           "assists": 22
         }
+      },
+      "referee": {
+        "name": "José María Sánchez Martínez",
+        "country": "ESP",
+        "games": 7,
+        "yellowsPg": 5.57,
+        "redsPg": 0.14,
+        "foulsPg": 24.57,
+        "note": "RFEF appointment (Defensa Central, 1 Dec); LaLiga 2026/27: 7 games, 39 yellows, 1 red, 172 fouls (FútbolFantasy)"
       }
     },
     {
@@ -686,7 +703,7 @@
         "name": "Crystal Palace",
         "short": "Crystal Palace"
       },
-      "context": "Rotowire predicted XIs. Chelsea are without J. Gittens, Jorrel Hato, Reece James, João Pedro and Maxence Lacroix. Crystal Palace are without Axel Disasi, Chadi Riad and Ismaila Sarr; T. Tomiyasu is a doubt. Chelsea score 1.35 and concede 2 per game over their last 20 league games, Crystal Palace 1.1 and 2.3. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire predicted XIs. Chelsea are without J. Gittens, Jorrel Hato, Reece James, João Pedro and Maxence Lacroix. Crystal Palace are without Axel Disasi, Chadi Riad and Ismaila Sarr; T. Tomiyasu is a doubt. Chelsea score 1.35 and concede 2 per game over their last 20 league games, Crystal Palace 1.1 and 2.3. The news predates the prices, so no adjustment. Referee Thomas Kirk: 4.08 yellows, 0.18 reds, 22.33 fouls per game over 40 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 1.636,
         "d": 4.39,
@@ -857,6 +874,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "referee.observer: Premier League referee appointments, 2-3 Dec 2026",
+          "url": "https://www.referee.observer/fixtures/premier-league"
         }
       ],
       "form20": {
@@ -1294,6 +1315,14 @@
           "goals": 13,
           "assists": 9
         }
+      },
+      "referee": {
+        "name": "Thomas Kirk",
+        "note": "Appointed per referee.observer (2 Dec); football-data.co.uk: 40 league games as T Kirk, last two seasons",
+        "games": 40,
+        "yellowsPg": 4.08,
+        "redsPg": 0.18,
+        "foulsPg": 22.33
       }
     },
     {
@@ -1308,7 +1337,7 @@
         "name": "Nottingham Forest",
         "short": "Forest"
       },
-      "context": "Rotowire predicted XIs. Hull are without Joe Gelhardt, C. Hughes, Tim Iroegbunam, Eliot Matazo, H. Morita, Matt Targett and Robinio Vaz; Lewie Coyle is a doubt. Forest are without N. Dominguez and N. Savona. Hull score 1.35 and concede 1.15 per game over their last 20 league games, Forest 1.6 and 1.25. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire predicted XIs. Hull are without Joe Gelhardt, C. Hughes, Tim Iroegbunam, Eliot Matazo, H. Morita, Matt Targett and Robinio Vaz; Lewie Coyle is a doubt. Forest are without N. Dominguez and N. Savona. Hull score 1.35 and concede 1.15 per game over their last 20 league games, Forest 1.6 and 1.25. The news predates the prices, so no adjustment. Referee Craig Pawson: 3.04 yellows, 0.14 reds, 22.5 fouls per game over 28 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 4.14,
         "d": 3.52,
@@ -1483,6 +1512,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "referee.observer: Premier League referee appointments, 2-3 Dec 2026",
+          "url": "https://www.referee.observer/fixtures/premier-league"
         }
       ],
       "form20": {
@@ -1906,6 +1939,14 @@
           "goals": 12,
           "assists": 8
         }
+      },
+      "referee": {
+        "name": "Craig Pawson",
+        "note": "Appointed per referee.observer (2 Dec); football-data.co.uk: 28 league games as C Pawson, last two seasons",
+        "games": 28,
+        "yellowsPg": 3.04,
+        "redsPg": 0.14,
+        "foulsPg": 22.5
       }
     },
     {
@@ -1920,7 +1961,7 @@
         "name": "Sunderland AFC",
         "short": "Sunderland"
       },
-      "context": "Rotowire predicted XIs. Liverpool are without C. Bradley, Hugo Ekitike, Cody Gakpo, Ryan Gravenberch, G. Leoni and Amara Nallo. Sunderland are without Danny Ballard, Brian Brobbey, Habib Diarra, Enzo Le Fée, R. Mundle and Granit Xhaka; Thomas Meunier is suspended; Omar Alderete is a doubt. Liverpool score 1.65 and concede 1.2 per game over their last 20 league games, Sunderland 1 and 1.6. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire predicted XIs. Liverpool are without C. Bradley, Hugo Ekitike, Cody Gakpo, Ryan Gravenberch, G. Leoni and Amara Nallo. Sunderland are without Danny Ballard, Brian Brobbey, Habib Diarra, Enzo Le Fée, R. Mundle and Granit Xhaka; Thomas Meunier is suspended; Omar Alderete is a doubt. Liverpool score 1.65 and concede 1.2 per game over their last 20 league games, Sunderland 1 and 1.6. The news predates the prices, so no adjustment. Referee Lewis Smith: 4 yellows, 0.06 reds, 20.03 fouls per game over 36 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 1.311,
         "d": 5.79,
@@ -2097,6 +2138,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "referee.observer: Premier League referee appointments, 2-3 Dec 2026",
+          "url": "https://www.referee.observer/fixtures/premier-league"
         }
       ],
       "form20": {
@@ -2538,6 +2583,14 @@
           "goals": 8,
           "assists": 4
         }
+      },
+      "referee": {
+        "name": "Lewis Smith",
+        "note": "Appointed per referee.observer (2 Dec); football-data.co.uk: 36 league games as L Smith, last two seasons",
+        "games": 36,
+        "yellowsPg": 4,
+        "redsPg": 0.06,
+        "foulsPg": 20.03
       }
     },
     {
@@ -2552,7 +2605,7 @@
         "name": "Leeds United",
         "short": "Leeds"
       },
-      "context": "Rotowire predicted XIs. Man City are without Antoine Semenyo. Leeds are without Mateo Joseph; Jayden Bogle is suspended. Man City score 2.05 and concede 1.15 per game over their last 20 league games, Leeds 1.45 and 0.85. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire predicted XIs. Man City are without Antoine Semenyo. Leeds are without Mateo Joseph; Jayden Bogle is suspended. Man City score 2.05 and concede 1.15 per game over their last 20 league games, Leeds 1.45 and 0.85. The news predates the prices, so no adjustment. Referee Chris Kavanagh: 4.18 yellows, 0.18 reds, 23.39 fouls per game over 38 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 1.694,
         "d": 4.19,
@@ -2723,6 +2776,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "referee.observer: Premier League referee appointments, 2-3 Dec 2026",
+          "url": "https://www.referee.observer/fixtures/premier-league"
         }
       ],
       "form20": {
@@ -3193,6 +3250,14 @@
           "goals": 16,
           "assists": 11
         }
+      },
+      "referee": {
+        "name": "Chris Kavanagh",
+        "note": "Appointed per referee.observer (2 Dec); football-data.co.uk: 38 league games as C Kavanagh, last two seasons",
+        "games": 38,
+        "yellowsPg": 4.18,
+        "redsPg": 0.18,
+        "foulsPg": 23.39
       }
     },
     {
@@ -3207,7 +3272,7 @@
         "name": "FC Augsburg",
         "short": "Augsburg"
       },
-      "context": "Not priced yet: DFB Pokal games aren't in this morning's odds snapshot, and the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are a neutral placeholder, so don't bet from them. One-off tie in Bochum, extra time and penalties if level (the site grades the 90 minutes). Bochum play in the 2. Bundesliga, so their form is from the second tier. Bochum score 1.2 and concede 1.3 per game over their last 20 league games, Augsburg 2.05 and 1.95 (football-data.co.uk, also corners, fouls and cards). No current team news found this morning; line-ups come about an hour before kick-off.",
+      "context": "Not priced yet: DFB Pokal games aren't in this morning's odds snapshot, and the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are a neutral placeholder, so don't bet from them. One-off tie in Bochum, extra time and penalties if level (the site grades the 90 minutes). Bochum play in the 2. Bundesliga, so their form is from the second tier. Bochum score 1.2 and concede 1.3 per game over their last 20 league games, Augsburg 2.05 and 1.95 (football-data.co.uk, also corners, fouls and cards). Referee Sven Jablonski: 1.8 yellows, 0.2 reds per game over 5 games (small sample, the engine leans on its prior). No current team news found this morning; line-ups come about an hour before kick-off.",
       "news": [],
       "lineups": {
         "status": "pending",
@@ -3230,6 +3295,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "FC Augsburg matchday: DFB Cup round of 16 in Bochum (2 Dec 2026)",
+          "url": "https://www.fcaugsburg.de/article/matchday-dfb-pokal-achtelfinale-in-bochum-23747"
+        },
+        {
+          "title": "kicker: Bundesliga 2026/27 referee statistics",
+          "url": "https://www.kicker.de/bundesliga/schiedsrichterstatistik"
         }
       ],
       "form20": {
@@ -3344,6 +3417,14 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-02 14:25 UTC"
+      },
+      "referee": {
+        "name": "Sven Jablonski",
+        "country": "GER",
+        "games": 5,
+        "yellowsPg": 1.8,
+        "redsPg": 0.2,
+        "note": "Named by FC Augsburg (2 Dec); Bundesliga 2026/27: 5 games, 9 yellows, 1 second yellow (kicker); small sample, no foul figures"
       }
     },
     {
@@ -3358,7 +3439,7 @@
         "name": "Borussia Dortmund",
         "short": "Dortmund"
       },
-      "context": "Not priced yet: DFB Pokal games aren't in this morning's odds snapshot, and the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are a neutral placeholder, so don't bet from them. One-off tie in Frankfurt, extra time and penalties if level (the site grades the 90 minutes). Frankfurt score 1.55 and concede 1.9 per game over their last 20 league games, Dortmund 1.75 and 0.85 (football-data.co.uk, also corners, fouls and cards). No current team news found this morning; line-ups come about an hour before kick-off.",
+      "context": "Not priced yet: DFB Pokal games aren't in this morning's odds snapshot, and the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are a neutral placeholder, so don't bet from them. One-off tie in Frankfurt, extra time and penalties if level (the site grades the 90 minutes). Frankfurt score 1.55 and concede 1.9 per game over their last 20 league games, Dortmund 1.75 and 0.85 (football-data.co.uk, also corners, fouls and cards). Referee Felix Zwayer: 4.5 yellows, 0.17 reds per game over 6 games (small sample, the engine leans on its prior). No current team news found this morning; line-ups come about an hour before kick-off.",
       "news": [],
       "lineups": {
         "status": "pending",
@@ -3381,6 +3462,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "DFB Datencenter: Eintracht Frankfurt v Borussia Dortmund (referee Felix Zwayer)",
+          "url": "https://datencenter.dfb.de/datencenter/dfb-pokal/2026-27/achtelfinale/eintracht-frankfurt-borussia-dortmund-2431930"
+        },
+        {
+          "title": "kicker: Bundesliga 2026/27 referee statistics",
+          "url": "https://www.kicker.de/bundesliga/schiedsrichterstatistik"
         }
       ],
       "form20": {
@@ -3924,6 +4013,14 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-02 14:25 UTC"
+      },
+      "referee": {
+        "name": "Felix Zwayer",
+        "country": "GER",
+        "games": 6,
+        "yellowsPg": 4.5,
+        "redsPg": 0.17,
+        "note": "DFB Datencenter appointment; Bundesliga 2026/27: 6 games, 27 yellows, 1 red (kicker); no foul figures"
       }
     },
     {
@@ -3938,7 +4035,7 @@
         "name": "US Cremonese",
         "short": "Cremonese"
       },
-      "context": "Not priced yet: Coppa Italia games aren't in this morning's odds snapshot, and the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are a neutral placeholder, so don't bet from them. Single-leg tie at Como, extra time and penalties if level (the site grades the 90 minutes). Cremonese play in Serie B, so their form is from the second tier. Como are without Moise Kean and J. Caraballo (Rotowire); Kambwala, Milla and Valle are doubts. Como score 1.75 and concede 0.85 per game over their last 20 league games, Cremonese 1.1 and 1.25 (football-data.co.uk, also corners, fouls and cards). No Cremonese team news yet; line-ups come about an hour before kick-off.",
+      "context": "Not priced yet: Coppa Italia games aren't in this morning's odds snapshot, and the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are a neutral placeholder, so don't bet from them. Single-leg tie at Como, extra time and penalties if level (the site grades the 90 minutes). Cremonese play in Serie B, so their form is from the second tier. Como are without Moise Kean and J. Caraballo (Rotowire); Kambwala, Milla and Valle are doubts. Como score 1.75 and concede 0.85 per game over their last 20 league games, Cremonese 1.1 and 1.25 (football-data.co.uk, also corners, fouls and cards). Referee Claudio Giuseppe Allegretta: 4.27 yellows, 0.15 reds, 26.08 fouls per game over 26 games. No Cremonese team news yet; line-ups come about an hour before kick-off.",
       "news": [
         {
           "team": "home",
@@ -3978,6 +4075,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "US Cremonese: Como-Cremonese, referee Allegretta",
+          "url": "https://uscremonese.it/como-cremonese-arbitra-allegretta/"
+        },
+        {
+          "title": "playerstats.football: Claudio Giuseppe Allegretta referee stats",
+          "url": "https://playerstats.football/referee/1685"
         }
       ],
       "form20": {
@@ -4092,6 +4197,15 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-02 14:25 UTC"
+      },
+      "referee": {
+        "name": "Claudio Giuseppe Allegretta",
+        "country": "ITA",
+        "games": 26,
+        "yellowsPg": 4.27,
+        "redsPg": 0.15,
+        "foulsPg": 26.08,
+        "note": "AIA appointment (US Cremonese, Como city sites); all competitions 2025/26 and 2026/27: 26 games, 111 yellows, 4 reds, 678 fouls (playerstats.football)"
       }
     },
     {
@@ -4106,7 +4220,7 @@
         "name": "Everton FC",
         "short": "Everton"
       },
-      "context": "Rotowire predicted XIs. Aston Villa are without Amadou Onana and M. Ruggeri. Everton are without C. Norgaard; James Tarkowski is suspended. Aston Villa score 1.6 and concede 1.55 per game over their last 20 league games, Everton 1.3 and 1.5. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire predicted XIs. Aston Villa are without Amadou Onana and M. Ruggeri. Everton are without C. Norgaard; James Tarkowski is suspended. Aston Villa score 1.6 and concede 1.55 per game over their last 20 league games, Everton 1.3 and 1.5. The news predates the prices, so no adjustment. Referee Thomas Bramall: 3.79 yellows, 0.09 reds, 21.76 fouls per game over 33 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 1.99,
         "d": 3.71,
@@ -4277,6 +4391,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "referee.observer: Premier League referee appointments, 2-3 Dec 2026",
+          "url": "https://www.referee.observer/fixtures/premier-league"
         }
       ],
       "form20": {
@@ -4716,6 +4834,14 @@
           "goals": 12,
           "assists": 7
         }
+      },
+      "referee": {
+        "name": "Thomas Bramall",
+        "note": "Appointed per referee.observer (2 Dec); football-data.co.uk: 33 league games as T Bramall, last two seasons",
+        "games": 33,
+        "yellowsPg": 3.79,
+        "redsPg": 0.09,
+        "foulsPg": 21.76
       }
     },
     {
@@ -4730,7 +4856,7 @@
         "name": "Brighton & Hove Albion",
         "short": "Brighton"
       },
-      "context": "Rotowire predicted XIs. Bournemouth are without J. Araujo, Juanlu and Alex Toth; Justin Kluivert is suspended; B. Gannon Doak is a doubt. Brighton are without Lewis Dunk, E. Ferguson, Kaoru Mitoma, Matt O'Riley, S. Tzimas, Malick Yalcouyé and Z. Yohanna; Olivier Boscagli is suspended; Jaouen Hadjam, Luka Vuskovic and Mats Wieffer are doubts. Bournemouth score 1.7 and concede 1.15 per game over their last 20 league games, Brighton 1.95 and 1. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire predicted XIs. Bournemouth are without J. Araujo, Juanlu and Alex Toth; Justin Kluivert is suspended; B. Gannon Doak is a doubt. Brighton are without Lewis Dunk, E. Ferguson, Kaoru Mitoma, Matt O'Riley, S. Tzimas, Malick Yalcouyé and Z. Yohanna; Olivier Boscagli is suspended; Jaouen Hadjam, Luka Vuskovic and Mats Wieffer are doubts. Bournemouth score 1.7 and concede 1.15 per game over their last 20 league games, Brighton 1.95 and 1. The news predates the prices, so no adjustment. Referee Tony Harrington: 3.59 yellows, 0.18 reds, 21.45 fouls per game over 22 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 2.2,
         "d": 3.59,
@@ -4922,6 +5048,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "referee.observer: Premier League referee appointments, 2-3 Dec 2026",
+          "url": "https://www.referee.observer/fixtures/premier-league"
         }
       ],
       "form20": {
@@ -5371,6 +5501,14 @@
           "goals": 23,
           "assists": 15
         }
+      },
+      "referee": {
+        "name": "Tony Harrington",
+        "note": "Appointed per referee.observer (2 Dec); football-data.co.uk: 22 league games as T Harrington, last two seasons",
+        "games": 22,
+        "yellowsPg": 3.59,
+        "redsPg": 0.18,
+        "foulsPg": 21.45
       }
     },
     {
@@ -5385,7 +5523,7 @@
         "name": "Arsenal FC",
         "short": "Arsenal"
       },
-      "context": "Rotowire predicted XIs. Brentford are without Nathan Collins, Kaye Furo, Rico Henry, Aaron Hickey, A. Milambo and Callum Wilson; Igor Thiago is suspended; Y. Yarmolyuk is a doubt. Arsenal are without Bukayo Saka and M. Zubimendi; Declan Rice is a doubt. Brentford score 1.65 and concede 1.05 per game over their last 20 league games, Arsenal 1.55 and 0.7. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire predicted XIs. Brentford are without Nathan Collins, Kaye Furo, Rico Henry, Aaron Hickey, A. Milambo and Callum Wilson; Igor Thiago is suspended; Y. Yarmolyuk is a doubt. Arsenal are without Bukayo Saka and M. Zubimendi; Declan Rice is a doubt. Brentford score 1.65 and concede 1.05 per game over their last 20 league games, Arsenal 1.55 and 0.7. The news predates the prices, so no adjustment. Referee Sam Barrott: 3.47 yellows, 0.06 reds, 19.59 fouls per game over 32 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 3.91,
         "d": 3.7,
@@ -5576,6 +5714,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "referee.observer: Premier League referee appointments, 2-3 Dec 2026",
+          "url": "https://www.referee.observer/fixtures/premier-league"
+        },
+        {
+          "title": "Yahoo Sports: Premier League confirm referee for Brentford-Arsenal (1 Dec 2026)",
+          "url": "https://sports.yahoo.com/soccer/articles/premier-league-confirm-referee-brentford-150100248.html"
         }
       ],
       "form20": {
@@ -6064,6 +6210,14 @@
           "goals": 19,
           "assists": 15
         }
+      },
+      "referee": {
+        "name": "Sam Barrott",
+        "note": "Appointed per referee.observer and Yahoo Sports (1 Dec); football-data.co.uk: 32 league games as S Barrott, last two seasons",
+        "games": 32,
+        "yellowsPg": 3.47,
+        "redsPg": 0.06,
+        "foulsPg": 19.59
       }
     },
     {
@@ -6078,7 +6232,7 @@
         "name": "Manchester United",
         "short": "Man United"
       },
-      "context": "Rotowire predicted XIs. Newcastle are without Matias Fernandez-Pardo and Ewen Jaouen; Joelinton and Sean Steur are doubts. Man United are without Carlos Baleba, Marcus Rashford, B. Sesko and M. Ugarte; Harry Maguire is suspended; Noussair Mazraoui is a doubt. Newcastle score 1.3 and concede 1.5 per game over their last 20 league games, Man United 1.45 and 1.8. The news predates the prices, so no adjustment. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire predicted XIs. Newcastle are without Matias Fernandez-Pardo and Ewen Jaouen; Joelinton and Sean Steur are doubts. Man United are without Carlos Baleba, Marcus Rashford, B. Sesko and M. Ugarte; Harry Maguire is suspended; Noussair Mazraoui is a doubt. Newcastle score 1.3 and concede 1.5 per game over their last 20 league games, Man United 1.45 and 1.8. The news predates the prices, so no adjustment. Referee Darren England: 4.13 yellows, 0.1 reds, 22.03 fouls per game over 30 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 2.43,
         "d": 3.81,
@@ -6257,6 +6411,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "referee.observer: Premier League referee appointments, 2-3 Dec 2026",
+          "url": "https://www.referee.observer/fixtures/premier-league"
+        },
+        {
+          "title": "GiveMeSport: Darren England to referee Newcastle v Man United (1 Dec 2026)",
+          "url": "https://givemesport.com/pro-ref-darren-england-decision-newcastle-manchester-united"
         }
       ],
       "form20": {
@@ -6712,6 +6874,14 @@
           "goals": 13,
           "assists": 10
         }
+      },
+      "referee": {
+        "name": "Darren England",
+        "note": "Appointed per referee.observer and GiveMeSport (1 Dec); football-data.co.uk: 30 league games as D England, last two seasons",
+        "games": 30,
+        "yellowsPg": 4.13,
+        "redsPg": 0.1,
+        "foulsPg": 22.03
       }
     },
     {
@@ -6726,7 +6896,7 @@
         "name": "Atletico Madrid",
         "short": "Atletico Madrid"
       },
-      "context": "Rotowire's La Liga page still shows an old week and no current preview turned up this morning, so there is no team news yet; line-ups come about an hour before kick-off. Barcelona score 3.3 and concede 1.1 per game over their last 20 league games, Atletico Madrid 1.9 and 1.05. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
+      "context": "Rotowire's La Liga page still shows an old week and no current preview turned up this morning, so there is no team news yet; line-ups come about an hour before kick-off. Barcelona score 3.3 and concede 1.1 per game over their last 20 league games, Atletico Madrid 1.9 and 1.05. Referee José Luis Munuera Montero: 3.78 yellows, 0.33 reds, 25.78 fouls per game over 27 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 04:55 UTC.",
       "odds": {
         "h": 1.423,
         "d": 5.72,
@@ -6860,6 +7030,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "OKDiario: Munuera Montero to referee Barcelona-Atlético (1 Dec 2026)",
+          "url": "https://okdiario.com/deportes/munuera-montero-dirigira-barcelona-atletico-madrid-iglesias-villanueva-var-21314840"
+        },
+        {
+          "title": "statz.ai: José Luis Munuera Montero referee stats",
+          "url": "https://statz.ai/referee/jose-luis-munuera-montero"
         }
       ],
       "form20": {
@@ -7379,6 +7557,15 @@
           "goals": 29,
           "assists": 20
         }
+      },
+      "referee": {
+        "name": "José Luis Munuera Montero",
+        "country": "ESP",
+        "games": 27,
+        "yellowsPg": 3.78,
+        "redsPg": 0.33,
+        "foulsPg": 25.78,
+        "note": "RFEF appointment (OKDiario, 1 Dec); LaLiga 2025/26 and 2026/27: 27 games, 102 yellows, 9 reds (statz.ai)"
       }
     }
   ]
