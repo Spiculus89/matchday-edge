@@ -272,3 +272,11 @@ details.tk-game summary .market { white-space: normal; min-width: 0; overflow-wr
 .tk-foot { font-size: 12px; color: var(--muted); margin: 2px 0 4px; }
 .tk-card .tk-add { align-self: flex-start; }
 @media (max-width: 520px) { .tk-controls { grid-template-columns: 1fr; } .sports a { font-size: 13px; padding: 8px 4px; } }
+
+/* back-to-top button (to-top.js) */
+.totop { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 40; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--pitch); background: var(--card); color: var(--pitch); display: grid; place-items: center; padding: 0; cursor: pointer; box-shadow: 0 4px 14px rgba(0, 0, 0, .18); opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .2s, transform .2s, visibility .2s; }
+.totop.show { opacity: 1; visibility: visible; transform: none; }
+.totop:hover { background: var(--pitch); color: var(--card); }
+.totop:focus-visible { outline: 3px solid var(--pitch); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .totop { transition: none; } }
+@media print { .totop { display: none; } }
