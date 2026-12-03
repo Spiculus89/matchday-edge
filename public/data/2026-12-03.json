@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03T14:36:14.043Z",
-  "updateNote": "Morning update: Tottenham-Fulham (Premier League) with Rotowire's predicted XIs, absences and referee Paul Tierney; Juventus-Sassuolo (Coppa Italia) with automatic stats, no current team news. No European cup or Championship games today.",
+  "updated": "2026-12-03T14:48:52.376Z",
+  "updateNote": "Afternoon update (user request): added Termalica-Jagiellonia (Polish Cup), Levski-Ludogorets, Celje-Radomlje, Ferencvaros-Honved, Rijeka-Dinamo Zagreb, Omonia-Pafos, Partizani-Egnatia, Varberg-Örgryte (Allsvenskan play-off) and Lyngby-Nordsjaelland (Danish Cup) with Pinnacle prices, team news, predicted XIs where published and referees; Juventus-Sassuolo team news and predicted XIs.",
   "matches": [
     {
       "id": "ter-jag",
@@ -15,21 +15,101 @@
         "name": "Jagiellonia Bialystok",
         "short": "Jagiellonia"
       },
-      "context": "Not priced yet: the odds request for this league is running; don't bet from them until prices appear.",
-      "news": [],
+      "context": "Polish Cup tie: level after 90 minutes goes to extra time and penalties, and the markets settle on 90 minutes. Predicted XIs from betfan (meczyki and etoto predict different ones, and Jagiellonia are expected to rotate because of the Europa League). Termalica are without Biniek and Boboc; Aleksandar Cirkovic is a doubt for Jagiellonia. Second-tier Termalica are 3rd in 1. Liga (7-5-4, 24-21 in 16 games), unbeaten in 5 and have won the last three meetings; Jagiellonia are 9th in the Ekstraklasa (8-0-7, 21-22 in 15). Referee Jarosław Przybył (no current-season card numbers). Form from football-data.co.uk (last 20 league games). Pinnacle prices from 3 Dec 14:36 UTC.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Biniek, Boboc (listed as absent; no reason given).",
+          "src": "meczyki.pl"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Doubt: Aleksandar Cirkovic (physical discomfort/injury).",
+          "src": "FotMob"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "sport.betfan.pl, 2026-12-03 (meczyki.pl and blog.etoto.pl publish different predictions: etoto has Jagiellonia with Perchel in goal and Lozano/Agbonifo/Szmyt, a more rotated XI)",
         "home": {
-          "xi": []
+          "formation": "4-4-2",
+          "xi": [
+            "Chovan",
+            "Jaroszewski",
+            "Synoś",
+            "Putivtsev",
+            "Kozik",
+            "Hilbrycht",
+            "Kubica",
+            "Drąg",
+            "Jimenez",
+            "Durdov",
+            "Kurzawa"
+          ]
         },
         "away": {
-          "xi": []
+          "formation": "4-3-3",
+          "xi": [
+            "Abramowicz",
+            "Wojtuszek",
+            "Konstantopoulos",
+            "Stojinović",
+            "Wdowik",
+            "Kozłowski",
+            "Klynge",
+            "Imaz",
+            "Sow",
+            "Prelec",
+            "Jóźwiak"
+          ]
         }
       },
       "sources": [
         {
           "title": "football-data.co.uk results and match stats (Termalica B-B., Jagiellonia: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Termalica - Jagiellonia: przewidywane składy, sędzia 03.12 (betfan)",
+          "url": "https://sport.betfan.pl/termalica-jagiellonia-sklady-sedzia-kto-03-12/"
+        },
+        {
+          "title": "Bruk-Bet Termalica Nieciecza - Jagiellonia Białystok: typy i kursy (meczyki.pl)",
+          "url": "https://www.meczyki.pl/newsy/pilka-nozna/bruk-bet-termalica-nieciecza-jagiellonia-bialystok-typy-i-kursy-na-puchar-polski-3-12-26/319504"
+        },
+        {
+          "title": "Kolejna sensacja czy wygrana faworyta? Termalica - Jagiellonia (sportowefakty)",
+          "url": "https://sportowefakty.wp.pl/bukmacherzy/1287292/kolejna-sensacja-czy-wygrana-faworyta-termalica-jagiellonia-typy-i-kursy"
+        },
+        {
+          "title": "Termalica Nieciecza - Jagiellonia Białystok typy i kursy 03.12.2026 (etoto)",
+          "url": "https://blog.etoto.pl/termalica-nieciecza-jagiellonia-bialystok-typy-i-kursy-03-12-2026-puchar-polski-1-8-finalu/"
+        },
+        {
+          "title": "Dzień meczowy: Bruk-Bet Termalica Nieciecza - Jagiellonia Białystok (club site)",
+          "url": "https://termalica.brukbet.com/index.php/2026/12/03/dzien-meczowy-bruk-bet-termalica-nieciecza-jagiellonia-bialystok-2/"
+        },
+        {
+          "title": "STS Puchar Polski: Jagiellonia żądna rewanżu (TVP Sport)",
+          "url": "https://sport.tvp.pl/96835494/sts-puchar-polski-jagiellonia-bialystok-zadna-rewanzu-za-ekstraklase-zolto-czerwoni-zagraja-z-bruk-bet-termialika-nieciecza"
+        },
+        {
+          "title": "FotMob match page: Termalica Nieciecza vs Jagiellonia Bialystok",
+          "url": "https://www.fotmob.com/match/3611443/matchfacts/termalica-nieciecza-vs-jagiellonia-bialystok"
+        },
+        {
+          "title": "FotMob: Jagiellonia Bialystok overview",
+          "url": "https://www.fotmob.com/sv/teams/1957/overview"
+        },
+        {
+          "title": "FotMob: Termalica Nieciecza stats",
+          "url": "https://www.fotmob.com/teams/177361/stats/termalica-nieciecza,teams"
+        },
+        {
+          "title": "StatsHub: Jarosław Przybył",
+          "url": "https://statshub.com/referee/przybyl-jaroslaw/162787"
         }
       ],
       "form20": {
@@ -80,6 +160,10 @@
           }
         ],
         "book": "Pinnacle via OddsPapi, 2026-12-03 14:37 UTC"
+      },
+      "referee": {
+        "name": "Jarosław Przybył",
+        "note": "Named by sport.betfan.pl and the Termalica club site. No 2026/27 season stats found; StatsHub shows only unlabelled multi-season figures (Ekstraklasa 292 games, 4.28 yellows and 0.16 reds per game; Puchar Polski 17 games, 3.71 yellows and 0.24 reds per game), so the numeric fields are left empty."
       }
     },
     {
@@ -94,8 +178,15 @@
         "name": "NK Radomlje",
         "short": "Radomlje"
       },
-      "context": "Not priced yet: the odds request for this league is running; don't bet from them until prices appear.",
-      "news": [],
+      "context": "Rescheduled round-6 game. Celje (4th, 7-6-3, 22-14 in 16 games) play their third game in eight days with Olympiacos next in the Europa League, so rotation is likely; Jošt Pišek is out. Radomlje are bottom (1-5-10, 17-35) and have lost four league games in a row; no Radomlje team news found. Celje have won 7 of the last 8 meetings. No predicted XIs published, so lineups are pending. Referee Amel Begič (no card numbers found). Season form from the league table. Pinnacle prices from 3 Dec 14:36 UTC.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Jošt Pišek (cruciate ligament injury, expected back mid-January 2027).",
+          "src": "FotMob"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -105,7 +196,36 @@
           "xi": []
         }
       },
-      "sources": [],
+      "sources": [
+        {
+          "title": "FotMob - NK Celje vs Radomlje match page (round 6, 3 Dec 2026)",
+          "url": "https://www.fotmob.com/match/3635993/matchfacts/nk-celje-vs-radomlje"
+        },
+        {
+          "title": "FotMob - Radomlje team overview (table, scorers, results)",
+          "url": "https://www.fotmob.com/teams/272871/overview/radomlje"
+        },
+        {
+          "title": "FotMob - NK Celje team overview (scorers, coach, results)",
+          "url": "https://www.fotmob.com/teams/4622/overview/nk-celje"
+        },
+        {
+          "title": "footballpredictions.ai - Celje vs Radomlje 03 Dec 2026",
+          "url": "https://footballpredictions.ai/football-predictions/celje-vs-radomlje-predictions-tips-03-dec-2026/"
+        },
+        {
+          "title": "RedScores - Celje vs Radomlje (referee, formations)",
+          "url": "https://redscores.com/match/celje-radomlje/ijx49A"
+        },
+        {
+          "title": "Sports Mole - Ferencvaros vs Celje preview (24 Nov 2026)",
+          "url": "https://www.sportsmole.co.uk/football/ferencvaros/europa-league/preview/ferencvaros-vs-celje-prediction-team-news-lineups_609760.html"
+        },
+        {
+          "title": "RTV SLO - Ferencvaros 0-0 Celje",
+          "url": "https://www.rtvslo.si/sport/ferencvaros-celje-0-0/801337"
+        }
+      ],
       "odds": {
         "h": 1.251,
         "d": 6.54,
@@ -168,6 +288,22 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-03 14:37 UTC"
+      },
+      "referee": {
+        "name": "Amel Begič",
+        "note": "Named by RedScores (match page). No per-game card or foul stats found for this season."
+      },
+      "form20": {
+        "home": {
+          "gf": 1.38,
+          "ga": 0.88,
+          "games": 16
+        },
+        "away": {
+          "gf": 1.06,
+          "ga": 2.19,
+          "games": 16
+        }
       }
     },
     {
@@ -182,18 +318,117 @@
         "name": "PFC Ludogorets 1945 Razgrad",
         "short": "Ludogorets"
       },
-      "context": "Not priced yet: the odds request for this league is running; don't bet from them until prices appear.",
-      "news": [],
+      "context": "Title six-pointer: CSKA lead on 35 points from 15 games, Levski have 35 from 14 and Ludogorets 33 from 14, so a draw puts Levski top. Levski are without Mustapha Sangaré, Radoslav Kirilov and Akram Bouras (knee, out of the squad); Serginho is back but may only come off the bench. Ludogorets' Omar Rekik is a doubt, and Igor Jovićević is back as their coach. Levski are winless in 8 against Ludogorets, and only one of those games had more than two goals. Both sides' weekend games were snowed off; the pitch is frozen and heavy, and Levski are back from a Europa League trip to Marseille. Predicted XIs from nostrabet (1 Dec, names transliterated). Season form from the league table (Levski 29-9, Ludogorets 27-11 in 14 games). Referee Gero Piskov (no card numbers found). Pinnacle prices from 3 Dec 14:36 UTC.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Mustapha Sangaré and Radoslav Kirilov (both long-term injuries). Akram Bouras (knee, picked up after the Europa League game at Marseille) is left out of the 22-man squad.",
+          "src": "gol.bg / fakti.bg"
+        },
+        {
+          "team": "home",
+          "tag": "back",
+          "text": "Return: Serginho has recovered and is in the squad, though coach Julio Velázquez may only use him off the bench given the heavy pitch and cold.",
+          "src": "sportal.bg / nostrabet.com"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Doubt: Omar Rekik (CB, injury; missed the last two matches). Edvin Kurtulus and Hossam Abdelmaguid have been the centre-back pair without him.",
+          "src": "sportal.bg (citing Tema Sport)"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "nostrabet.com, 2026-12-01",
         "home": {
-          "xi": []
+          "formation": "4-2-3-1",
+          "xi": [
+            "Svetoslav Vutsov",
+            "Aldair Neves",
+            "Kristian Dimitrov",
+            "Christian Makoun",
+            "Maicon",
+            "Mehdi Mubarik",
+            "Marko Grujić",
+            "Mazir Soula",
+            "Asen Mitkov",
+            "Reinaldo",
+            "Everton Bala"
+          ]
         },
         "away": {
-          "xi": []
+          "formation": "4-2-3-1",
+          "xi": [
+            "Hendrik Bonmann",
+            "Francisco Son",
+            "Edvin Kurtulus",
+            "Hossam Abdelmaguid",
+            "Simeon Shishkov",
+            "Ivan Zhelizko",
+            "Amir Hadžiahmetović",
+            "Erick Marcus",
+            "Petar Stanić",
+            "Bernard Tekpetey",
+            "Rwan Cruz"
+          ]
         }
       },
-      "sources": [],
+      "sources": [
+        {
+          "title": "Gol.bg - Velázquez picks Levski squad for Ludogorets derby (3 Dec)",
+          "url": "https://www.gol.bg/a/112-levski/464384-velaskes-izbra-grupata-na-levski-za-derbito-s-ludogorets"
+        },
+        {
+          "title": "Fakti.bg - Levski without Sangare and Kirilov v Ludogorets",
+          "url": "https://fakti.bg/sport/1106986-levski-bez-sangare-i-kirilov-sreshtu-ludogorec"
+        },
+        {
+          "title": "BNR - Velázquez won't use the cold as an excuse",
+          "url": "https://bnrnews.bg/main/post/566565/velaskes-nyama-da-tarsi-opravdanie-sas-studa-za-macha-s-ludogorets"
+        },
+        {
+          "title": "Sportal.bg - Cold and frost for Levski and Ludogorets on Thursday",
+          "url": "https://sportal.bg/news-2026120106015930063"
+        },
+        {
+          "title": "Sportal.bg - Ludogorets defender in doubt for the derby",
+          "url": "https://sportal.bg/news-2026120108444411983"
+        },
+        {
+          "title": "Nostrabet - Levski v Ludogorets prediction and lineups",
+          "url": "https://nostrabet.com/novini/levski-ludogorets-parva-liga-03-12-2026/"
+        },
+        {
+          "title": "7dnisport.bg - Referee for Levski v Ludogorets announced",
+          "url": "https://7dnisport.bg/archives/312897"
+        },
+        {
+          "title": "Football24.bg - Gero Piskov to referee, Georgi Davidov on VAR",
+          "url": "https://football24.bg/novina/gero-piskov-shte-sviri-levski-ludogorets-georgi-davidov-e-na-var-1000001582/"
+        },
+        {
+          "title": "BGNES - Ludogorets youth product to referee the derby",
+          "url": "https://www.bgnes.bg/yunosha-na-ludogorec-shte-rakovodi-derbito-levski-ludogorec"
+        },
+        {
+          "title": "WINBET News - Preview with table and H2H",
+          "url": "https://news.winbet.bg/articles/purva-liga-golova-susha-na-levski-ludogorec-studa"
+        },
+        {
+          "title": "FootballPredictions.ai - Levski v Ludogorets (table, H2H)",
+          "url": "https://footballpredictions.ai/football-predictions/levski-sofia-vs-ludogorets-predictions-tips-03-dec-2026/"
+        },
+        {
+          "title": "FootballTransfers - efbet Liga top scorers 2026/27",
+          "url": "https://www.footballtransfers.com/en/leagues-cups/national/bg/efbet-liga/statistics/players/top-scorers"
+        },
+        {
+          "title": "Fakti.bg - Levski v Ludogorets in doubt (pitch conditions)",
+          "url": "https://fakti.bg/sport/1106475-levski-ludogorec-ostava-pod-vapros"
+        }
+      ],
       "odds": {
         "h": 2.26,
         "d": 2.99,
@@ -243,6 +478,22 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-03 14:37 UTC"
+      },
+      "referee": {
+        "name": "Gero Piskov",
+        "note": "Appointed by the Bulgarian Football Union (7dnisport.bg, fakti.bg, football24.bg, 2026-12-01). VAR: Georgi Davidov. He is from the Ludogorets youth system (bgnes.bg) and refereed this season's Supercup. No per-game card or foul stats were found."
+      },
+      "form20": {
+        "home": {
+          "gf": 2.07,
+          "ga": 0.64,
+          "games": 14
+        },
+        "away": {
+          "gf": 1.93,
+          "ga": 0.79,
+          "games": 14
+        }
       }
     },
     {
@@ -257,8 +508,27 @@
         "name": "Budapest Honved",
         "short": "Honved"
       },
-      "context": "Not priced yet: the odds request for this league is running; don't bet from them until prices appear.",
-      "news": [],
+      "context": "Postponed round-5 game; the sides meet again at Honved on Sunday, and a draw puts Ferencvaros top. Ferencvaros (2nd, 7-5-2, 24-13 in 14 games) are without Endre Botka, have won the last 10 league meetings and may rotate with the return game 74 hours later. Honved (8th, 4-5-5, 19-22) have a thin squad with unnamed injuries; Dominik Csontos is back from suspension, and four Honved players are one booking from a ban. Only an undated tipster line-up was found, so lineups are pending. Referee Imre Kovács (no card numbers found). Season form from the league table. Pinnacle prices from 3 Dec 14:36 UTC.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Endre Botka (long-running injury, cause still unidentified, no return date; will watch both Honved games from the stands).",
+          "src": "origo.hu"
+        },
+        {
+          "team": "away",
+          "tag": "back",
+          "text": "Return: Dominik Csontos has served his suspension and is available again.",
+          "src": "nemzetisport.hu"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Squad thin with several injuries (not named). Adam Somogyi is close to returning from injury.",
+          "src": "m4sport.hu"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -268,7 +538,56 @@
           "xi": []
         }
       },
-      "sources": [],
+      "sources": [
+        {
+          "title": "Nemzeti Sport: A Honved het eve nem verte meg a Fradit (3 Dec 2026)",
+          "url": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/12/a-honved-het-eve-nem-verte-meg-a-fradit-most-harom-napon-belul-ketszer-is-nekifuthat"
+        },
+        {
+          "title": "M4 Sport: Kiegyenesedik a tabella (2 Dec 2026)",
+          "url": "https://m4sport.hu/magyar-foci/cikk/2026/12/02/kiegyenesedik-a-tabella-mar-egy-honved-elleni-dontetlennel-is-atveheti-a-vezetest-a-fradi-az-nb-i-ben"
+        },
+        {
+          "title": "Origo: Botka Endre serules (3 Dec 2026)",
+          "url": "https://www.origo.hu/sport/sport-futball/2026/12/botka-endre-ferencvaros-serules-honved"
+        },
+        {
+          "title": "Nemzeti Sport: Nagy Adam interview (3 Dec 2026)",
+          "url": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/12/nagy-adam-szeretnenk-az-elso-perctol-uralni-a-jatekot"
+        },
+        {
+          "title": "hunfoci.hu: Mar egy dontetlennel is elre allhat a Ferencvaros (2 Dec 2026)",
+          "url": "https://hunfoci.hu/nb1/mar-egy-dontetlennel-is-elre-allhat-a-ferencvaros-csutortokon-potoljak-a-honved-elleni-rangadot.html"
+        },
+        {
+          "title": "alon.hu: NB I table (Dec 2026)",
+          "url": "https://www.alon.hu/sport/2026/12/sport202612labdarugo-nb-i-ferencvaros-honved-merkozes-tabella-2026-december-3"
+        },
+        {
+          "title": "Infostart: Kesobbre marad a Fradi-Honved (14 Aug 2026)",
+          "url": "https://infostart.hu/sport/2026/08/14/kesobbre-marad-a-fradi-honved"
+        },
+        {
+          "title": "Wikipedia: 2026-27 Nemzeti Bajnoksag I (managers)",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Nemzeti_Bajnoks%C3%A1g_I"
+        },
+        {
+          "title": "Nostrabet: Ferencvarosi TC vs Budapest Honved (predicted lineups)",
+          "url": "https://nostrabet.com/en/tips/ferencvarosi-tc-budapest-honved/"
+        },
+        {
+          "title": "voetbalwedden.net: Ferencvaros - Kispest Honved squads/scorers",
+          "url": "https://www.voetbalwedden.net/wedstrijden/ferencvaros-kispest-honved/opstellingen"
+        },
+        {
+          "title": "365scores: Ferencvaros vs Kispest Honved",
+          "url": "https://www.365scores.com/en-us/football/match/otp-bank-liga-137/budapest-honved-ferencvaros-2069-6020-137"
+        },
+        {
+          "title": "footballpredictions.ai: Ferencvarosi TC vs Budapest Honved 03 Dec 2026",
+          "url": "https://footballpredictions.ai/football-predictions/ferencvarosi-tc-vs-budapest-honved-predictions-tips-03-dec-2026/"
+        }
+      ],
       "odds": {
         "h": 1.238,
         "d": 6.44,
@@ -331,6 +650,22 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-03 14:37 UTC"
+      },
+      "referee": {
+        "name": "Imre Kovacs",
+        "note": "Named by nemzetisport.hu (3 Dec 2026). No per-game card or foul stats found for this season."
+      },
+      "form20": {
+        "home": {
+          "gf": 1.71,
+          "ga": 0.93,
+          "games": 14
+        },
+        "away": {
+          "gf": 1.36,
+          "ga": 1.57,
+          "games": 14
+        }
       }
     },
     {
@@ -345,18 +680,112 @@
         "name": "Pafos FC",
         "short": "Pafos"
       },
-      "context": "Not priced yet: the odds request for this league is running; don't bet from them until prices appear.",
-      "news": [],
+      "context": "Omonia (5th, 6-4-1, 20-7 in 11 games, a game in hand) can move within 2 points of leaders AEK Larnaca; Mayambela, Brouwers, Christou, Eiting and Kitsos are out, and Maric is back from suspension. Pafos are in turmoil: Sa Pinto has left and a caretaker is in charge, Mmaee and Quina are suspended, Bruno, Ngamaleu, Jaja and goalkeeper Gorter are injured, and they have lost two in a row without scoring. Predicted XIs from alphanews.live (3 Dec). Referee Ioannis Christodoulou (no card numbers found). Season form from the league table (Pafos 15-9). Pinnacle prices from 3 Dec 14:37 UTC.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Mihlali Mayambela, Luuk Brouwers (both injured), Andreas Christou (recovering from surgery). All three were left out of the 23-man squad.",
+          "src": "balla.com.cy / alphanews.live"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Carel Eiting (knee) and DF Fotis Kitsos. Neither is in the squad; foxbet.gr lists Kitsos as injured, footballant as ineligible.",
+          "src": "FotMob / footballant / foxbet.gr"
+        },
+        {
+          "team": "home",
+          "tag": "back",
+          "text": "Return: Maric is back from suspension and expected to start. Senou Coulibaly is in the squad and the probable XI, although footballant lists him as suspended.",
+          "src": "foxbet.gr / balla.com.cy / alphanews.live"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Bruno (injured), Nicolas Moumi Ngamaleu (back), Jaja (cruciate ligament, long-term), GK Jay Gorter (shoulder).",
+          "src": "alphanews.live / foxbet.gr / footballant"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Suspended: Samy Mmaee (yellow-card accumulation) and Domingos Quina (red card). Quina is joint second-top league scorer with 2.",
+          "src": "alphanews.live / foxbet.gr / footballant"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "alphanews.live, 2026-12-03 (home formation from FotMob's last starting XI)",
         "home": {
-          "xi": []
+          "formation": "4-2-3-1",
+          "xi": [
+            "Fabiano",
+            "Jean-Kevin Duverne",
+            "Senou Coulibaly",
+            "Lubomir Satka",
+            "Jure Balkovec",
+            "Maric",
+            "Panagiotis Andreou",
+            "Muamer Tankovic",
+            "Ewandro",
+            "David Akintola",
+            "Lois Diony"
+          ]
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Radoslaw Majecki",
+            "Yoram Zague",
+            "David Goldar",
+            "David Luiz",
+            "Nicholas Ioannou",
+            "Ivan Sunjic",
+            "Pepe",
+            "Vlad Dragomir",
+            "Joao Correia",
+            "Biel",
+            "Lele"
+          ]
         }
       },
-      "sources": [],
+      "sources": [
+        {
+          "title": "Omonia-Pafos: For -2 from the top (alphanews.live, 3 Dec 2026)",
+          "url": "https://www.alphanews.live/sports/omonoia-pafos-gia-to-2-apo-tin-koryfi-oi-prasinoi-psachnoun-antidrasi-oi-galazioi/"
+        },
+        {
+          "title": "Omonia squad for the derby with Pafos FC (balla.com.cy, 2 Dec 2026)",
+          "url": "https://balla.com.cy/2026/12/i-apostoli-tis-omonoias-gia-to-nterbi-me-tin-pafos-fc-avtoi-emeinan-ektos/"
+        },
+        {
+          "title": "Ioannis Christodoulou for Omonia-Pafos FC (balla.com.cy, 1 Dec 2026)",
+          "url": "https://balla.com.cy/2026/12/o-ioannis-christodoulou-sto-omonoia-pafos-fc/"
+        },
+        {
+          "title": "Omonia - Pafos 03/12/2026 preview (foxbet.gr)",
+          "url": "https://foxbet.gr/prognostika/456237-omonia-pafos"
+        },
+        {
+          "title": "Omonia Nicosia FC vs Pafos FC (footballant)",
+          "url": "https://www.footballant.com/match/omonia-nicosia-fc-vs-pafos-fc/1576-1603#id:2558357"
+        },
+        {
+          "title": "Pafos FC vs Omonia Nicosia match page (FotMob)",
+          "url": "https://www.fotmob.com/matches/pafos-fc-vs-omonia-nicosia/uv3mj"
+        },
+        {
+          "title": "Omonia Nicosia overview: table and top scorers (FotMob)",
+          "url": "https://www.fotmob.com/teams/8044/overview/omonia-nicosia"
+        },
+        {
+          "title": "Pafos FC overview: top scorers (FotMob)",
+          "url": "https://www.fotmob.com/teams/2137/overview"
+        },
+        {
+          "title": "Omonia Nicosia vs Pafos 03 Dec 2026 (footballpredictions.ai)",
+          "url": "https://footballpredictions.ai/football-predictions/omonia-nicosia-vs-pafos-predictions-tips-03-dec-2026/"
+        }
+      ],
       "odds": {
         "h": 1.833,
         "d": 3.57,
@@ -388,6 +817,22 @@
           }
         ],
         "book": "Pinnacle via OddsPapi, 2026-12-03 14:37 UTC"
+      },
+      "referee": {
+        "name": "Ioannis Christodoulou",
+        "note": "Appointment reported by balla.com.cy (1 Dec) and alphanews.live: assistants Nikos Engleezou and Andreas Toumazou, VAR Sandi Putros. No per-game card or foul stats were found for this season."
+      },
+      "form20": {
+        "home": {
+          "gf": 1.82,
+          "ga": 0.64,
+          "games": 11
+        },
+        "away": {
+          "gf": 1.36,
+          "ga": 0.82,
+          "games": 11
+        }
       }
     },
     {
@@ -402,18 +847,117 @@
         "name": "GNK Dinamo Zagreb",
         "short": "Dinamo Zagreb"
       },
-      "context": "Not priced yet: the odds request for this league is running; don't bet from them until prices appear.",
-      "news": [],
+      "context": "Postponed round-2 game. Dinamo (2nd, 10-1-3, 34-17 in 14 games) can close to a point of Hajduk: Robert Mudražija is injured and Smail Prevljak and Iker Almena were left out of the squad, but Mateo Lisica is back and Leko is expected to field near full strength. Rijeka (6th, 6-3-5, 21-19) are without Amer Gojak (ill) and Ante Oreč, and no Croatian visitor has won at Rujevica this season. Beljo has 13 league goals. Predicted XIs from Telegram.hr (Rijeka) and Net.hr (Dinamo). Referee Ante Terzić: 4.0 yellows, 0.29 reds and 24.3 fouls per game over 7 league games. Season form from the league table. Pinnacle prices from 3 Dec 14:36 UTC.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Amer Gojak (illness), Ante Oreč (reason not given).",
+          "src": "tportal.hr / Telegram.hr"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Robert Mudražija (injured, stayed in Zagreb); Smail Prevljak and Iker Almena left out of the travelling squad (coach's selection, form/competition).",
+          "src": "Novi list / Net.hr / karlobag.eu"
+        },
+        {
+          "team": "away",
+          "tag": "back",
+          "text": "Mateo Lisica back after missing the Gorica match; Luka Stojković and Lukas Kačavenda were rested v Gorica and are expected to start. Net.hr expects six changes from Gorica (Valinčić, Dominguez, McKenna, Goda, Stojković, Kačavenda in).",
+          "src": "karlobag.eu / Net.hr"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "Telegram.hr (Rijeka) and Net.hr (Dinamo), 2026-12-03",
         "home": {
-          "xi": []
+          "formation": "4-2-4",
+          "xi": [
+            "Vekić",
+            "Živković",
+            "Majstorović",
+            "Husić",
+            "Devetak",
+            "Dantas",
+            "Pavić",
+            "Janković",
+            "Adu-Adjei",
+            "Fruk",
+            "Mohebi"
+          ]
         },
         "away": {
-          "xi": []
+          "formation": "4-3-3",
+          "xi": [
+            "Kotarski",
+            "Goda",
+            "Sergi Domínguez",
+            "McKenna",
+            "Valinčić",
+            "Mišić",
+            "Stojković",
+            "Kačavenda",
+            "Rodriguez",
+            "Hoxha",
+            "Beljo"
+          ]
         }
       },
-      "sources": [],
+      "sources": [
+        {
+          "title": "tportal: Dinamo i Rijeka igraju odgođenu utakmicu 2. kola",
+          "url": "https://www.tportal.hr/sport/clanak/dinamo-i-rijeka-igraju-odgodenu-utakmicu-2-kola-evo-gdje-gledati-derbi-na-rujevici-20261203"
+        },
+        {
+          "title": "tportal: Dinamo na Rujevici želi dostići Hajduk",
+          "url": "https://www.tportal.hr/sport/clanak/dinamo-na-rujevici-zeli-dostici-hajduk-leko-pripremio-zanimljivi-sastav-20261203"
+        },
+        {
+          "title": "Telegram.hr: Rijeka - Dinamo, moguće postave",
+          "url": "https://www.telegram.hr/telesport/na-prvu/rijeka-i-dinamo-napokon-igraju-tu-odgodenu-utakmicu-mogu-li-plavi-uhvatiti-prikljucak-za-hajdukom/"
+        },
+        {
+          "title": "Net.hr: Modri najavljuju šest promjena",
+          "url": "https://net.hr/sport/nogomet/rijeka-dinamo-modri-najavljuju-sest-promjena-u-pocetnom-sastavu-za-derbi-na-rujevici-2dd6548a-ef09-11f1-96ed-9600040c8f8e"
+        },
+        {
+          "title": "Novi list: Leko želi nastaviti trend gostujućih uspjeha",
+          "url": "https://www.novilist.hr/sport/leko-zeli-nastaviti-trend-gostujucih-uspjeha-na-klupi-dinama-ove-sezone-nijednom-gostu-na-rujevici-to-nije-uspjelo"
+        },
+        {
+          "title": "Novi list: Matjaž Kek uoči derbija s Dinamom",
+          "url": "https://www.novilist.hr/sport/nk-rijeka/video-matjaz-kek-uoci-derbija-s-dinamom-napravit-cemo-sve-da-dodemo-do-pozitivnog-rezultata/"
+        },
+        {
+          "title": "karlobag.eu: Leko potvrdio izostanke Almene i Prevljaka",
+          "url": "https://karlobag.eu/sport/leko-potvrdio-izostanke-almena-i-prevljaka-te-najavio-moguce-zimske-odlaske-i-pl-a8yxb/"
+        },
+        {
+          "title": "rijekadanas.com: Rijeka - Dinamo gdje gledati",
+          "url": "https://www.rijekadanas.com/rijeka-dinamo-gdje-gledati-prijenos-3-prosinca-2026/"
+        },
+        {
+          "title": "footballpredictions.ai: Rijeka vs Dinamo Zagreb (table, form)",
+          "url": "https://footballpredictions.ai/football-predictions/hnk-rijeka-vs-dinamo-zagreb-predictions-tips-03-dec-2026/"
+        },
+        {
+          "title": "FootballTransfers: SuperSport HNL 2026/27 top scorers",
+          "url": "https://www.footballtransfers.com/en/leagues-cups/national/hr/supersport-hnl/statistics/players/top-scorers"
+        },
+        {
+          "title": "FotMob: Rijeka player stats",
+          "url": "https://www.fotmob.com/en-GB/teams/10162/stats/rijeka/players"
+        },
+        {
+          "title": "playerstats.football: Ante Terzić",
+          "url": "https://playerstats.football/referee/1055"
+        },
+        {
+          "title": "Novi list: Rijeka-Dinamo report 27 Oct 2026",
+          "url": "https://www.novilist.hr/?p=1786446"
+        }
+      ],
       "odds": {
         "h": 3.84,
         "d": 3.58,
@@ -472,6 +1016,26 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-03 14:37 UTC"
+      },
+      "referee": {
+        "name": "Ante Terzić",
+        "note": "Appointment per Telegram.hr (3 Dec). Stats from playerstats.football, 2026/27 1. HNL only, 7 games (28 yellows, 2 reds, 170 fouls); red-card column unlabeled on source.",
+        "games": 7,
+        "yellowsPg": 4,
+        "redsPg": 0.29,
+        "foulsPg": 24.29
+      },
+      "form20": {
+        "home": {
+          "gf": 1.5,
+          "ga": 1.36,
+          "games": 14
+        },
+        "away": {
+          "gf": 2.43,
+          "ga": 1.21,
+          "games": 14
+        }
       }
     },
     {
@@ -486,8 +1050,21 @@
         "name": "KF Egnatia Rrogozhine",
         "short": "Egnatia"
       },
-      "context": "Not priced yet: the odds request for this league is running; don't bet from them until prices appear.",
-      "news": [],
+      "context": "Bottom v top: Partizani are 10th of 10 (4-1-8, 16-23 in 13 games) and have not won at home (0-1-5); Egnatia lead (10-0-3, 27-12) but are 3-0-3 away and play in the Conference League. Egnatia's Soumaila Bakayoko is out; Partizani's Altin Aliu (top scorer) and Seku Sidibe are back. No predicted XIs or referee found. Pinnacle has no 1X2 price here, only Asian handicaps and totals, which imply roughly 3.7 / 3.9 / 2.1. Season form from the league table. Pinnacle prices from 3 Dec 14:37 UTC.",
+      "news": [
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Soumaila Bakayoko (cruciate ligament injury, expected back mid-April 2027).",
+          "src": "FotMob"
+        },
+        {
+          "team": "home",
+          "tag": "back",
+          "text": "Return: Altin Aliu (Partizani's top scorer) and Seku Sidibe were back in the squad after several days of training and expected to be available from the Vllaznia game (21 Nov).",
+          "src": "BalkanWeb"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -497,7 +1074,52 @@
           "xi": []
         }
       },
-      "sources": [],
+      "sources": [
+        {
+          "title": "FotMob - Partizani vs Egnatia (Round 14, 3 Dec 2026)",
+          "url": "https://www.fotmob.com/en-GB/matches/partizani-vs-egnatia/3bvw5p"
+        },
+        {
+          "title": "FotMob - Partizani team overview",
+          "url": "https://www.fotmob.com/teams/10028/overview/partizani"
+        },
+        {
+          "title": "FotMob - Egnatia team overview",
+          "url": "https://www.fotmob.com/de/teams/10039/overview/egnatia"
+        },
+        {
+          "title": "FotMob - Partizani table page (after round 12)",
+          "url": "https://www.fotmob.com/ko/teams/10028/table/partizani"
+        },
+        {
+          "title": "footballpredictions.ai - Partizani vs Egnatia 03 Dec 2026 (table, home/away splits, H2H, odds)",
+          "url": "https://footballpredictions.ai/football-predictions/partizani-vs-egnatia-rrogozhinë-predictions-tips-03-dec-2026/"
+        },
+        {
+          "title": "BalkanWeb - Fixtures rounds 12-18 (18 Nov 2026)",
+          "url": "https://www.balkanweb.com/?p=3081824"
+        },
+        {
+          "title": "BalkanWeb - Karoglan before Dinamo City (26 Nov 2026)",
+          "url": "https://www.balkanweb.com/?p=3086366"
+        },
+        {
+          "title": "BalkanWeb - Partizani v Vllaznia preview, Aliu and Sidibe return (20 Nov 2026)",
+          "url": "https://www.balkanweb.com/?p=3083076"
+        },
+        {
+          "title": "BalkanWeb - Matchday 7: Egnatia 3-1 Vllaznia, Vora 4-1 Partizani (19 Oct 2026)",
+          "url": "https://www.balkanweb.com/abissnet-superiore-egnatia-konfirmon-momentin-pozitiv-mund-paster-vllaznine-debutim-me-humbje-per-karoglan-vora-thyen-te-kuqte/"
+        },
+        {
+          "title": "BalkanWeb - Karoglan tag page (2 Dec headline on Egnatia)",
+          "url": "https://www.balkanweb.com/etiketa/karoglan/"
+        },
+        {
+          "title": "BalkanWeb - Karoglan before Teuta (1 Nov 2026)",
+          "url": "https://www.balkanweb.com/?p=3072297"
+        }
+      ],
       "odds": {
         "ou": {
           "1.5": [
@@ -522,6 +1144,18 @@
           }
         ],
         "book": "Pinnacle via OddsPapi, 2026-12-03 14:37 UTC"
+      },
+      "form20": {
+        "home": {
+          "gf": 1.23,
+          "ga": 1.77,
+          "games": 13
+        },
+        "away": {
+          "gf": 2.08,
+          "ga": 0.92,
+          "games": 13
+        }
       }
     },
     {
@@ -536,8 +1170,39 @@
         "name": "Orgryte IS",
         "short": "Orgryte"
       },
-      "context": "Not priced yet: the odds request for this league is running; don't bet from them until prices appear.",
-      "news": [],
+      "context": "Allsvenskan qualification play-off, first leg; the return is at Gamla Ullevi on Sunday, decided on aggregate (no away goals, then extra time and penalties), so a draw stands tonight. Varberg were 3rd in Superettan (14-9-7, 50-37 in 30 games) and arrive in form with no injuries reported. Örgryte were 14th in the Allsvenskan (6-8-16, 38-62) and are without Viktor Ekblom, William Svensson and Aydarus Abukar; Michael Parker is a doubt and their 8-goal top scorer Noah Christoffersson has left. No predicted XIs, so lineups are pending. Referee Joakim Sars: 4.78 yellows and no reds per game over 9 Allsvenskan games. Season form comes from two different divisions. Pinnacle prices from 3 Dec 14:37 UTC (listed as Superettan play-off winner v Allsvenskan 14th).",
+      "news": [
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Viktor Ekblom (FW, knock picked up and subbed off v Degerfors; could not train Tuesday). Ruled out of the first leg by coach Andreas Holmberg; hoped to be fit for the return leg on Sunday.",
+          "src": "Fotbollskanalen / SportExpressen / bollsvenskan.se"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: William Svensson (illness per Fotbollskanalen; FotMob lists a foot injury). Fotbollskanalen says he misses the qualifier.",
+          "src": "Fotbollskanalen / FotMob"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Aydarus Abukar (injury, listed out until early December). He was also missing from Örgryte's most recently published squad.",
+          "src": "FotMob / hurbra.se"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Doubt: Michael Parker (knee injury picked up in training before the Degerfors game). He is back in training, and Holmberg says he 'can absolutely possibly' play.",
+          "src": "Fotbollskanalen / bollsvenskan.se"
+        },
+        {
+          "team": "away",
+          "tag": "back",
+          "text": "Available: CB Mikael Dyrestam. He was rested on Tuesday as a precaution, trained on Wednesday and is expected to play.",
+          "src": "Fotbollskanalen / SportExpressen"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -547,7 +1212,150 @@
           "xi": []
         }
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "Speltips Varberg–Örgryte 3 december 2026 (hurbra.se)",
+          "url": "https://hurbra.se/speltips-varberg-orgryte-3-december-2026/"
+        },
+        {
+          "title": "Varberg klart för allsvenskt kval (hurbra.se)",
+          "url": "https://hurbra.se/varberg-klart-for-allsvenskt-kval-2026/"
+        },
+        {
+          "title": "Örgrytes besked: Nyckelspelare missar kvalet (Fotbollskanalen)",
+          "url": "https://www.fotbollskanalen.se/artiklar/allsvenskan-playoff/orgrytes-besked-nyckelspelare-missar-kvalet"
+        },
+        {
+          "title": "Örgryte inför Varberg: Ekblom och William Svensson missar första kvalet (bollsvenskan.se)",
+          "url": "https://bollsvenskan.se/orgryte-infor-varberg-ekblom-och-william-svensson-missar-forsta-kvalet-dyrestam-tillganglig-parker-kan-medverka/"
+        },
+        {
+          "title": "Inför Varberg–Örgryte: Ekblom största frågetecknet (bollsvenskan.se)",
+          "url": "https://bollsvenskan.se/infor-varberg-orgryte-ekblom-storsta-fragetecknet-beslut-om-dyrestam-och-parker-i-morgon/"
+        },
+        {
+          "title": "Öis-tränaren ger skadeläge inför kvalet mot Varberg (SportExpressen via Head Topics)",
+          "url": "https://se.headtopics.com/news/ois-tranaren-ger-skadelage-infor-kvalet-mot-varberg-90382780"
+        },
+        {
+          "title": "Påskbergsvallen godkänd för kval (bollsvenskan.se)",
+          "url": "https://bollsvenskan.se/paskbergsvallen-godkand-for-kval-torsdagsmotet-varberg-ois-spelas-i-varberg-match-saver-och-bevattningsforbud-galler/"
+        },
+        {
+          "title": "Varbergs besked: här spelas Öis första kvalmatch (GP)",
+          "url": "https://www.gp.se/sport/fotboll/orgryte-is/varbergs-besked-har-spelas-ois-forsta-kvalmatch.d7abd67a-2174-5f79-80aa-a37747538f22"
+        },
+        {
+          "title": "De åker ur allsvenskan (TV4)",
+          "url": "https://www.tv4.se/artikel/3xJie5wkDcIAzesXRSt5rW/de-aker-ur-allsvenskan"
+        },
+        {
+          "title": "Varbergs BoIS FC vs Örgryte match facts (FotMob)",
+          "url": "https://www.fotmob.com/livescores/3542617/matchfacts/varbergs-bois-fc-vs-%C3%B6rgryte"
+        },
+        {
+          "title": "Örgryte team overview (FotMob)",
+          "url": "https://www.fotmob.com/teams/10002/overview"
+        },
+        {
+          "title": "Varbergs BoIS team overview (FotMob)",
+          "url": "https://www.fotmob.com/es-419/teams/6692/overview/varbergs-bois-fc"
+        },
+        {
+          "title": "Superettan 2026 table (FotMob)",
+          "url": "https://www.fotmob.com/teams/8500/table/ljungskile"
+        },
+        {
+          "title": "Joakim Sars referee stats (StatsHub)",
+          "url": "https://statshub.com/referee/joakim-sars/790668"
+        },
+        {
+          "title": "Victor Salwen coach profile (LiveSoccer24)",
+          "url": "https://www.livesoccer24.com/coach/28512/victor-salwen"
+        }
+      ],
+      "odds": {
+        "h": 2.67,
+        "d": 3.39,
+        "a": 2.73,
+        "ou": {
+          "0.5": [
+            1.059,
+            11.46
+          ],
+          "1.5": [
+            1.271,
+            3.85
+          ],
+          "2.5": [
+            1.909,
+            1.961
+          ],
+          "3.5": [
+            3.13,
+            1.375
+          ],
+          "4.5": [
+            5.87,
+            1.144
+          ]
+        },
+        "btts": [
+          1.675,
+          2.24
+        ],
+        "ah": [
+          {
+            "line": -0.5,
+            "home": 2.66,
+            "away": 1.512
+          },
+          {
+            "line": 0,
+            "home": 1.925,
+            "away": 1.961
+          },
+          {
+            "line": 0.5,
+            "home": 1.497,
+            "away": 2.72
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.555,
+            2.33
+          ],
+          "10.5": [
+            1.917,
+            1.877
+          ],
+          "11.5": [
+            2.35,
+            1.543
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-03 14:48 UTC"
+      },
+      "referee": {
+        "name": "Joakim Sars",
+        "note": "Appointment from the FotMob match page. Stats from StatsHub: 9 Allsvenskan games, 43 yellows, 0 reds, 5 penalties. The page does not say which season these cover, and it lists no fouls.",
+        "games": 9,
+        "yellowsPg": 4.78,
+        "redsPg": 0
+      },
+      "form20": {
+        "home": {
+          "gf": 1.67,
+          "ga": 1.23,
+          "games": 30
+        },
+        "away": {
+          "gf": 1.27,
+          "ga": 2.07,
+          "games": 30
+        }
+      }
     },
     {
       "id": "lyn-nor",
@@ -561,7 +1369,7 @@
         "name": "FC Nordsjaelland",
         "short": "Nordsjaelland"
       },
-      "context": "Not priced yet: the odds request for this league is running; don't bet from them until prices appear.",
+      "context": "Danish Cup quarter-final, first leg (the return is in Farum on 14 Dec), so a draw stands tonight. Both are Superliga sides: Lyngby 11th (2-5-9, 22-35 in 16 games), Nordsjaelland 4th (7-5-4, 32-20). They also meet in the league on Sunday, so rotation is likely; their league meeting at Lyngby on 18 Oct ended 3-3. No team news, predicted XIs or referee found. Form from football-data.co.uk. Pinnacle prices from 3 Dec 14:37 UTC.",
       "news": [],
       "lineups": {
         "status": "pending",
@@ -576,6 +1384,30 @@
         {
           "title": "football-data.co.uk results and match stats (Lyngby, Nordsjaelland: last 16 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Lyngby vs FC Nordsjaelland predictions 03 Dec 2026 (footballpredictions.ai)",
+          "url": "https://footballpredictions.ai/football-predictions/lyngby-vs-fc-nordsjaelland-predictions-tips-03-dec-2026/"
+        },
+        {
+          "title": "Nordsjaelland vs Lyngby Superligaen preview, standings and top scorers (kickoff.co.uk)",
+          "url": "https://www.kickoff.co.uk/danish-superligaen-predictions-stats-odds/nordsjalland-vs-lyngby/"
+        },
+        {
+          "title": "FC Nordsjaelland vs Lyngby BK match stats 2026-12-06 (planetsport)",
+          "url": "https://livesoccer.planetsport.com/live/soccer/match-detail/denmark-superligaen-fc-nordsjaelland-vs-lyngby-bk/2026-12-06/3274753/teamhistory"
+        },
+        {
+          "title": "Betano Pokalen champions FC Midtjylland to face FC Copenhagen in Danish Cup quarter-final (flashscore)",
+          "url": "https://www.flashscore.com/news/soccer-betano-pokalen-champions-fc-midtjylland-to-face-fc-copenhagen-in-danish-cup-quarter-final/OlIkkbQ0/"
+        },
+        {
+          "title": "FC Nordsjaelland - Lyngby BK, Coupe du Danemark, 14 December 2026 (sportytrader, search listing only)",
+          "url": "https://www.sportytrader.com/resultat-direct/fc-nordsjaelland-lyngby-bk-8958233/"
+        },
+        {
+          "title": "FC Nordsjaelland vs Lyngby Boldklub, Danish Cup, Farum Park (footballticketnet, search listing only)",
+          "url": "https://www.footballticketnet.com/da/danish-cup/fc-nordsjaelland-vs-lyngby-boldklub-farum-park-football-tickets/event/135836"
         }
       ],
       "form20": {
@@ -654,7 +1486,7 @@
         "name": "Sassuolo Calcio",
         "short": "Sassuolo Calcio"
       },
-      "context": "Coppa Italia single-leg tie; the markets settle on 90 minutes. No current team news found this morning, so lineups are pending and the automatic ESPN list sets starters from season starts (cup rotation is possible). Juventus score 1.3 and concede 1.0 per game over their last 20 league games, Sassuolo 1.2 and 2.0. Corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 14:25 UTC.",
+      "context": "Coppa Italia round of 16, single game: level after 90 minutes goes straight to penalties, and the markets settle on 90 minutes. Juventus are without Grabara, Locatelli, Khephren Thuram and Yildiz; Kelly took an ankle knock but is in the squad, Nico González and Milik are back, and Kolo Muani (banned in Serie A) can play. Sassuolo are without Boloca, Koné, Adzic, Leysen and Volpato, with Thorstvedt and Bakola doubts, and visit Venezia in a relegation game on Sunday. Both coaches plan rotation and the predicted XIs differ between outlets; these are Sky Sport's (2 Dec). Referee Davide Di Marco: 4.14 yellows, 0 reds and 23.3 fouls per game over 7 games. Juventus score 1.3 and concede 1.0 per game over their last 20 league games, Sassuolo 1.2 and 2.0. Corners, fouls and cards from football-data.co.uk. Pinnacle prices from 3 Dec 14:37 UTC.",
       "odds": {
         "h": 1.319,
         "d": 5.88,
@@ -732,14 +1564,72 @@
         },
         "book": "Pinnacle via OddsPapi, 2026-12-03 14:37 UTC"
       },
-      "news": [],
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Grabara, Locatelli, Khephren Thuram, Yildiz (all left out of the 25-man squad; reasons not given).",
+          "src": "sassuolonews.net"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Kelly took an ankle knock in a challenge and was assessed on matchday morning. He is in the 25-man squad.",
+          "src": "sassuolonews.net / Corriere dello Sport"
+        },
+        {
+          "team": "home",
+          "tag": "back",
+          "text": "Back: Nico Gonzalez is available again. Milik returns to the squad after a muscle injury; his last appearance was 6 April 2026 v Genoa. He can only play in the Coppa Italia.",
+          "src": "Corriere dello Sport / Spalletti press conference"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Boloca, Kone, Adzic (long-term), Leysen, Volpato (new physical problem after the Napoli game, back in the group from Friday).",
+          "src": "sassuolonews.net / D'Aversa press conference"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Doubts: Thorstvedt (not 100% fit) and Bakola (returning from a physical problem). D'Aversa said he has 'numerical problems in midfield'.",
+          "src": "sassuolonews.net (D'Aversa press conference)"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "Sky Sport Italia, 2026-12-02",
         "home": {
-          "xi": []
+          "formation": "3-4-2-1",
+          "xi": [
+            "Guglielmo Vicario",
+            "Federico Gatti",
+            "Bremer",
+            "Jhon Lucumí",
+            "Andrea Cambiaso",
+            "Douglas Luiz",
+            "Pape Matar Sarr",
+            "Juan Cabal",
+            "Francisco Conceição",
+            "Kerim Alajbegovic",
+            "Randal Kolo Muani"
+          ]
         },
         "away": {
-          "xi": []
+          "formation": "4-3-3",
+          "xi": [
+            "Stefano Turati",
+            "Simone Cinquegrano",
+            "Duje Caleta-Car",
+            "Cas Odenthal",
+            "Josh Doig",
+            "Darryl Bakola",
+            "Luca Lipani",
+            "Ibrahim Sulemana",
+            "Benjamín Domínguez",
+            "Sebastiano Esposito",
+            "Armand Laurienté"
+          ]
         }
       },
       "sources": [
@@ -754,6 +1644,46 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Juventus Sassuolo, le probabili formazioni dell'ottavo di Coppa Italia (Sky Sport, 2 Dec)",
+          "url": "https://sport.sky.it/calcio/coppa-italia/2026/12/02/juventus-sassuolo-probabili-formazioni-ottavi"
+        },
+        {
+          "title": "Juventus-Sassuolo probabili formazioni Coppa Italia (sassuolonews, 3 Dec)",
+          "url": "https://www.sassuolonews.net/news/juventus-sassuolo-probabili-formazioni-coppa-italia-vederla-tv-streaming-26-27-67402"
+        },
+        {
+          "title": "Juventus-Sassuolo, probabili formazioni: turnover per Spalletti e D'Aversa (sassuolonews, 2 Dec)",
+          "url": "https://www.sassuolonews.net/news/juventus-sassuolo-probabili-formazioni-coppa-italia-turnover-spalletti-aversa-67388"
+        },
+        {
+          "title": "Spalletti conferenza stampa pre Juventus-Sassuolo",
+          "url": "https://www.sassuolonews.net/news/spalletti-conferenza-stampa-pre-juventus-sassuolo-coppa-italia-26-27-67394"
+        },
+        {
+          "title": "D'Aversa conferenza stampa pre Juventus-Sassuolo",
+          "url": "https://www.sassuolonews.net/news/sn-aversa-conferenza-stampa-pre-juventus-sassuolo-coppa-italia-live-26-27-67389"
+        },
+        {
+          "title": "Juventus-Sassuolo convocati Coppa Italia: nove assenti",
+          "url": "https://www.sassuolonews.net/news/juventus-sassuolo-convocati-coppa-italia-assenti-tornano-nico-gonzalez-milik-67420"
+        },
+        {
+          "title": "Juve, i convocati per il Sassuolo: si rivede Milik (Corriere dello Sport)",
+          "url": "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/03-153010055/juve_i_convocati_per_il_sassuolo_in_coppa_italia_si_rivede_milik"
+        },
+        {
+          "title": "Juve-Sassuolo negli ottavi: le probabili formazioni (Sportmediaset)",
+          "url": "https://www.sportmediaset.mediaset.it/calcio/coppa-italia/juve-sassuolo-negli-ottavi-di-coppa-italia-le-probabili-formazioni-diretta-su-italia-1-_119673271-202602k.shtml"
+        },
+        {
+          "title": "Coppa Italia 2026/27: date and kick-off time for Juventus round of 16 tie (juventus.com)",
+          "url": "https://www.juventus.com/en/news/articles/coppa-italia-2026-27-date-and-kick-off-time-for-juventus-round-of-16-tie"
+        },
+        {
+          "title": "Davide Di Marco referee stats (playerstats.football)",
+          "url": "https://playerstats.football/referee/958"
         }
       ],
       "form20": {
@@ -798,7 +1728,7 @@
           {
             "name": "Guglielmo Vicario",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -809,9 +1739,22 @@
             "mins": 1169
           },
           {
+            "name": "Juan Cabal",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 5,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.64,
+            "sot90": 0.99,
+            "fouls90": 0.99,
+            "tackles90": 2.3,
+            "mins": 274
+          },
+          {
             "name": "Jhon Lucumí",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 5,
             "goals": 0,
             "assists": 0,
@@ -824,7 +1767,7 @@
           {
             "name": "Bremer",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 12,
             "goals": 3,
             "assists": 0,
@@ -835,22 +1778,48 @@
             "mins": 1170
           },
           {
-            "name": "Pierre Kalulu",
+            "name": "Andrea Cambiaso",
             "pos": "DF",
-            "start": 0.9,
-            "shots": 3,
+            "start": 0.85,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.61,
+            "sot90": 0.31,
+            "fouls90": 1.53,
+            "tackles90": 3.06,
+            "mins": 294
+          },
+          {
+            "name": "Federico Gatti",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 4,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.75,
+            "sot90": 0.44,
+            "fouls90": 1.31,
+            "tackles90": 1.75,
+            "mins": 206
+          },
+          {
+            "name": "Pape Matar Sarr",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 4,
             "goals": 0,
             "assists": 0,
-            "shots90": 0.25,
-            "sot90": 0.08,
-            "fouls90": 0.5,
-            "tackles90": 2.18,
-            "mins": 1071
+            "shots90": 0.85,
+            "sot90": 0.21,
+            "fouls90": 0.85,
+            "tackles90": 3.2,
+            "mins": 422
           },
           {
             "name": "Douglas Luiz",
             "pos": "MF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 22,
             "goals": 1,
             "assists": 2,
@@ -863,7 +1832,7 @@
           {
             "name": "Randal Kolo Muani",
             "pos": "FW",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 22,
             "goals": 2,
             "assists": 2,
@@ -875,61 +1844,9 @@
             "mins": 1025
           },
           {
-            "name": "Weston McKennie",
-            "pos": "MF",
-            "start": 0.82,
-            "shots": 8,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.91,
-            "sot90": 0.23,
-            "fouls90": 0.57,
-            "tackles90": 1.25,
-            "mins": 793
-          },
-          {
-            "name": "Zeki Çelik",
-            "pos": "DF",
-            "start": 0.74,
-            "shots": 4,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.48,
-            "sot90": 0,
-            "fouls90": 1.07,
-            "tackles90": 2.5,
-            "mins": 756
-          },
-          {
-            "name": "Kerim Alajbegovic",
-            "pos": "FW",
-            "start": 0.59,
-            "shots": 22,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 3.7,
-            "sot90": 1.35,
-            "fouls90": 1.01,
-            "tackles90": 0.84,
-            "mins": 535
-          },
-          {
-            "name": "Teun Koopmeiners",
-            "pos": "MF",
-            "start": 0.51,
-            "shots": 11,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 1.65,
-            "sot90": 0.6,
-            "fouls90": 1.5,
-            "tackles90": 2.1,
-            "mins": 600
-          },
-          {
             "name": "Francisco Conceição",
             "pos": "FW",
-            "start": 0.51,
+            "start": 0.85,
             "shots": 15,
             "goals": 1,
             "assists": 1,
@@ -940,9 +1857,61 @@
             "mins": 452
           },
           {
+            "name": "Kerim Alajbegovic",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 22,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 3.7,
+            "sot90": 1.35,
+            "fouls90": 1.01,
+            "tackles90": 0.84,
+            "mins": 535
+          },
+          {
+            "name": "Zeki Çelik",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.48,
+            "sot90": 0,
+            "fouls90": 1.07,
+            "tackles90": 2.5,
+            "mins": 756
+          },
+          {
+            "name": "Weston McKennie",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 8,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.91,
+            "sot90": 0.23,
+            "fouls90": 0.57,
+            "tackles90": 1.25,
+            "mins": 793
+          },
+          {
+            "name": "Teun Koopmeiners",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 11,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 1.65,
+            "sot90": 0.6,
+            "fouls90": 1.5,
+            "tackles90": 2.1,
+            "mins": 600
+          },
+          {
             "name": "Nico González",
             "pos": "FW",
-            "start": 0.43,
+            "start": 0.15,
             "shots": 12,
             "goals": 1,
             "assists": 0,
@@ -953,128 +1922,37 @@
             "mins": 355
           },
           {
-            "name": "Pape Matar Sarr",
-            "pos": "MF",
-            "start": 0.36,
-            "shots": 4,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.85,
-            "sot90": 0.21,
-            "fouls90": 0.85,
-            "tackles90": 3.2,
-            "mins": 422
-          },
-          {
-            "name": "Nick Woltemade",
+            "name": "Jérémie Boga",
             "pos": "FW",
-            "start": 0.36,
-            "shots": 14,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 2.42,
-            "sot90": 0.87,
-            "fouls90": 1.56,
-            "tackles90": 0.52,
-            "mins": 520
-          },
-          {
-            "name": "Juan Cabal",
-            "pos": "DF",
-            "start": 0.28,
+            "start": 0.15,
             "shots": 5,
             "goals": 1,
             "assists": 0,
-            "shots90": 1.64,
-            "sot90": 0.99,
-            "fouls90": 0.99,
-            "tackles90": 2.3,
-            "mins": 274
+            "shots90": 1.87,
+            "sot90": 0.75,
+            "fouls90": 1.12,
+            "tackles90": 2.24,
+            "mins": 241
           },
           {
-            "name": "Andrea Cambiaso",
-            "pos": "DF",
-            "start": 0.28,
-            "shots": 2,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.61,
-            "sot90": 0.31,
-            "fouls90": 1.53,
-            "tackles90": 3.06,
-            "mins": 294
-          },
-          {
-            "name": "Manuel Locatelli",
-            "pos": "MF",
-            "start": 0.28,
-            "shots": 2,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.67,
-            "sot90": 0,
-            "fouls90": 2.67,
-            "tackles90": 1.67,
-            "mins": 270
-          },
-          {
-            "name": "Federico Gatti",
-            "pos": "DF",
-            "start": 0.2,
-            "shots": 4,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 1.75,
-            "sot90": 0.44,
-            "fouls90": 1.31,
-            "tackles90": 1.75,
-            "mins": 206
+            "name": "Edon Zhegrova",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 19,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 5.04,
+            "sot90": 2.65,
+            "fouls90": 1.06,
+            "tackles90": 1.33,
+            "mins": 339
           }
         ],
         "away": [
           {
-            "name": "Josh Doig",
-            "pos": "DF",
-            "start": 0.9,
-            "shots": 9,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.88,
-            "sot90": 0.1,
-            "fouls90": 0.49,
-            "tackles90": 2.24,
-            "mins": 924
-          },
-          {
-            "name": "Nemanja Matic",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 6,
-            "goals": 0,
-            "assists": 2,
-            "shots90": 0.59,
-            "sot90": 0.1,
-            "fouls90": 0.69,
-            "tackles90": 2.18,
-            "mins": 910
-          },
-          {
-            "name": "Armand Laurienté",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 44,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 3.71,
-            "sot90": 0.93,
-            "fouls90": 0.93,
-            "tackles90": 0.84,
-            "mins": 1068
-          },
-          {
-            "name": "Arijanet Muric",
+            "name": "Stefano Turati",
             "pos": "GK",
-            "start": 0.88,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -1082,38 +1960,12 @@
             "sot90": 0,
             "fouls90": 0,
             "tackles90": 0,
-            "mins": 900
-          },
-          {
-            "name": "Domenico Berardi",
-            "pos": "FW",
-            "start": 0.8,
-            "shots": 20,
-            "goals": 2,
-            "assists": 0,
-            "shots90": 2.25,
-            "sot90": 1.35,
-            "fouls90": 0.68,
-            "tackles90": 1.8,
-            "mins": 800
-          },
-          {
-            "name": "Sebastiano Esposito",
-            "pos": "FW",
-            "start": 0.72,
-            "shots": 8,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 1.27,
-            "sot90": 0.48,
-            "fouls90": 1.91,
-            "tackles90": 1.91,
-            "mins": 565
+            "mins": 270
           },
           {
             "name": "Duje Caleta-Car",
             "pos": "DF",
-            "start": 0.63,
+            "start": 0.85,
             "shots": 3,
             "goals": 0,
             "assists": 0,
@@ -1124,35 +1976,61 @@
             "mins": 630
           },
           {
-            "name": "Jay Idzes",
+            "name": "Josh Doig",
             "pos": "DF",
-            "start": 0.63,
+            "start": 0.85,
+            "shots": 9,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.88,
+            "sot90": 0.1,
+            "fouls90": 0.49,
+            "tackles90": 2.24,
+            "mins": 924
+          },
+          {
+            "name": "Cas Odenthal",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 4,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.08,
+            "sot90": 0.54,
+            "fouls90": 0.81,
+            "tackles90": 1.62,
+            "mins": 334
+          },
+          {
+            "name": "Sulemana",
+            "pos": "MF",
+            "start": 0.85,
             "shots": 3,
             "goals": 0,
             "assists": 0,
-            "shots90": 0.43,
+            "shots90": 0.83,
             "sot90": 0,
-            "fouls90": 1.3,
-            "tackles90": 0.43,
-            "mins": 621
+            "fouls90": 0.55,
+            "tackles90": 1.11,
+            "mins": 325
           },
           {
-            "name": "Kristian Thorstvedt",
+            "name": "Luca Lipani",
             "pos": "MF",
-            "start": 0.63,
-            "shots": 14,
-            "goals": 1,
+            "start": 0.85,
+            "shots": 2,
+            "goals": 0,
             "assists": 0,
-            "shots90": 2.14,
-            "sot90": 0.92,
-            "fouls90": 1.07,
-            "tackles90": 1.99,
-            "mins": 589
+            "shots90": 0.57,
+            "sot90": 0,
+            "fouls90": 1.15,
+            "tackles90": 2.87,
+            "mins": 314
           },
           {
             "name": "Darryl Bakola",
             "pos": "MF",
-            "start": 0.63,
+            "start": 0.85,
             "shots": 8,
             "goals": 0,
             "assists": 2,
@@ -1165,7 +2043,7 @@
           {
             "name": "Simone Cinquegrano",
             "pos": "MF",
-            "start": 0.63,
+            "start": 0.85,
             "shots": 7,
             "goals": 0,
             "assists": 1,
@@ -1176,35 +2054,87 @@
             "mins": 620
           },
           {
-            "name": "Vasilije Adzic",
-            "pos": "MF",
-            "start": 0.55,
-            "shots": 12,
-            "goals": 3,
+            "name": "Armand Laurienté",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 44,
+            "goals": 2,
             "assists": 1,
-            "shots90": 2.42,
-            "sot90": 1.01,
-            "fouls90": 1.41,
-            "tackles90": 1.41,
-            "mins": 447
+            "shots90": 3.71,
+            "sot90": 0.93,
+            "fouls90": 0.93,
+            "tackles90": 0.84,
+            "mins": 1068
           },
           {
-            "name": "Fedde Leysen",
-            "pos": "DF",
-            "start": 0.47,
-            "shots": 2,
-            "goals": 0,
+            "name": "Sebastiano Esposito",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 8,
+            "goals": 2,
             "assists": 1,
-            "shots90": 0.45,
-            "sot90": 0,
-            "fouls90": 0.9,
-            "tackles90": 2.01,
-            "mins": 402
+            "shots90": 1.27,
+            "sot90": 0.48,
+            "fouls90": 1.91,
+            "tackles90": 1.91,
+            "mins": 565
+          },
+          {
+            "name": "Benjamín Domínguez",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.87,
+            "sot90": 0.47,
+            "fouls90": 0.47,
+            "tackles90": 2.8,
+            "mins": 193
+          },
+          {
+            "name": "Nemanja Matic",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 6,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.59,
+            "sot90": 0.1,
+            "fouls90": 0.69,
+            "tackles90": 2.18,
+            "mins": 910
+          },
+          {
+            "name": "Kristian Thorstvedt",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 14,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.14,
+            "sot90": 0.92,
+            "fouls90": 1.07,
+            "tackles90": 1.99,
+            "mins": 589
+          },
+          {
+            "name": "Domenico Berardi",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 20,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.25,
+            "sot90": 1.35,
+            "fouls90": 0.68,
+            "tackles90": 1.8,
+            "mins": 800
           },
           {
             "name": "Kieron Bowie",
             "pos": "FW",
-            "start": 0.47,
+            "start": 0.15,
             "shots": 18,
             "goals": 1,
             "assists": 0,
@@ -1213,58 +2143,6 @@
             "fouls90": 1.64,
             "tackles90": 0.55,
             "mins": 659
-          },
-          {
-            "name": "Sebastian Walukiewicz",
-            "pos": "DF",
-            "start": 0.38,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.25,
-            "sot90": 0,
-            "fouls90": 0.25,
-            "tackles90": 1.27,
-            "mins": 355
-          },
-          {
-            "name": "Ignace van der Brempt",
-            "pos": "DF",
-            "start": 0.38,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.23,
-            "sot90": 0,
-            "fouls90": 1.88,
-            "tackles90": 2.58,
-            "mins": 383
-          },
-          {
-            "name": "Stefano Turati",
-            "pos": "GK",
-            "start": 0.3,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0,
-            "mins": 270
-          },
-          {
-            "name": "Fali Candé",
-            "pos": "DF",
-            "start": 0.3,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.36,
-            "sot90": 0.36,
-            "fouls90": 2.85,
-            "tackles90": 0.71,
-            "mins": 253
           }
         ]
       },
@@ -1280,6 +2158,14 @@
           "goals": 15,
           "assists": 9
         }
+      },
+      "referee": {
+        "name": "Davide Di Marco",
+        "note": "Appointment per sassuolonews.net (VAR Paterna). Stats from playerstats.football for 2026/27: Serie A 2, Serie B 4, Coppa Italia 1. Fouls cover only the 6 games with data.",
+        "games": 7,
+        "yellowsPg": 4.14,
+        "redsPg": 0,
+        "foulsPg": 23.3
       }
     },
     {
@@ -1294,7 +2180,7 @@
         "name": "Fulham FC",
         "short": "Fulham FC"
       },
-      "context": "Rotowire predicted XIs. Tottenham are without Savio, Mykhailo Mudryk, Wilson Odobert, Xavi Simons and Mathys Tel; Tosin Adarabioyo, Lucas Bergvall and James Maddison are doubts. Fulham are without Joachim Andersen, Oscar Bobb, Benjamin Lecomte and Emile Smith Rowe. Tottenham score 1.1 and concede 1.05 per game over their last 20 league games, Fulham 0.95 and 1.15. The news predates the prices, so no adjustment. Referee Paul Tierney: 3.5 yellows, 0.1 reds, 22.9 fouls per game over 30 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 2 Dec 14:25 UTC.",
+      "context": "Rotowire predicted XIs. Tottenham are without Savio, Mykhailo Mudryk, Wilson Odobert, Xavi Simons and Mathys Tel; Tosin Adarabioyo, Lucas Bergvall and James Maddison are doubts. Fulham are without Joachim Andersen, Oscar Bobb, Benjamin Lecomte and Emile Smith Rowe. Tottenham score 1.1 and concede 1.05 per game over their last 20 league games, Fulham 0.95 and 1.15. The news predates the prices, so no adjustment. Referee Paul Tierney: 3.5 yellows, 0.1 reds, 22.9 fouls per game over 30 games. Form, corners, fouls and cards from football-data.co.uk (each side's last 20 league games). Pinnacle prices from 3 Dec 14:37 UTC.",
       "odds": {
         "h": 1.787,
         "d": 3.83,
