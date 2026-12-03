@@ -102,7 +102,7 @@
     }
   },
   "watch": {
-    "note": "Leagues fetched each morning (main book) so the daily build can pick games. Basketball and hockey pages paused 21 Nov (user request), but the NBA and NHL are watched again from 26 Nov so their skeleton files keep coming and the Grade Action can grade them (user request: more data). Football top five daily so Rotowire games are priced (max 5 IDs per request).",
+    "note": "Leagues fetched each morning (main book) so the daily build can pick games. Basketball and hockey pages paused 21 Nov (user request), the NHL is watched again from 26 Nov so its skeleton files keep coming and the Grade Action can grade them (user request: more data); the NBA was dropped from the watch list on 3 Dec (user request) so the requests go to football. Football top five daily so Rotowire games are priced (max 5 IDs per request).",
     "football": {
       "daily": [
         17,
@@ -113,9 +113,7 @@
       ]
     },
     "basketball": {
-      "daily": [
-        132
-      ]
+      "daily": []
     },
     "hockey": {
       "daily": [
