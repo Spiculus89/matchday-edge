@@ -22,7 +22,7 @@ const now = Date.now(), at = L.updatedAt;
 const note = "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.";
 const dirs = { football: "public/data/", basketball: "public/data/basketball/", hockey: "public/data/hockey/" };
 let wrote = 0;
-for (const sport of ["football", "basketball", "hockey"]) {
+for (const sport of ["football"]) { // basketball and hockey dropped 3 Dec (user request)
   const fx = L.fixtures.filter(f => f.sport === sport && Date.parse(f.start) > now + 10 * 60e3 && Date.parse(f.start) < now + 30 * 3600e3 && f.odds && (f.odds.pinnacle || f.odds["admiralbet.ba"]));
   if (sport !== "football") fx.splice(0, fx.length, ...fx.filter(f => LEAGUE[f.tournamentId]));
   const rank = f => sport === "football" ? (FB_RANK.indexOf(f.tournamentId) + 1 || 99) : (f.tournamentId === 132 || f.tournamentId === 234 ? 0 : 1);

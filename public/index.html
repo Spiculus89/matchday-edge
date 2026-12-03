@@ -250,6 +250,7 @@
       '<div class="probbar"><div class="bar num" role="img" aria-label="Model: ' + esc(m.home.name) + " " + pct(mk.home) + ", draw " + pct(mk.draw) + ", " + esc(m.away.name) + " " + pct(mk.away) + '">' +
       '<div class="h" style="width:' + (mk.home * 100).toFixed(1) + '%">' + pct(mk.home) + '</div><div class="d" style="width:' + (mk.draw * 100).toFixed(1) + '%">' + pct(mk.draw) + '</div><div class="a" style="width:' + (mk.away * 100).toFixed(1) + '%">' + pct(mk.away) + "</div></div>" +
       '<div class="barlegend num"><span>Model: home · draw · away</span>' + (mp ? "<span>Bookmaker (margin removed): " + pct(mp[0]) + " · " + pct(mp[1]) + " · " + pct(mp[2]) + "</span>" : "") + (m.benchmarks && m.benchmarks.statz ? "<span>Statz model: " + pct(m.benchmarks.statz.h) + " · " + pct(m.benchmarks.statz.d) + " · " + pct(m.benchmarks.statz.a) + "</span>" : "") + "</div></div>" +
+      (m.preview ? '<div class="preview"><b>Preview</b> ' + esc(m.preview) + "</div>" : "") +
       '<p class="context">' + esc(m.context || "") + "</p>" +
       '<div class="mbody">' + livePanel(m) +
         '<div class="panel"><h3>Bet slip <small>one pick per market</small></h3>' + topBet(r) + slipTable(m, r) +

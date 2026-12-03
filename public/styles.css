@@ -92,6 +92,8 @@ header.top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-cont
 .team .xg b { color: var(--ink); font: 700 18px var(--display); }
 .vs { font: 600 14px var(--display); color: var(--muted); text-transform: uppercase; }
 .context { padding: 0 20px 12px; color: var(--muted); font-size: 14px; max-width: 80ch; }
+.preview { margin: 4px 20px 10px; padding: 10px 14px; background: var(--pitch-soft); border-left: 3px solid var(--pitch); border-radius: 6px; font-size: 15px; line-height: 1.5; max-width: 80ch; }
+.preview b { font: 700 13px var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--pitch); margin-right: 6px; }
 .probbar { margin: 4px 20px 6px; }
 .bar { display: flex; height: 30px; border-radius: 6px; overflow: hidden; font: 700 14px var(--display); }
 .bar > div { display: flex; align-items: center; justify-content: center; color: #fff; min-width: 34px; }
