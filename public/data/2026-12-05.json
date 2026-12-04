@@ -1,0 +1,7407 @@
+{
+  "date": "2026-12-05",
+  "updated": "2026-12-04T11:31:45.135Z",
+  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
+  "skeleton": true,
+  "matches": [
+    {
+      "id": "che-liv",
+      "competition": "Premier League (England)",
+      "kickoff": "2026-12-05T12:30:00.000Z",
+      "home": {
+        "name": "Chelsea FC",
+        "short": "Chelsea FC"
+      },
+      "away": {
+        "name": "Liverpool FC",
+        "short": "Liverpool FC"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 3.41,
+        "d": 3.92,
+        "a": 2.07,
+        "ou": {
+          "0.5": [
+            1.033,
+            18.1
+          ],
+          "2.5": [
+            1.515,
+            2.66
+          ],
+          "3.5": [
+            2.24,
+            1.694
+          ]
+        },
+        "btts": [
+          1.458,
+          2.83
+        ],
+        "ah": [
+          {
+            "line": 0,
+            "home": 2.58,
+            "away": 1.558
+          },
+          {
+            "line": 0.5,
+            "home": 1.833,
+            "away": 2.07
+          },
+          {
+            "line": 1,
+            "home": 1.446,
+            "away": 2.9
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.724,
+            2.11
+          ],
+          "10.5": [
+            2.14,
+            1.699
+          ]
+        },
+        "cards": {
+          "4.5": [
+            1.671,
+            2.19
+          ],
+          "5.5": [
+            2.3,
+            1.609
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Chelsea, Liverpool: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.45,
+          "ga": 1.9,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.7,
+          "ga": 1.15,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.85,
+          "ga": 1.85,
+          "corners": 4.61,
+          "fouls": 10.1,
+          "shots": 13.4,
+          "sot": 4.6
+        },
+        "away": {
+          "gf": 1.62,
+          "ga": 0.92,
+          "corners": 5.37,
+          "fouls": 12.65,
+          "shots": 16.9,
+          "sot": 5.15
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.25,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 1.9,
+          "redsPg": 0.05
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Morgan Rogers",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 30,
+            "goals": 5,
+            "assists": 2,
+            "shots90": 2.54,
+            "sot90": 0.76,
+            "fouls90": 1.02,
+            "tackles90": 1.52,
+            "mins": 1063
+          },
+          {
+            "name": "Cole Palmer",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 30,
+            "goals": 3,
+            "assists": 3,
+            "pens": true,
+            "shots90": 2.55,
+            "sot90": 0.76,
+            "fouls90": 1.02,
+            "tackles90": 1.19,
+            "mins": 1060
+          },
+          {
+            "name": "Levi Colwill",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.41,
+            "sot90": 0,
+            "fouls90": 0.93,
+            "tackles90": 1.14,
+            "mins": 871
+          },
+          {
+            "name": "Pedro Neto",
+            "pos": "FW",
+            "start": 0.88,
+            "shots": 19,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 1.99,
+            "sot90": 1.36,
+            "fouls90": 1.25,
+            "tackles90": 1.57,
+            "mins": 861
+          },
+          {
+            "name": "Emiliano Martínez",
+            "pos": "GK",
+            "start": 0.72,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 705
+          },
+          {
+            "name": "Wesley Fofana",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.42,
+            "sot90": 0.14,
+            "fouls90": 0.98,
+            "tackles90": 1.4,
+            "mins": 641
+          },
+          {
+            "name": "Josh Acheampong",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.37,
+            "sot90": 0.12,
+            "fouls90": 0.61,
+            "tackles90": 3.04,
+            "mins": 739
+          },
+          {
+            "name": "Romeo Lavia",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 6,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.84,
+            "sot90": 0.28,
+            "fouls90": 0.98,
+            "tackles90": 2.66,
+            "mins": 642
+          },
+          {
+            "name": "Maxence Lacroix",
+            "pos": "DF",
+            "start": 0.63,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.43,
+            "sot90": 0.14,
+            "fouls90": 0.85,
+            "tackles90": 1.7,
+            "mins": 634
+          },
+          {
+            "name": "Moisés Caicedo",
+            "pos": "MF",
+            "start": 0.63,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.32,
+            "sot90": 0,
+            "fouls90": 1.3,
+            "tackles90": 1.95,
+            "mins": 554
+          },
+          {
+            "name": "Jorrel Hato",
+            "pos": "DF",
+            "start": 0.55,
+            "shots": 1,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.22,
+            "sot90": 0,
+            "fouls90": 0.65,
+            "tackles90": 2.61,
+            "mins": 414
+          },
+          {
+            "name": "Jordan Henderson",
+            "pos": "MF",
+            "start": 0.55,
+            "shots": 6,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 0.9,
+            "sot90": 0.45,
+            "fouls90": 0.3,
+            "tackles90": 0.6,
+            "mins": 600
+          },
+          {
+            "name": "João Pedro",
+            "pos": "FW",
+            "start": 0.55,
+            "shots": 16,
+            "goals": 5,
+            "assists": 3,
+            "shots90": 2.76,
+            "sot90": 1.38,
+            "fouls90": 1.21,
+            "tackles90": 0.35,
+            "mins": 521
+          },
+          {
+            "name": "Pep Chavarría",
+            "pos": "DF",
+            "start": 0.47,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.16,
+            "sot90": 0,
+            "fouls90": 1.13,
+            "tackles90": 1.46,
+            "mins": 556
+          },
+          {
+            "name": "Mike Penders",
+            "pos": "GK",
+            "start": 0.3,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 285
+          },
+          {
+            "name": "Reece James",
+            "pos": "DF",
+            "start": 0.3,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 2.47,
+            "sot90": 1.23,
+            "fouls90": 0.92,
+            "tackles90": 0.62,
+            "mins": 292
+          },
+          {
+            "name": "Malo Gusto",
+            "pos": "DF",
+            "start": 0.3,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.83,
+            "sot90": 0.28,
+            "fouls90": 0.28,
+            "tackles90": 1.67,
+            "mins": 324
+          },
+          {
+            "name": "Emmanuel Emegha",
+            "pos": "FW",
+            "start": 0.13,
+            "shots": 3,
+            "goals": 3,
+            "assists": 0,
+            "mins": 112
+          }
+        ],
+        "away": [
+          {
+            "name": "Alisson Becker",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0.08,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
+            "name": "Virgil van Dijk",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 9,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.75,
+            "sot90": 0.17,
+            "fouls90": 0.67,
+            "tackles90": 0.83,
+            "mins": 1080
+          },
+          {
+            "name": "Milos Kerkez",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.36,
+            "sot90": 0.09,
+            "fouls90": 1.7,
+            "tackles90": 2.06,
+            "mins": 1005
+          },
+          {
+            "name": "Jérémy Jacquet",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.43,
+            "sot90": 0.09,
+            "fouls90": 1.03,
+            "tackles90": 2.5,
+            "mins": 1045
+          },
+          {
+            "name": "Florian Wirtz",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 29,
+            "goals": 2,
+            "assists": 5,
+            "shots90": 2.68,
+            "sot90": 0.74,
+            "fouls90": 1.85,
+            "tackles90": 1.29,
+            "mins": 974
+          },
+          {
+            "name": "Alexander Isak",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 34,
+            "goals": 7,
+            "assists": 0,
+            "shots90": 3.31,
+            "sot90": 1.36,
+            "fouls90": 0.49,
+            "tackles90": 0.39,
+            "mins": 925
+          },
+          {
+            "name": "Alexis Mac Allister",
+            "pos": "MF",
+            "start": 0.88,
+            "shots": 23,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.25,
+            "sot90": 0.59,
+            "fouls90": 1.37,
+            "tackles90": 2.25,
+            "mins": 920
+          },
+          {
+            "name": "Ronald Araujo",
+            "pos": "DF",
+            "start": 0.8,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.7,
+            "sot90": 0.23,
+            "fouls90": 1.17,
+            "tackles90": 1.41,
+            "mins": 766
+          },
+          {
+            "name": "Dominik Szoboszlai",
+            "pos": "MF",
+            "start": 0.8,
+            "shots": 23,
+            "goals": 3,
+            "assists": 1,
+            "pens": true,
+            "shots90": 2.75,
+            "sot90": 1.08,
+            "fouls90": 1.31,
+            "tackles90": 1.08,
+            "mins": 753
+          },
+          {
+            "name": "Bradley Barcola",
+            "pos": "FW",
+            "start": 0.8,
+            "shots": 17,
+            "goals": 0,
+            "assists": 4,
+            "shots90": 2.1,
+            "sot90": 0.12,
+            "fouls90": 1.48,
+            "tackles90": 2.22,
+            "mins": 730
+          },
+          {
+            "name": "Cody Gakpo",
+            "pos": "FW",
+            "start": 0.63,
+            "shots": 17,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 2.53,
+            "sot90": 0.45,
+            "fouls90": 1.64,
+            "tackles90": 1.34,
+            "mins": 604
+          },
+          {
+            "name": "Víctor Muñoz",
+            "pos": "FW",
+            "start": 0.47,
+            "shots": 14,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.56,
+            "sot90": 1.1,
+            "fouls90": 1.65,
+            "tackles90": 0.73,
+            "mins": 492
+          },
+          {
+            "name": "Ryan Gravenberch",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.31,
+            "sot90": 0.52,
+            "fouls90": 2.35,
+            "tackles90": 2.09,
+            "mins": 344
+          },
+          {
+            "name": "Jeremie Frimpong",
+            "pos": "DF",
+            "start": 0.3,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.63,
+            "sot90": 0,
+            "fouls90": 1.57,
+            "tackles90": 2.2,
+            "mins": 287
+          },
+          {
+            "name": "Rio Ngumoha",
+            "pos": "FW",
+            "start": 0.3,
+            "shots": 12,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 3.18,
+            "sot90": 0.53,
+            "fouls90": 1.32,
+            "tackles90": 0.53,
+            "mins": 340
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 158,
+          "goals": 22,
+          "assists": 16
+        },
+        "away": {
+          "shots": 209,
+          "goals": 18,
+          "assists": 15
+        }
+      }
+    },
+    {
+      "id": "rac-dep",
+      "competition": "LaLiga (Spain)",
+      "kickoff": "2026-12-05T13:00:00.000Z",
+      "home": {
+        "name": "Racing Santander",
+        "short": "Racing Santander"
+      },
+      "away": {
+        "name": "RC Deportivo de A Coruna",
+        "short": "Deportivo de"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 2.43,
+        "d": 3.77,
+        "a": 2.83,
+        "ou": {
+          "0.5": [
+            1.034,
+            17.8
+          ],
+          "2.5": [
+            1.537,
+            2.56
+          ],
+          "3.5": [
+            2.34,
+            1.649
+          ]
+        },
+        "btts": [
+          1.454,
+          2.85
+        ],
+        "ah": [
+          {
+            "line": -0.5,
+            "home": 2.42,
+            "away": 1.621
+          },
+          {
+            "line": 0,
+            "home": 1.806,
+            "away": 2.1
+          },
+          {
+            "line": 0.5,
+            "home": 1.473,
+            "away": 2.8
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.507,
+            2.49
+          ],
+          "10.5": [
+            1.847,
+            1.98
+          ],
+          "11.5": [
+            2.29,
+            1.598
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 2.19,
+          "d": 3.8,
+          "a": 2.86,
+          "ou": {
+            "1.5": [
+              1.13,
+              5.35
+            ],
+            "2.5": [
+              1.49,
+              2.52
+            ],
+            "3.5": [
+              2.27,
+              1.59
+            ],
+            "4.5": [
+              3.95,
+              1.22
+            ],
+            "5.5": [
+              7.75,
+              1.06
+            ]
+          },
+          "btts": [
+            1.46,
+            2.63
+          ],
+          "text": "1X2 2.19/3.8/2.86, O/U 2.5 1.49/2.52"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Santander, La Coruna: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.9,
+          "ga": 1.95,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.3,
+          "ga": 1.35,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.64,
+          "ga": 2.36,
+          "corners": 6.2,
+          "fouls": 12.7,
+          "shots": 14.6,
+          "sot": 6.3
+        },
+        "away": {
+          "gf": 1.21,
+          "ga": 1.57,
+          "corners": 5.45,
+          "fouls": 12,
+          "shots": 11.4,
+          "sot": 4.5
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.3,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 2.1,
+          "redsPg": 0.15
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Julen Agirrezabala",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.15,
+            "mins": 1170
+          },
+          {
+            "name": "Jorge Salinas",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 9,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.82,
+            "sot90": 0.27,
+            "fouls90": 1,
+            "tackles90": 3.28,
+            "mins": 987
+          },
+          {
+            "name": "Sergio Canales",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 30,
+            "goals": 2,
+            "assists": 1,
+            "pens": true,
+            "shots90": 2.78,
+            "sot90": 0.93,
+            "fouls90": 0.93,
+            "tackles90": 1.11,
+            "mins": 972
+          },
+          {
+            "name": "Iñigo Vicente",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 8,
+            "goals": 0,
+            "assists": 3,
+            "shots90": 0.68,
+            "sot90": 0.34,
+            "fouls90": 0.94,
+            "tackles90": 1.71,
+            "mins": 1055
+          },
+          {
+            "name": "Pablo Ramon",
+            "pos": "DF",
+            "start": 0.82,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.53,
+            "sot90": 0.21,
+            "fouls90": 0.64,
+            "tackles90": 2.76,
+            "mins": 847
+          },
+          {
+            "name": "Alvaro Mantilla",
+            "pos": "DF",
+            "start": 0.82,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.33,
+            "sot90": 0,
+            "fouls90": 1.33,
+            "tackles90": 2.55,
+            "mins": 811
+          },
+          {
+            "name": "Iván Martín",
+            "pos": "MF",
+            "start": 0.82,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.2,
+            "sot90": 0.1,
+            "fouls90": 1.23,
+            "tackles90": 2.15,
+            "mins": 879
+          },
+          {
+            "name": "Yassir Zabiri",
+            "pos": "FW",
+            "start": 0.82,
+            "shots": 33,
+            "goals": 11,
+            "assists": 0,
+            "shots90": 3.34,
+            "sot90": 1.82,
+            "fouls90": 1.42,
+            "tackles90": 1.11,
+            "mins": 889
+          },
+          {
+            "name": "Matteo Prati",
+            "pos": "MF",
+            "start": 0.74,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.47,
+            "sot90": 0,
+            "fouls90": 0.82,
+            "tackles90": 2.33,
+            "mins": 773
+          },
+          {
+            "name": "Jeanuël Belocian",
+            "pos": "DF",
+            "start": 0.67,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.72,
+            "sot90": 0.36,
+            "fouls90": 1.31,
+            "tackles90": 0.36,
+            "mins": 755
+          },
+          {
+            "name": "Manu",
+            "pos": "DF",
+            "start": 0.36,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.68,
+            "sot90": 0,
+            "fouls90": 1.13,
+            "tackles90": 0.91,
+            "mins": 397
+          },
+          {
+            "name": "Pedro Felipe ",
+            "pos": "DF",
+            "start": 0.36,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.55,
+            "sot90": 0,
+            "fouls90": 1.11,
+            "tackles90": 1.66,
+            "mins": 325
+          },
+          {
+            "name": "Andrés Martín",
+            "pos": "FW",
+            "start": 0.36,
+            "shots": 15,
+            "goals": 1,
+            "assists": 0,
+            "pens": true,
+            "shots90": 3.55,
+            "sot90": 1.42,
+            "fouls90": 0.95,
+            "tackles90": 1.42,
+            "mins": 380
+          },
+          {
+            "name": "Iker Luque",
+            "pos": "FW",
+            "start": 0.36,
+            "shots": 12,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 2.52,
+            "sot90": 1.05,
+            "fouls90": 2.1,
+            "tackles90": 1.26,
+            "mins": 428
+          },
+          {
+            "name": "Facundo González",
+            "pos": "DF",
+            "start": 0.28,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 2.55,
+            "tackles90": 1.82,
+            "mins": 247
+          },
+          {
+            "name": "André Almeida",
+            "pos": "MF",
+            "start": 0.28,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.36,
+            "sot90": 0.68,
+            "fouls90": 2.04,
+            "tackles90": 4.08,
+            "mins": 265
+          },
+          {
+            "name": "Asier Villalibre",
+            "pos": "FW",
+            "start": 0.28,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.05,
+            "sot90": 0.35,
+            "fouls90": 0,
+            "tackles90": 0.35,
+            "mins": 257
+          },
+          {
+            "name": "Pablo García",
+            "pos": "FW",
+            "start": 0.28,
+            "shots": 18,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 4.45,
+            "sot90": 1.73,
+            "fouls90": 0,
+            "tackles90": 0.49,
+            "mins": 364
+          }
+        ],
+        "away": [
+          {
+            "name": "Leo Román",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1170
+          },
+          {
+            "name": "Giacomo Quagliata",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.6,
+            "sot90": 0.17,
+            "fouls90": 1.37,
+            "tackles90": 0.6,
+            "mins": 1054
+          },
+          {
+            "name": "Mario Soriano Carreno",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 15,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 1.35,
+            "sot90": 0.45,
+            "fouls90": 0.9,
+            "tackles90": 1.44,
+            "mins": 999
+          },
+          {
+            "name": "Bil Nsongo",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 30,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 3.11,
+            "sot90": 0.83,
+            "fouls90": 1.45,
+            "tackles90": 1.24,
+            "mins": 869
+          },
+          {
+            "name": "Luismi Cruz",
+            "pos": "FW",
+            "start": 0.82,
+            "shots": 12,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 1.48,
+            "sot90": 0.49,
+            "fouls90": 2.22,
+            "tackles90": 2.47,
+            "mins": 730
+          },
+          {
+            "name": "Ximo Navarro",
+            "pos": "DF",
+            "start": 0.74,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.52,
+            "sot90": 0,
+            "fouls90": 0.52,
+            "tackles90": 2.19,
+            "mins": 698
+          },
+          {
+            "name": "José María Giménez",
+            "pos": "DF",
+            "start": 0.74,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.66,
+            "sot90": 0.11,
+            "fouls90": 0.87,
+            "tackles90": 1.53,
+            "mins": 824
+          },
+          {
+            "name": "Lorenzo Amatucci",
+            "pos": "MF",
+            "start": 0.74,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.21,
+            "sot90": 0.1,
+            "fouls90": 1.87,
+            "tackles90": 2.6,
+            "mins": 866
+          },
+          {
+            "name": "Pierre-Emerick Aubameyang",
+            "pos": "FW",
+            "start": 0.59,
+            "shots": 21,
+            "goals": 5,
+            "assists": 2,
+            "shots90": 2.64,
+            "sot90": 1.51,
+            "fouls90": 0.75,
+            "tackles90": 0.5,
+            "mins": 716
+          },
+          {
+            "name": "Yeremay Hernández",
+            "pos": "FW",
+            "start": 0.59,
+            "shots": 12,
+            "goals": 1,
+            "assists": 1,
+            "pens": true,
+            "shots90": 1.74,
+            "sot90": 0.87,
+            "fouls90": 0.58,
+            "tackles90": 1.74,
+            "mins": 622
+          },
+          {
+            "name": "Miguel Loureiro",
+            "pos": "DF",
+            "start": 0.51,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.32,
+            "sot90": 0.16,
+            "fouls90": 1.13,
+            "tackles90": 2.57,
+            "mins": 560
+          },
+          {
+            "name": "Adrià Altimira",
+            "pos": "DF",
+            "start": 0.51,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.16,
+            "sot90": 0,
+            "fouls90": 1.42,
+            "tackles90": 2.21,
+            "mins": 571
+          },
+          {
+            "name": "Lucas Noubi",
+            "pos": "DF",
+            "start": 0.51,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 1.5,
+            "tackles90": 1.67,
+            "mins": 540
+          },
+          {
+            "name": "Riki Rodríguez",
+            "pos": "MF",
+            "start": 0.51,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.65,
+            "sot90": 0.22,
+            "fouls90": 0.65,
+            "tackles90": 0.86,
+            "mins": 418
+          },
+          {
+            "name": "Bright Ede",
+            "pos": "DF",
+            "start": 0.43,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.59,
+            "sot90": 0,
+            "fouls90": 0.2,
+            "tackles90": 1.17,
+            "mins": 461
+          },
+          {
+            "name": "David Mella",
+            "pos": "FW",
+            "start": 0.43,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.44,
+            "sot90": 0.72,
+            "fouls90": 0.72,
+            "tackles90": 1.2,
+            "mins": 375
+          },
+          {
+            "name": "Diego Villares",
+            "pos": "MF",
+            "start": 0.28,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.48,
+            "sot90": 0.25,
+            "fouls90": 1.24,
+            "tackles90": 2.47,
+            "mins": 364
+          },
+          {
+            "name": "Marc Casadó",
+            "pos": "MF",
+            "start": 0.28,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 1.18,
+            "tackles90": 3.16,
+            "mins": 228
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 164,
+          "goals": 19,
+          "assists": 8
+        },
+        "away": {
+          "shots": 150,
+          "goals": 13,
+          "assists": 9
+        }
+      }
+    },
+    {
+      "id": "mon-com",
+      "competition": "Serie A (Italy)",
+      "kickoff": "2026-12-05T14:00:00.000Z",
+      "home": {
+        "name": "AC Monza",
+        "short": "Monza"
+      },
+      "away": {
+        "name": "Como 1907",
+        "short": "Como 1907"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 8.04,
+        "d": 4.74,
+        "a": 1.429,
+        "ou": {
+          "0.5": [
+            1.033,
+            18.36
+          ],
+          "2.5": [
+            1.529,
+            2.62
+          ],
+          "3.5": [
+            2.27,
+            1.68
+          ]
+        },
+        "btts": [
+          1.719,
+          2.19
+        ],
+        "ah": [
+          {
+            "line": 0.5,
+            "home": 3.02,
+            "away": 1.416
+          },
+          {
+            "line": 1,
+            "home": 2.36,
+            "away": 1.641
+          },
+          {
+            "line": 1.5,
+            "home": 1.787,
+            "away": 2.12
+          },
+          {
+            "line": 2,
+            "home": 1.421,
+            "away": 3
+          }
+        ],
+        "corners": {
+          "8.5": [
+            1.645,
+            2.23
+          ],
+          "9.5": [
+            2.06,
+            1.751
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 6.45,
+          "d": 4.9,
+          "a": 1.41,
+          "ou": {
+            "1.5": [
+              1.12,
+              5.6
+            ],
+            "2.5": [
+              1.45,
+              2.61
+            ],
+            "3.5": [
+              2.19,
+              1.63
+            ],
+            "4.5": [
+              3.76,
+              1.24
+            ],
+            "5.5": [
+              7.25,
+              1.07
+            ]
+          },
+          "btts": [
+            1.65,
+            2.15
+          ],
+          "text": "1X2 6.45/4.9/1.41, O/U 2.5 1.45/2.61"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Monza, Como: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.6,
+          "ga": 1.8,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.75,
+          "ga": 0.85,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.54,
+          "ga": 2.23,
+          "corners": 4.97,
+          "fouls": 11.4,
+          "shots": 14.45,
+          "sot": 5.35
+        },
+        "away": {
+          "gf": 1.77,
+          "ga": 0.77,
+          "corners": 4.71,
+          "fouls": 9.35,
+          "shots": 17.25,
+          "sot": 5.65
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.7,
+          "redsPg": 0.15
+        },
+        "away": {
+          "yellowsPg": 1.45,
+          "redsPg": 0
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Samuele Birindelli",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 16,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.47,
+            "sot90": 0.64,
+            "fouls90": 0.74,
+            "tackles90": 1.38,
+            "mins": 978
+          },
+          {
+            "name": "Ricardo Mangas",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 7,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 0.64,
+            "sot90": 0.28,
+            "fouls90": 0.92,
+            "tackles90": 1.65,
+            "mins": 981
+          },
+          {
+            "name": "Gustavo Varela",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 32,
+            "goals": 11,
+            "assists": 1,
+            "pens": true,
+            "shots90": 3.06,
+            "sot90": 1.53,
+            "fouls90": 0.57,
+            "tackles90": 0.38,
+            "mins": 940
+          },
+          {
+            "name": "Lorenzo Lucchesi",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.7,
+            "sot90": 0.46,
+            "fouls90": 1.86,
+            "tackles90": 1.28,
+            "mins": 776
+          },
+          {
+            "name": "Eddy Kouadio",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.43,
+            "sot90": 0.43,
+            "fouls90": 1.5,
+            "tackles90": 2.79,
+            "mins": 839
+          },
+          {
+            "name": "Andrea Carboni",
+            "pos": "DF",
+            "start": 0.8,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.54,
+            "sot90": 0.22,
+            "fouls90": 1.31,
+            "tackles90": 2.4,
+            "mins": 826
+          },
+          {
+            "name": "Ebenezer Akinsanmiro",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.38,
+            "sot90": 0,
+            "fouls90": 1.15,
+            "tackles90": 1.28,
+            "mins": 703
+          },
+          {
+            "name": "Jay Robinson",
+            "pos": "FW",
+            "start": 0.72,
+            "shots": 15,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 2.1,
+            "sot90": 1.26,
+            "fouls90": 0.84,
+            "tackles90": 1.82,
+            "mins": 642
+          },
+          {
+            "name": "Noel Törnqvist",
+            "pos": "GK",
+            "start": 0.63,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 630
+          },
+          {
+            "name": "Saba Goglichidze",
+            "pos": "DF",
+            "start": 0.55,
+            "shots": 3,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.49,
+            "sot90": 0.16,
+            "fouls90": 0.98,
+            "tackles90": 2.62,
+            "mins": 549
+          },
+          {
+            "name": "Manga Foe Ondoa",
+            "pos": "MF",
+            "start": 0.55,
+            "shots": 7,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.16,
+            "sot90": 0.33,
+            "fouls90": 1.83,
+            "tackles90": 1.66,
+            "mins": 542
+          },
+          {
+            "name": "Demba Thiam",
+            "pos": "DF",
+            "start": 0.38,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 360
+          },
+          {
+            "name": "Michael Folorunsho",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.86,
+            "sot90": 0,
+            "fouls90": 1.16,
+            "tackles90": 1.86,
+            "mins": 387
+          },
+          {
+            "name": "Leonardo Colombo",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.99,
+            "sot90": 0,
+            "fouls90": 1.98,
+            "tackles90": 1.98,
+            "mins": 364
+          },
+          {
+            "name": "Dany Mota",
+            "pos": "FW",
+            "start": 0.38,
+            "shots": 15,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 3.36,
+            "sot90": 1.57,
+            "fouls90": 1.12,
+            "tackles90": 0.9,
+            "mins": 402
+          },
+          {
+            "name": "Andrea Colpani",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 9,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.53,
+            "sot90": 1.41,
+            "fouls90": 0.84,
+            "tackles90": 0.56,
+            "mins": 320
+          },
+          {
+            "name": "Mathis Mout",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.41,
+            "sot90": 0,
+            "fouls90": 0.7,
+            "tackles90": 4.57,
+            "mins": 256
+          },
+          {
+            "name": "Exequiel Zeballos",
+            "pos": "FW",
+            "start": 0.22,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "mins": 166
+          }
+        ],
+        "away": [
+          {
+            "name": "Yan Couto",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 9,
+            "goals": 0,
+            "assists": 4,
+            "shots90": 0.81,
+            "sot90": 0.36,
+            "fouls90": 0.72,
+            "tackles90": 1.26,
+            "mins": 998
+          },
+          {
+            "name": "Jacobo Ramón",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 17,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 1.38,
+            "sot90": 0.49,
+            "fouls90": 0.73,
+            "tackles90": 1.62,
+            "mins": 1111
+          },
+          {
+            "name": "Lucas Da Cunha",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 19,
+            "goals": 2,
+            "assists": 0,
+            "pens": true,
+            "shots90": 1.81,
+            "sot90": 0.48,
+            "fouls90": 0.57,
+            "tackles90": 1.14,
+            "mins": 945
+          },
+          {
+            "name": "Nico Paz",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 53,
+            "goals": 4,
+            "assists": 4,
+            "shots90": 5.04,
+            "sot90": 1.52,
+            "fouls90": 1.24,
+            "tackles90": 2.66,
+            "mins": 947
+          },
+          {
+            "name": "Tasos Douvikas",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 33,
+            "goals": 7,
+            "assists": 0,
+            "shots90": 2.88,
+            "sot90": 1.48,
+            "fouls90": 0.44,
+            "tackles90": 0,
+            "mins": 1031
+          },
+          {
+            "name": "Jean Butez",
+            "pos": "GK",
+            "start": 0.88,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.1,
+            "mins": 900
+          },
+          {
+            "name": "Martin Baturina",
+            "pos": "MF",
+            "start": 0.88,
+            "shots": 20,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 2.71,
+            "sot90": 0.95,
+            "fouls90": 0.81,
+            "tackles90": 0.95,
+            "mins": 665
+          },
+          {
+            "name": "Luis Milla",
+            "pos": "MF",
+            "start": 0.8,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.83,
+            "sot90": 0.12,
+            "fouls90": 0.47,
+            "tackles90": 1.3,
+            "mins": 760
+          },
+          {
+            "name": "Álex Valle",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 5,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.78,
+            "sot90": 0.16,
+            "fouls90": 0.94,
+            "tackles90": 1.56,
+            "mins": 576
+          },
+          {
+            "name": "Máximo Perrone",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.76,
+            "sot90": 0,
+            "fouls90": 0.76,
+            "tackles90": 2.14,
+            "mins": 715
+          },
+          {
+            "name": "Marc-Oliver Kempf",
+            "pos": "DF",
+            "start": 0.63,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.53,
+            "sot90": 0.13,
+            "fouls90": 0.53,
+            "tackles90": 0.93,
+            "mins": 677
+          },
+          {
+            "name": "Trevoh Chalobah",
+            "pos": "DF",
+            "start": 0.63,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.84,
+            "sot90": 0.17,
+            "fouls90": 0.17,
+            "tackles90": 1.52,
+            "mins": 534
+          },
+          {
+            "name": "Kaiki",
+            "pos": "DF",
+            "start": 0.47,
+            "shots": 10,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.47,
+            "sot90": 0.29,
+            "fouls90": 1.33,
+            "tackles90": 1.47,
+            "mins": 611
+          },
+          {
+            "name": "Assane Diao",
+            "pos": "FW",
+            "start": 0.47,
+            "shots": 10,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 2.11,
+            "sot90": 0.63,
+            "fouls90": 1.26,
+            "tackles90": 1.48,
+            "mins": 427
+          },
+          {
+            "name": "Maxence Caqueret",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 8,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.68,
+            "sot90": 0.63,
+            "fouls90": 0.42,
+            "tackles90": 3.15,
+            "mins": 429
+          },
+          {
+            "name": "Robert Sánchez",
+            "pos": "GK",
+            "start": 0.3,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 270
+          },
+          {
+            "name": "Samuele Ricci",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.95,
+            "sot90": 0.24,
+            "fouls90": 1.67,
+            "tackles90": 2.15,
+            "mins": 377
+          },
+          {
+            "name": "Mattia Liberali",
+            "pos": "MF",
+            "start": 0.22,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.48,
+            "sot90": 0.83,
+            "fouls90": 0.41,
+            "tackles90": 3.3,
+            "mins": 218
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 159,
+          "goals": 19,
+          "assists": 12
+        },
+        "away": {
+          "shots": 235,
+          "goals": 23,
+          "assists": 17
+        }
+      }
+    },
+    {
+      "id": "rbl-fsv",
+      "competition": "Bundesliga (Germany)",
+      "kickoff": "2026-12-05T14:30:00.000Z",
+      "home": {
+        "name": "RB Leipzig",
+        "short": "RB Leipzig"
+      },
+      "away": {
+        "name": "FSV Mainz",
+        "short": "FSV Mainz"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 1.54,
+        "d": 5.08,
+        "a": 5.32,
+        "ou": {
+          "0.5": [
+            1.017,
+            28.97
+          ],
+          "2.5": [
+            1.314,
+            3.48
+          ],
+          "3.5": [
+            1.819,
+            2.09
+          ],
+          "4.5": [
+            2.74,
+            1.462
+          ]
+        },
+        "btts": [
+          1.42,
+          2.99
+        ],
+        "ah": [
+          {
+            "line": -1.5,
+            "home": 2.29,
+            "away": 1.68
+          },
+          {
+            "line": -1,
+            "home": 1.819,
+            "away": 2.1
+          },
+          {
+            "line": -0.5,
+            "home": 1.531,
+            "away": 2.64
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.68,
+            2.15
+          ],
+          "10.5": [
+            2.1,
+            1.714
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (RB Leipzig, Mainz: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 2.6,
+          "ga": 1.45,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.8,
+          "ga": 1.75,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 3.09,
+          "ga": 1.45,
+          "corners": 5.37,
+          "fouls": 10.1,
+          "shots": 16.85,
+          "sot": 6.9
+        },
+        "away": {
+          "gf": 1.91,
+          "ga": 2.09,
+          "corners": 4.59,
+          "fouls": 11.45,
+          "shots": 14.5,
+          "sot": 5.25
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.45,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 2.05,
+          "redsPg": 0.05
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Maarten Vandevoordt",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.11,
+            "mins": 810
+          },
+          {
+            "name": "Willi Orbán",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 14,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.43,
+            "sot90": 0.2,
+            "fouls90": 0.71,
+            "tackles90": 1.83,
+            "mins": 883
+          },
+          {
+            "name": "David Raum",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 6,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.67,
+            "sot90": 0.44,
+            "fouls90": 1,
+            "tackles90": 1,
+            "mins": 810
+          },
+          {
+            "name": "Antonio Nusa",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 24,
+            "goals": 5,
+            "assists": 7,
+            "pens": true,
+            "shots90": 2.91,
+            "sot90": 1.33,
+            "fouls90": 0.61,
+            "tackles90": 1.09,
+            "mins": 743
+          },
+          {
+            "name": "Neil El Aynaoui",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 11,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.33,
+            "sot90": 0.24,
+            "fouls90": 0.97,
+            "tackles90": 2.06,
+            "mins": 743
+          },
+          {
+            "name": "Ezechiel Banzuzi",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 13,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 1.55,
+            "sot90": 0.83,
+            "fouls90": 2.38,
+            "tackles90": 2.98,
+            "mins": 756
+          },
+          {
+            "name": "Castello Lukeba",
+            "pos": "DF",
+            "start": 0.75,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.15,
+            "sot90": 0,
+            "fouls90": 0.75,
+            "tackles90": 1.2,
+            "mins": 601
+          },
+          {
+            "name": "Brajan Gruda",
+            "pos": "FW",
+            "start": 0.75,
+            "shots": 11,
+            "goals": 1,
+            "assists": 5,
+            "shots90": 1.89,
+            "sot90": 0.86,
+            "fouls90": 1.72,
+            "tackles90": 1.38,
+            "mins": 523
+          },
+          {
+            "name": "Ridle Baku",
+            "pos": "DF",
+            "start": 0.65,
+            "shots": 13,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.39,
+            "sot90": 0.92,
+            "fouls90": 0.55,
+            "tackles90": 1.29,
+            "mins": 490
+          },
+          {
+            "name": "Christopher Nkunku",
+            "pos": "FW",
+            "start": 0.55,
+            "shots": 20,
+            "goals": 5,
+            "assists": 3,
+            "shots90": 3.77,
+            "sot90": 1.89,
+            "fouls90": 1.13,
+            "tackles90": 0.57,
+            "mins": 477
+          },
+          {
+            "name": "Rômulo",
+            "pos": "FW",
+            "start": 0.55,
+            "shots": 16,
+            "goals": 6,
+            "assists": 0,
+            "shots90": 3.08,
+            "sot90": 2.12,
+            "fouls90": 0.96,
+            "tackles90": 1.92,
+            "mins": 468
+          },
+          {
+            "name": "Rocco Reitz",
+            "pos": "MF",
+            "start": 0.45,
+            "shots": 6,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.72,
+            "sot90": 0.57,
+            "fouls90": 0.86,
+            "tackles90": 0.86,
+            "mins": 314
+          },
+          {
+            "name": "Tidiam Gomis",
+            "pos": "FW",
+            "start": 0.45,
+            "shots": 29,
+            "goals": 3,
+            "assists": 3,
+            "shots90": 5.11,
+            "sot90": 1.41,
+            "fouls90": 0.35,
+            "tackles90": 0.7,
+            "mins": 511
+          },
+          {
+            "name": "Benjamin Henrichs",
+            "pos": "DF",
+            "start": 0.35,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.28,
+            "sot90": 0,
+            "fouls90": 1.28,
+            "tackles90": 3.33,
+            "mins": 351
+          },
+          {
+            "name": "Maxime Estève",
+            "pos": "DF",
+            "start": 0.35,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.3,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 1.2,
+            "mins": 299
+          },
+          {
+            "name": "Nicolas Seiwald",
+            "pos": "MF",
+            "start": 0.25,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.27,
+            "sot90": 0.27,
+            "fouls90": 1.08,
+            "tackles90": 1.63,
+            "mins": 332
+          },
+          {
+            "name": "Andrija Maksimovic",
+            "pos": "MF",
+            "start": 0.25,
+            "shots": 2,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.91,
+            "sot90": 0.45,
+            "fouls90": 0.91,
+            "tackles90": 2.27,
+            "mins": 198
+          },
+          {
+            "name": "Christoph Baumgartner",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 6,
+            "goals": 2,
+            "assists": 0,
+            "mins": 133
+          }
+        ],
+        "away": [
+          {
+            "name": "Phillipp Mwene",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 9,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.06,
+            "sot90": 0.35,
+            "fouls90": 0.94,
+            "tackles90": 2.01,
+            "mins": 762
+          },
+          {
+            "name": "Anthony Caci",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 8,
+            "goals": 3,
+            "assists": 3,
+            "shots90": 0.95,
+            "sot90": 0.48,
+            "fouls90": 1.55,
+            "tackles90": 2.86,
+            "mins": 755
+          },
+          {
+            "name": "Kacper Potulski",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 9,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.01,
+            "sot90": 0.11,
+            "fouls90": 2.03,
+            "tackles90": 2.25,
+            "mins": 800
+          },
+          {
+            "name": "Nadiem Amiri",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 17,
+            "goals": 0,
+            "assists": 1,
+            "pens": true,
+            "shots90": 1.77,
+            "sot90": 0.31,
+            "fouls90": 0.52,
+            "tackles90": 0.83,
+            "mins": 863
+          },
+          {
+            "name": "Kaishu Sano",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 6,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.61,
+            "sot90": 0,
+            "fouls90": 0.51,
+            "tackles90": 1.32,
+            "mins": 885
+          },
+          {
+            "name": "Sheraldo Becker",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 21,
+            "goals": 2,
+            "assists": 4,
+            "shots90": 2.52,
+            "sot90": 1.2,
+            "fouls90": 0.72,
+            "tackles90": 0.48,
+            "mins": 750
+          },
+          {
+            "name": "Phillip Tietz",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 33,
+            "goals": 6,
+            "assists": 0,
+            "shots90": 3.67,
+            "sot90": 1.56,
+            "fouls90": 1.78,
+            "tackles90": 0.33,
+            "mins": 809
+          },
+          {
+            "name": "Stefan Posch",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.63,
+            "sot90": 0.25,
+            "fouls90": 2.13,
+            "tackles90": 1.25,
+            "mins": 718
+          },
+          {
+            "name": "Lee Jae-Sung",
+            "pos": "MF",
+            "start": 0.75,
+            "shots": 11,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.98,
+            "sot90": 0.54,
+            "fouls90": 0.9,
+            "tackles90": 2.7,
+            "mins": 500
+          },
+          {
+            "name": "Danny da Costa",
+            "pos": "DF",
+            "start": 0.65,
+            "shots": 7,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.04,
+            "sot90": 0.15,
+            "fouls90": 1.18,
+            "tackles90": 2.81,
+            "mins": 608
+          },
+          {
+            "name": "Fabio Gruber",
+            "pos": "DF",
+            "start": 0.65,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0,
+            "fouls90": 1.17,
+            "tackles90": 2.17,
+            "mins": 540
+          },
+          {
+            "name": "Alexander Schwolow",
+            "pos": "GK",
+            "start": 0.55,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 450
+          },
+          {
+            "name": "Robin Zentner",
+            "pos": "GK",
+            "start": 0.55,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 450
+          },
+          {
+            "name": "Paul Nebel",
+            "pos": "MF",
+            "start": 0.25,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "mins": 154
+          },
+          {
+            "name": "Eric Martel",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 5,
+            "goals": 1,
+            "assists": 0,
+            "mins": 120
+          },
+          {
+            "name": "Ransford-Yeboah Königsdörffer",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 12,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 3.76,
+            "sot90": 1.25,
+            "fouls90": 2.2,
+            "tackles90": 1.88,
+            "mins": 287
+          },
+          {
+            "name": "Otto Ruoppi",
+            "pos": "MF",
+            "start": 0.05,
+            "shots": 0,
+            "goals": 0,
+            "assists": 1,
+            "mins": 29
+          },
+          {
+            "name": "Benedict Hollerbach",
+            "pos": "FW",
+            "start": 0.05,
+            "shots": 5,
+            "goals": 2,
+            "assists": 1,
+            "mins": 105
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 184,
+          "goals": 32,
+          "assists": 25
+        },
+        "away": {
+          "shots": 153,
+          "goals": 19,
+          "assists": 15
+        }
+      }
+    },
+    {
+      "id": "ast-cry",
+      "competition": "Premier League (England)",
+      "kickoff": "2026-12-05T15:00:00.000Z",
+      "home": {
+        "name": "Aston Villa",
+        "short": "Aston Villa"
+      },
+      "away": {
+        "name": "Crystal Palace",
+        "short": "Crystal Palace"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 1.704,
+        "d": 4.22,
+        "a": 4.75,
+        "ou": {
+          "0.5": [
+            1.035,
+            17.34
+          ],
+          "2.5": [
+            1.595,
+            2.45
+          ],
+          "3.5": [
+            2.48,
+            1.581
+          ]
+        },
+        "btts": [
+          1.609,
+          2.4
+        ],
+        "ah": [
+          {
+            "line": -1.5,
+            "home": 2.83,
+            "away": 1.462
+          },
+          {
+            "line": -1,
+            "home": 2.2,
+            "away": 1.735
+          },
+          {
+            "line": -0.5,
+            "home": 1.699,
+            "away": 2.26
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.735,
+            2.09
+          ],
+          "10.5": [
+            2.18,
+            1.675
+          ]
+        },
+        "cards": {
+          "3.5": [
+            1.377,
+            2.94
+          ],
+          "4.5": [
+            1.847,
+            1.98
+          ],
+          "5.5": [
+            2.53,
+            1.49
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Aston Villa, Crystal Palace: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.6,
+          "ga": 1.6,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.05,
+          "ga": 2.35,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.38,
+          "ga": 1.54,
+          "corners": 6.5,
+          "fouls": 10.8,
+          "shots": 12.95,
+          "sot": 4.35
+        },
+        "away": {
+          "gf": 1.15,
+          "ga": 2.46,
+          "corners": 3.9,
+          "fouls": 9.85,
+          "shots": 11.1,
+          "sot": 3.8
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.05,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 1.7,
+          "redsPg": 0.1
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Zion Suzuki",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.09,
+            "mins": 990
+          },
+          {
+            "name": "Victor Lindelöf",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.18,
+            "sot90": 0.09,
+            "fouls90": 0.36,
+            "tackles90": 0.27,
+            "mins": 990
+          },
+          {
+            "name": "Boubacar Kamara",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.42,
+            "sot90": 0,
+            "fouls90": 2.2,
+            "tackles90": 2.71,
+            "mins": 1063
+          },
+          {
+            "name": "Nicolas Jackson",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 27,
+            "goals": 6,
+            "assists": 1,
+            "shots90": 2.75,
+            "sot90": 1.22,
+            "fouls90": 0.41,
+            "tackles90": 0.51,
+            "mins": 883
+          },
+          {
+            "name": "John McGinn",
+            "pos": "MF",
+            "start": 0.88,
+            "shots": 12,
+            "goals": 2,
+            "assists": 4,
+            "pens": true,
+            "shots90": 1.2,
+            "sot90": 0.5,
+            "fouls90": 1.3,
+            "tackles90": 1.3,
+            "mins": 903
+          },
+          {
+            "name": "Ian Maatsen",
+            "pos": "DF",
+            "start": 0.8,
+            "shots": 12,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.38,
+            "sot90": 0.23,
+            "fouls90": 1.04,
+            "tackles90": 2.88,
+            "mins": 780
+          },
+          {
+            "name": "Pau Torres",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.83,
+            "sot90": 0.28,
+            "fouls90": 0.41,
+            "tackles90": 0.14,
+            "mins": 652
+          },
+          {
+            "name": "Emiliano Buendía",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 19,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.64,
+            "sot90": 0.56,
+            "fouls90": 1.11,
+            "tackles90": 3.06,
+            "mins": 648
+          },
+          {
+            "name": "Johan Manzambi",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 25,
+            "goals": 2,
+            "assists": 4,
+            "shots90": 3.65,
+            "sot90": 1.02,
+            "fouls90": 0,
+            "tackles90": 2.63,
+            "mins": 617
+          },
+          {
+            "name": "Matty Cash",
+            "pos": "DF",
+            "start": 0.63,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.4,
+            "sot90": 0,
+            "fouls90": 2.25,
+            "tackles90": 3.44,
+            "mins": 680
+          },
+          {
+            "name": "João Gomes",
+            "pos": "MF",
+            "start": 0.55,
+            "shots": 1,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.19,
+            "sot90": 0.19,
+            "fouls90": 1.49,
+            "tackles90": 3.35,
+            "mins": 484
+          },
+          {
+            "name": "Alysson",
+            "pos": "FW",
+            "start": 0.55,
+            "shots": 11,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.02,
+            "sot90": 0.92,
+            "fouls90": 1.84,
+            "tackles90": 1.65,
+            "mins": 490
+          },
+          {
+            "name": "Tyrone Mings",
+            "pos": "DF",
+            "start": 0.38,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.82,
+            "sot90": 0,
+            "fouls90": 0.61,
+            "tackles90": 0.82,
+            "mins": 441
+          },
+          {
+            "name": "Aaron Wan-Bissaka",
+            "pos": "DF",
+            "start": 0.38,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0.49,
+            "tackles90": 3.71,
+            "mins": 364
+          },
+          {
+            "name": "Ross Barkley",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 13,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 2.81,
+            "sot90": 0.87,
+            "fouls90": 1.51,
+            "tackles90": 1.51,
+            "mins": 416
+          },
+          {
+            "name": "George Hemmings",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.28,
+            "sot90": 0.28,
+            "fouls90": 1.98,
+            "tackles90": 1.98,
+            "mins": 318
+          },
+          {
+            "name": "Taylor Harwood-Bellis",
+            "pos": "DF",
+            "start": 0.3,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.73,
+            "sot90": 0,
+            "fouls90": 0.73,
+            "tackles90": 0.73,
+            "mins": 248
+          },
+          {
+            "name": "Leon Goretzka",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 8,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.82,
+            "sot90": 0.35,
+            "fouls90": 3.18,
+            "tackles90": 1.06,
+            "mins": 255
+          }
+        ],
+        "away": [
+          {
+            "name": "Chris Richards",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.5,
+            "sot90": 0.17,
+            "fouls90": 0.5,
+            "tackles90": 2.08,
+            "mins": 1080
+          },
+          {
+            "name": "Tyrick Mitchell",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 7,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 0.6,
+            "sot90": 0.26,
+            "fouls90": 0.77,
+            "tackles90": 2.48,
+            "mins": 1051
+          },
+          {
+            "name": "Daichi Kamada",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 11,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 0.95,
+            "sot90": 0.43,
+            "fouls90": 0.35,
+            "tackles90": 1.47,
+            "mins": 1043
+          },
+          {
+            "name": "Adam Wharton",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 8,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.68,
+            "sot90": 0.34,
+            "fouls90": 0.59,
+            "tackles90": 2.03,
+            "mins": 1065
+          },
+          {
+            "name": "Yéremy Pino",
+            "pos": "MF",
+            "start": 0.88,
+            "shots": 17,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 1.98,
+            "sot90": 0.7,
+            "fouls90": 1.17,
+            "tackles90": 1.52,
+            "mins": 771
+          },
+          {
+            "name": "Anan Khalaili",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 12,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.39,
+            "sot90": 0.23,
+            "fouls90": 1.39,
+            "tackles90": 4.06,
+            "mins": 775
+          },
+          {
+            "name": "Jaydee Canvot",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.12,
+            "sot90": 0,
+            "fouls90": 0.73,
+            "tackles90": 2.2,
+            "mins": 737
+          },
+          {
+            "name": "Jørgen Strand Larsen",
+            "pos": "FW",
+            "start": 0.72,
+            "shots": 16,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 2.1,
+            "sot90": 1.18,
+            "fouls90": 1.18,
+            "tackles90": 0.52,
+            "mins": 686
+          },
+          {
+            "name": "Dean Henderson",
+            "pos": "GK",
+            "start": 0.63,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 630
+          },
+          {
+            "name": "Axel Disasi",
+            "pos": "DF",
+            "start": 0.63,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.76,
+            "sot90": 0,
+            "fouls90": 1.07,
+            "tackles90": 1.83,
+            "mins": 590
+          },
+          {
+            "name": "Quinten Timber",
+            "pos": "MF",
+            "start": 0.63,
+            "shots": 9,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.43,
+            "sot90": 0.32,
+            "fouls90": 1.11,
+            "tackles90": 3.33,
+            "mins": 567
+          },
+          {
+            "name": "Walter Benítez",
+            "pos": "GK",
+            "start": 0.47,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 450
+          },
+          {
+            "name": "Dwight McNeil",
+            "pos": "FW",
+            "start": 0.47,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.45,
+            "sot90": 0,
+            "fouls90": 1.03,
+            "tackles90": 1.86,
+            "mins": 435
+          },
+          {
+            "name": "Óscar Mingueza",
+            "pos": "DF",
+            "start": 0.3,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 3.08,
+            "tackles90": 4.62,
+            "mins": 234
+          },
+          {
+            "name": "Jefferson Lerma",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.01,
+            "sot90": 0.86,
+            "fouls90": 2.58,
+            "tackles90": 2.01,
+            "mins": 314
+          },
+          {
+            "name": "Jean-Philippe Mateta",
+            "pos": "FW",
+            "start": 0.3,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "mins": 167
+          },
+          {
+            "name": "Eddie Nketiah",
+            "pos": "FW",
+            "start": 0.3,
+            "shots": 7,
+            "goals": 1,
+            "assists": 1,
+            "pens": true,
+            "shots90": 1.99,
+            "sot90": 0.85,
+            "fouls90": 2.27,
+            "tackles90": 1.42,
+            "mins": 317
+          },
+          {
+            "name": "Ben Chilwell",
+            "pos": "DF",
+            "start": 0.05,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "mins": 29
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 159,
+          "goals": 16,
+          "assists": 13
+        },
+        "away": {
+          "shots": 130,
+          "goals": 13,
+          "assists": 9
+        }
+      }
+    },
+    {
+      "id": "afc-hul",
+      "competition": "Premier League (England)",
+      "kickoff": "2026-12-05T15:00:00.000Z",
+      "home": {
+        "name": "AFC Bournemouth",
+        "short": "AFC Bournemouth"
+      },
+      "away": {
+        "name": "Hull City",
+        "short": "Hull City"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 1.404,
+        "d": 5.13,
+        "a": 7.79,
+        "ou": {
+          "0.5": [
+            1.036,
+            17.01
+          ],
+          "2.5": [
+            1.645,
+            2.33
+          ],
+          "3.5": [
+            2.63,
+            1.526
+          ]
+        },
+        "btts": [
+          1.9,
+          1.952
+        ],
+        "ah": [
+          {
+            "line": -2,
+            "home": 3.1,
+            "away": 1.401
+          },
+          {
+            "line": -1.5,
+            "home": 2.13,
+            "away": 1.775
+          },
+          {
+            "line": -1,
+            "home": 1.621,
+            "away": 2.41
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.598,
+            2.29
+          ],
+          "10.5": [
+            2,
+            1.826
+          ],
+          "11.5": [
+            2.54,
+            1.49
+          ]
+        },
+        "cards": {
+          "4.5": [
+            1.699,
+            2.14
+          ],
+          "5.5": [
+            2.34,
+            1.591
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Bournemouth, Hull: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.6,
+          "ga": 1.05,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.25,
+          "ga": 1.15,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.54,
+          "ga": 1.15,
+          "corners": 6.45,
+          "fouls": 13.45,
+          "shots": 13.75,
+          "sot": 4.75
+        },
+        "away": {
+          "gf": 1.31,
+          "ga": 1.08,
+          "corners": 4.45,
+          "fouls": 10.9,
+          "shots": 11.55,
+          "sot": 3.75
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.55,
+          "redsPg": 0.1
+        },
+        "away": {
+          "yellowsPg": 2.6,
+          "redsPg": 0.05
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Djordje Petrovic",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
+            "name": "Adam Smith",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.27,
+            "sot90": 0,
+            "fouls90": 1.24,
+            "tackles90": 0.71,
+            "mins": 1015
+          },
+          {
+            "name": "James Hill",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.33,
+            "sot90": 0,
+            "fouls90": 0.75,
+            "tackles90": 2.42,
+            "mins": 1080
+          },
+          {
+            "name": "Adrien Truffert",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 7,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.59,
+            "sot90": 0.17,
+            "fouls90": 1.84,
+            "tackles90": 2.35,
+            "mins": 1074
+          },
+          {
+            "name": "António Silva",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.67,
+            "sot90": 0.25,
+            "fouls90": 1.08,
+            "tackles90": 1.58,
+            "mins": 1080
+          },
+          {
+            "name": "Marcus Tavernier",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 25,
+            "goals": 6,
+            "assists": 1,
+            "shots90": 2.2,
+            "sot90": 1.49,
+            "fouls90": 0.53,
+            "tackles90": 1.32,
+            "mins": 1025
+          },
+          {
+            "name": "Evanilson",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 32,
+            "goals": 6,
+            "assists": 5,
+            "shots90": 2.83,
+            "sot90": 0.8,
+            "fouls90": 1.59,
+            "tackles90": 0.88,
+            "mins": 1017
+          },
+          {
+            "name": "Rayan",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 36,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 3.1,
+            "sot90": 1.03,
+            "fouls90": 0.95,
+            "tackles90": 1.29,
+            "mins": 1046
+          },
+          {
+            "name": "Tyler Adams",
+            "pos": "MF",
+            "start": 0.88,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.4,
+            "sot90": 0.1,
+            "fouls90": 1.82,
+            "tackles90": 1.62,
+            "mins": 890
+          },
+          {
+            "name": "Justin Kluivert",
+            "pos": "FW",
+            "start": 0.72,
+            "shots": 20,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 2.88,
+            "sot90": 1.44,
+            "fouls90": 2.88,
+            "tackles90": 0.87,
+            "mins": 624
+          },
+          {
+            "name": "Ryan Christie",
+            "pos": "MF",
+            "start": 0.63,
+            "shots": 13,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 2.15,
+            "sot90": 0.17,
+            "fouls90": 1.32,
+            "tackles90": 1.49,
+            "mins": 545
+          },
+          {
+            "name": "Alex Scott",
+            "pos": "MF",
+            "start": 0.47,
+            "shots": 9,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.63,
+            "sot90": 0.36,
+            "fouls90": 1.09,
+            "tackles90": 1.99,
+            "mins": 497
+          },
+          {
+            "name": "Lewis Cook",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.22,
+            "sot90": 0,
+            "fouls90": 1.8,
+            "tackles90": 1.12,
+            "mins": 401
+          },
+          {
+            "name": "Junior Kroupi",
+            "pos": "FW",
+            "start": 0.13,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "mins": 128
+          },
+          {
+            "name": "Amine Adli",
+            "pos": "FW",
+            "start": 0.05,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "mins": 21
+          }
+        ],
+        "away": [
+          {
+            "name": "Konstantinos Tzolakis",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.17,
+            "mins": 1080
+          },
+          {
+            "name": "John Egan",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.68,
+            "sot90": 0.1,
+            "fouls90": 0.58,
+            "tackles90": 1.35,
+            "mins": 933
+          },
+          {
+            "name": "Semi Ajayi",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 5,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.44,
+            "sot90": 0.17,
+            "fouls90": 0.44,
+            "tackles90": 2,
+            "mins": 1033
+          },
+          {
+            "name": "Lewie Coyle",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0,
+            "fouls90": 0.55,
+            "tackles90": 1.21,
+            "mins": 818
+          },
+          {
+            "name": "Regan Slater",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 11,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 0.96,
+            "sot90": 0.26,
+            "fouls90": 0.78,
+            "tackles90": 1.83,
+            "mins": 1034
+          },
+          {
+            "name": "Oliver McBurnie",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 15,
+            "goals": 5,
+            "assists": 3,
+            "pens": true,
+            "shots90": 1.27,
+            "sot90": 0.68,
+            "fouls90": 1.19,
+            "tackles90": 0.59,
+            "mins": 1062
+          },
+          {
+            "name": "Mohamed Belloumi",
+            "pos": "FW",
+            "start": 0.88,
+            "shots": 28,
+            "goals": 3,
+            "assists": 3,
+            "shots90": 2.92,
+            "sot90": 0.83,
+            "fouls90": 1.35,
+            "tackles90": 2.6,
+            "mins": 864
+          },
+          {
+            "name": "Nobel Mendy",
+            "pos": "DF",
+            "start": 0.8,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.9,
+            "sot90": 0.51,
+            "fouls90": 1.41,
+            "tackles90": 1.41,
+            "mins": 703
+          },
+          {
+            "name": "Elliot Stroud",
+            "pos": "MF",
+            "start": 0.8,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.82,
+            "sot90": 0.27,
+            "fouls90": 1.36,
+            "tackles90": 1.91,
+            "mins": 661
+          },
+          {
+            "name": "Ryan Giles",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.12,
+            "sot90": 0,
+            "fouls90": 0.24,
+            "tackles90": 1.59,
+            "mins": 737
+          },
+          {
+            "name": "Matt Crooks",
+            "pos": "MF",
+            "start": 0.55,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.39,
+            "sot90": 0.19,
+            "fouls90": 2.53,
+            "tackles90": 2.33,
+            "mins": 463
+          },
+          {
+            "name": "Tim Iroegbunam",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.34,
+            "sot90": 0.22,
+            "fouls90": 2,
+            "tackles90": 3.79,
+            "mins": 404
+          },
+          {
+            "name": "Sorba Thomas",
+            "pos": "FW",
+            "start": 0.38,
+            "shots": 6,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.36,
+            "sot90": 0.23,
+            "fouls90": 0.68,
+            "tackles90": 0.91,
+            "mins": 396
+          },
+          {
+            "name": "Lucas Herrington",
+            "pos": "DF",
+            "start": 0.3,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.25,
+            "sot90": 0,
+            "fouls90": 1.02,
+            "tackles90": 1.78,
+            "mins": 353
+          },
+          {
+            "name": "Lucas Gourna-Douath",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.51,
+            "sot90": 0,
+            "fouls90": 1.79,
+            "tackles90": 3.07,
+            "mins": 352
+          },
+          {
+            "name": "Mohamed-Ali Cho",
+            "pos": "FW",
+            "start": 0.22,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.65,
+            "sot90": 1.51,
+            "fouls90": 1.13,
+            "tackles90": 0.76,
+            "mins": 238
+          },
+          {
+            "name": "Joe Gelhardt",
+            "pos": "FW",
+            "start": 0.13,
+            "shots": 9,
+            "goals": 1,
+            "assists": 0,
+            "mins": 128
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 172,
+          "goals": 18,
+          "assists": 13
+        },
+        "away": {
+          "shots": 119,
+          "goals": 15,
+          "assists": 12
+        }
+      }
+    },
+    {
+      "id": "lee-ips",
+      "competition": "Premier League (England)",
+      "kickoff": "2026-12-05T15:00:00.000Z",
+      "home": {
+        "name": "Leeds United",
+        "short": "Leeds United"
+      },
+      "away": {
+        "name": "Ipswich Town",
+        "short": "Ipswich Town"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 1.469,
+        "d": 4.7,
+        "a": 7.03,
+        "ou": {
+          "0.5": [
+            1.043,
+            15.21
+          ],
+          "2.5": [
+            1.714,
+            2.21
+          ],
+          "3.5": [
+            2.77,
+            1.471
+          ]
+        },
+        "btts": [
+          1.862,
+          1.99
+        ],
+        "ah": [
+          {
+            "line": -1.5,
+            "home": 2.33,
+            "away": 1.657
+          },
+          {
+            "line": -1,
+            "home": 1.757,
+            "away": 2.16
+          },
+          {
+            "line": -0.5,
+            "home": 1.458,
+            "away": 2.85
+          }
+        ],
+        "corners": {
+          "8.5": [
+            1.625,
+            2.27
+          ],
+          "9.5": [
+            2.03,
+            1.787
+          ]
+        },
+        "cards": {
+          "3.5": [
+            1.518,
+            2.52
+          ],
+          "4.5": [
+            2.15,
+            1.694
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Leeds, Ipswich: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.45,
+          "ga": 0.95,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.4,
+          "ga": 1.65,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.31,
+          "ga": 0.85,
+          "corners": 5.25,
+          "fouls": 12.3,
+          "shots": 13.2,
+          "sot": 4.15
+        },
+        "away": {
+          "gf": 1.31,
+          "ga": 2,
+          "corners": 4.48,
+          "fouls": 12.05,
+          "shots": 12.15,
+          "sot": 4.25
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.75,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 2.05,
+          "redsPg": 0.05
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "James Trafford",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
+            "name": "James Justin",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 11,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.93,
+            "sot90": 0.25,
+            "fouls90": 0.93,
+            "tackles90": 2.62,
+            "mins": 1063
+          },
+          {
+            "name": "Jayden Bogle",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 19,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.73,
+            "sot90": 0.64,
+            "fouls90": 1.91,
+            "tackles90": 1.36,
+            "mins": 990
+          },
+          {
+            "name": "Tarik Muharemovic",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 9,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.75,
+            "sot90": 0.17,
+            "fouls90": 0.5,
+            "tackles90": 0.75,
+            "mins": 1080
+          },
+          {
+            "name": "Ethan Ampadu",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 9,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.75,
+            "sot90": 0.08,
+            "fouls90": 1.75,
+            "tackles90": 2,
+            "mins": 1080
+          },
+          {
+            "name": "Dominic Calvert-Lewin",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 27,
+            "goals": 5,
+            "assists": 2,
+            "pens": true,
+            "shots90": 2.35,
+            "sot90": 1.22,
+            "fouls90": 1.74,
+            "tackles90": 0.09,
+            "mins": 1033
+          },
+          {
+            "name": "Gabriel Gudmundsson",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 5,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.56,
+            "sot90": 0.11,
+            "fouls90": 1.01,
+            "tackles90": 2.24,
+            "mins": 803
+          },
+          {
+            "name": "Ao Tanaka",
+            "pos": "MF",
+            "start": 0.88,
+            "shots": 15,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.7,
+            "sot90": 0.45,
+            "fouls90": 1.81,
+            "tackles90": 3.05,
+            "mins": 796
+          },
+          {
+            "name": "Nico Elvedi",
+            "pos": "DF",
+            "start": 0.8,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.63,
+            "sot90": 0.21,
+            "fouls90": 0.63,
+            "tackles90": 0.84,
+            "mins": 862
+          },
+          {
+            "name": "Noah Okafor",
+            "pos": "FW",
+            "start": 0.72,
+            "shots": 17,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 2.43,
+            "sot90": 0.72,
+            "fouls90": 0.57,
+            "tackles90": 1.14,
+            "mins": 629
+          },
+          {
+            "name": "Anton Stach",
+            "pos": "MF",
+            "start": 0.63,
+            "shots": 13,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.67,
+            "sot90": 0.39,
+            "fouls90": 1.93,
+            "tackles90": 2.18,
+            "mins": 701
+          },
+          {
+            "name": "Jaka Bijol",
+            "pos": "DF",
+            "start": 0.3,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.05,
+            "sot90": 0,
+            "fouls90": 0.7,
+            "tackles90": 1.74,
+            "mins": 258
+          },
+          {
+            "name": "Sean Longstaff",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 7,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 2.15,
+            "sot90": 1.84,
+            "fouls90": 1.23,
+            "tackles90": 2.15,
+            "mins": 293
+          },
+          {
+            "name": "Brenden Aaronson",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.56,
+            "sot90": 0.56,
+            "fouls90": 1.39,
+            "tackles90": 1.39,
+            "mins": 323
+          },
+          {
+            "name": "Harry Wilson",
+            "pos": "FW",
+            "start": 0.3,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.29,
+            "sot90": 0,
+            "fouls90": 1.55,
+            "tackles90": 2.06,
+            "mins": 349
+          },
+          {
+            "name": "Lukas Nmecha",
+            "pos": "FW",
+            "start": 0.13,
+            "shots": 8,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 3.41,
+            "sot90": 0.43,
+            "fouls90": 0.43,
+            "tackles90": 1.28,
+            "mins": 211
+          }
+        ],
+        "away": [
+          {
+            "name": "Issa Diop",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.25,
+            "sot90": 0,
+            "fouls90": 1.08,
+            "tackles90": 0.83,
+            "mins": 1080
+          },
+          {
+            "name": "Dara O'Shea",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.17,
+            "sot90": 0.08,
+            "fouls90": 0.75,
+            "tackles90": 1.58,
+            "mins": 1080
+          },
+          {
+            "name": "Leif Davis",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 10,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 0.84,
+            "sot90": 0.34,
+            "fouls90": 0.59,
+            "tackles90": 1.26,
+            "mins": 1073
+          },
+          {
+            "name": "Julio Enciso",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 41,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 3.66,
+            "sot90": 1.07,
+            "fouls90": 0.62,
+            "tackles90": 0.62,
+            "mins": 1009
+          },
+          {
+            "name": "Emersonn",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 20,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 2.4,
+            "sot90": 0.6,
+            "fouls90": 1.2,
+            "tackles90": 0.84,
+            "mins": 751
+          },
+          {
+            "name": "Exequiel Palacios",
+            "pos": "MF",
+            "start": 0.8,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.11,
+            "sot90": 0,
+            "fouls90": 1.14,
+            "tackles90": 2.63,
+            "mins": 788
+          },
+          {
+            "name": "Christian Walton",
+            "pos": "GK",
+            "start": 0.72,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 720
+          },
+          {
+            "name": "Abdoul Ouattara",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 5,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 0.62,
+            "sot90": 0.37,
+            "fouls90": 0.74,
+            "tackles90": 1.49,
+            "mins": 727
+          },
+          {
+            "name": "Sasa Lukic",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.13,
+            "sot90": 0,
+            "fouls90": 2.41,
+            "tackles90": 2.27,
+            "mins": 673
+          },
+          {
+            "name": "Fatawu Issahaku",
+            "pos": "FW",
+            "start": 0.72,
+            "shots": 10,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.35,
+            "sot90": 0.13,
+            "fouls90": 1.89,
+            "tackles90": 2.29,
+            "mins": 668
+          },
+          {
+            "name": "Daizen Maeda",
+            "pos": "FW",
+            "start": 0.63,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.94,
+            "sot90": 0.47,
+            "fouls90": 1.73,
+            "tackles90": 1.89,
+            "mins": 572
+          },
+          {
+            "name": "Jacob Greaves",
+            "pos": "DF",
+            "start": 0.47,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.2,
+            "sot90": 0,
+            "fouls90": 0.99,
+            "tackles90": 1.59,
+            "mins": 454
+          },
+          {
+            "name": "Florentino",
+            "pos": "MF",
+            "start": 0.47,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.39,
+            "sot90": 0.39,
+            "fouls90": 1.37,
+            "tackles90": 3.91,
+            "mins": 460
+          },
+          {
+            "name": "Kjell Scherpen",
+            "pos": "GK",
+            "start": 0.38,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 360
+          },
+          {
+            "name": "Jaden Philogene",
+            "pos": "FW",
+            "start": 0.38,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.71,
+            "sot90": 1.14,
+            "fouls90": 1.14,
+            "tackles90": 1.99,
+            "mins": 316
+          },
+          {
+            "name": "Jack Clarke",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 9,
+            "goals": 2,
+            "assists": 1,
+            "pens": true,
+            "shots90": 2.06,
+            "sot90": 0.69,
+            "fouls90": 1.15,
+            "tackles90": 1.37,
+            "mins": 393
+          },
+          {
+            "name": "Zian Flemming",
+            "pos": "FW",
+            "start": 0.13,
+            "shots": 11,
+            "goals": 2,
+            "assists": 0,
+            "pens": true,
+            "shots90": 3.81,
+            "sot90": 2.08,
+            "fouls90": 3.81,
+            "tackles90": 1.73,
+            "mins": 260
+          },
+          {
+            "name": "Azor Matusiwa",
+            "pos": "MF",
+            "start": 0.05,
+            "shots": 0,
+            "goals": 0,
+            "assists": 1,
+            "mins": 44
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 164,
+          "goals": 16,
+          "assists": 11
+        },
+        "away": {
+          "shots": 134,
+          "goals": 17,
+          "assists": 11
+        }
+      }
+    },
+    {
+      "id": "man-cov",
+      "competition": "Premier League (England)",
+      "kickoff": "2026-12-05T15:00:00.000Z",
+      "home": {
+        "name": "Manchester United",
+        "short": "Manchester United"
+      },
+      "away": {
+        "name": "Coventry City",
+        "short": "Coventry City"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 1.534,
+        "d": 4.76,
+        "a": 5.79,
+        "ou": {
+          "0.5": [
+            1.028,
+            20.6
+          ],
+          "2.5": [
+            1.485,
+            2.67
+          ],
+          "3.5": [
+            2.23,
+            1.694
+          ]
+        },
+        "btts": [
+          1.621,
+          2.37
+        ],
+        "ah": [
+          {
+            "line": -1.5,
+            "home": 2.38,
+            "away": 1.636
+          },
+          {
+            "line": -1,
+            "home": 1.84,
+            "away": 2.05
+          },
+          {
+            "line": -0.5,
+            "home": 1.52,
+            "away": 2.64
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.729,
+            2.1
+          ],
+          "10.5": [
+            2.18,
+            1.671
+          ]
+        },
+        "cards": {
+          "2.5": [
+            1.34,
+            3.13
+          ],
+          "3.5": [
+            1.84,
+            1.99
+          ],
+          "4.5": [
+            2.66,
+            1.45
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Man United, Coventry: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.4,
+          "ga": 1.8,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.55,
+          "ga": 1.45,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.15,
+          "ga": 2.23,
+          "corners": 5.31,
+          "fouls": 10.95,
+          "shots": 17.25,
+          "sot": 5.3
+        },
+        "away": {
+          "gf": 1.15,
+          "ga": 1.85,
+          "corners": 3.97,
+          "fouls": 10.1,
+          "shots": 12.55,
+          "sot": 4.15
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.25,
+          "redsPg": 0.15
+        },
+        "away": {
+          "yellowsPg": 0.9,
+          "redsPg": 0.05
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Senne Lammens",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
+            "name": "Harry Maguire",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 14,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.24,
+            "sot90": 0.36,
+            "fouls90": 0.98,
+            "tackles90": 0.89,
+            "mins": 1013
+          },
+          {
+            "name": "Bruno Fernandes",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 40,
+            "goals": 4,
+            "assists": 2,
+            "pens": true,
+            "shots90": 3.64,
+            "sot90": 0.91,
+            "fouls90": 1,
+            "tackles90": 1,
+            "mins": 990
+          },
+          {
+            "name": "Youri Tielemans",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 13,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.45,
+            "sot90": 0.45,
+            "fouls90": 0.67,
+            "tackles90": 2.23,
+            "mins": 806
+          },
+          {
+            "name": "Bryan Mbeumo",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 32,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 3,
+            "sot90": 1.22,
+            "fouls90": 0.75,
+            "tackles90": 0.84,
+            "mins": 960
+          },
+          {
+            "name": "Diogo Dalot",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 10,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.01,
+            "sot90": 0.1,
+            "fouls90": 1.31,
+            "tackles90": 2.41,
+            "mins": 895
+          },
+          {
+            "name": "Lisandro Martínez",
+            "pos": "DF",
+            "start": 0.8,
+            "shots": 9,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.13,
+            "sot90": 0.38,
+            "fouls90": 1.25,
+            "tackles90": 0.88,
+            "mins": 718
+          },
+          {
+            "name": "Matheus Cunha",
+            "pos": "FW",
+            "start": 0.8,
+            "shots": 23,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 2.66,
+            "sot90": 1.04,
+            "fouls90": 1.27,
+            "tackles90": 1.74,
+            "mins": 778
+          },
+          {
+            "name": "Kobbie Mainoo",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 10,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.21,
+            "sot90": 0.12,
+            "fouls90": 0.97,
+            "tackles90": 2.41,
+            "mins": 746
+          },
+          {
+            "name": "Leny Yoro",
+            "pos": "DF",
+            "start": 0.63,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0,
+            "fouls90": 1,
+            "tackles90": 3.01,
+            "mins": 539
+          },
+          {
+            "name": "Amad Diallo",
+            "pos": "FW",
+            "start": 0.55,
+            "shots": 13,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 2.82,
+            "sot90": 1.08,
+            "fouls90": 0.87,
+            "tackles90": 2.39,
+            "mins": 415
+          },
+          {
+            "name": "Luke Shaw",
+            "pos": "DF",
+            "start": 0.47,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.38,
+            "sot90": 0,
+            "fouls90": 0.57,
+            "tackles90": 1.91,
+            "mins": 470
+          },
+          {
+            "name": "Patrick Dorgu",
+            "pos": "DF",
+            "start": 0.38,
+            "shots": 10,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 2.73,
+            "sot90": 0.82,
+            "fouls90": 2.18,
+            "tackles90": 3,
+            "mins": 330
+          },
+          {
+            "name": "Andrey Santos",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.54,
+            "sot90": 0.27,
+            "fouls90": 1.63,
+            "tackles90": 2.98,
+            "mins": 332
+          },
+          {
+            "name": "Marcus Rashford",
+            "pos": "FW",
+            "start": 0.38,
+            "shots": 13,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 3.29,
+            "sot90": 1.01,
+            "fouls90": 0.51,
+            "tackles90": 1.01,
+            "mins": 356
+          },
+          {
+            "name": "Carlos Baleba",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.91,
+            "sot90": 0,
+            "fouls90": 1.91,
+            "tackles90": 1.91,
+            "mins": 235
+          },
+          {
+            "name": "Noussair Mazraoui",
+            "pos": "DF",
+            "start": 0.22,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.7,
+            "sot90": 0,
+            "fouls90": 1.74,
+            "tackles90": 2.44,
+            "mins": 258
+          },
+          {
+            "name": "Joshua Zirkzee",
+            "pos": "FW",
+            "start": 0.13,
+            "shots": 9,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 4.11,
+            "sot90": 1.37,
+            "fouls90": 3.65,
+            "tackles90": 0.46,
+            "mins": 197
+          }
+        ],
+        "away": [
+          {
+            "name": "Carl Rushworth",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
+            "name": "Jay Da Silva",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 4,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.37,
+            "sot90": 0.18,
+            "fouls90": 0.55,
+            "tackles90": 1.37,
+            "mins": 985
+          },
+          {
+            "name": "Milan van Ewijk",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.09,
+            "sot90": 0,
+            "fouls90": 0.55,
+            "tackles90": 2.09,
+            "mins": 990
+          },
+          {
+            "name": "Jack Rudoni",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 18,
+            "goals": 3,
+            "assists": 2,
+            "pens": true,
+            "shots90": 1.82,
+            "sot90": 0.71,
+            "fouls90": 1.42,
+            "tackles90": 0.91,
+            "mins": 890
+          },
+          {
+            "name": "Ethan Pinnock",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.49,
+            "sot90": 0,
+            "fouls90": 0.2,
+            "tackles90": 0.69,
+            "mins": 912
+          },
+          {
+            "name": "Bobby Thomas",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 14,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.47,
+            "sot90": 0,
+            "fouls90": 0.94,
+            "tackles90": 0.63,
+            "mins": 858
+          },
+          {
+            "name": "Matt Grimes",
+            "pos": "MF",
+            "start": 0.8,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.55,
+            "sot90": 0,
+            "fouls90": 1.1,
+            "tackles90": 1.76,
+            "mins": 816
+          },
+          {
+            "name": "Caleb Yirenkyi",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.28,
+            "sot90": 0,
+            "fouls90": 2.63,
+            "tackles90": 1.24,
+            "mins": 651
+          },
+          {
+            "name": "Tatsuhiro Sakamoto",
+            "pos": "MF",
+            "start": 0.55,
+            "shots": 7,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.14,
+            "sot90": 0.49,
+            "fouls90": 1.62,
+            "tackles90": 2.11,
+            "mins": 554
+          },
+          {
+            "name": "Taiwo Awoniyi",
+            "pos": "FW",
+            "start": 0.55,
+            "shots": 13,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.38,
+            "sot90": 0.92,
+            "fouls90": 0.92,
+            "tackles90": 0.37,
+            "mins": 491
+          },
+          {
+            "name": "Stephen Mfuni",
+            "pos": "DF",
+            "start": 0.47,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.29,
+            "sot90": 0.74,
+            "fouls90": 1.48,
+            "tackles90": 1.85,
+            "mins": 487
+          },
+          {
+            "name": "Ephron Mason-Clark",
+            "pos": "MF",
+            "start": 0.47,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.09,
+            "sot90": 0.55,
+            "fouls90": 2.18,
+            "tackles90": 0,
+            "mins": 330
+          },
+          {
+            "name": "Frank Onyeka",
+            "pos": "MF",
+            "start": 0.47,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.58,
+            "sot90": 0.39,
+            "fouls90": 1.56,
+            "tackles90": 2.53,
+            "mins": 463
+          },
+          {
+            "name": "Brandon Thomas-Asante",
+            "pos": "FW",
+            "start": 0.47,
+            "shots": 15,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 2.48,
+            "sot90": 0.99,
+            "fouls90": 0.33,
+            "tackles90": 1.32,
+            "mins": 544
+          },
+          {
+            "name": "Aurèle Amenda",
+            "pos": "DF",
+            "start": 0.38,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.25,
+            "sot90": 0,
+            "fouls90": 1.5,
+            "tackles90": 0.25,
+            "mins": 360
+          },
+          {
+            "name": "Sidiki Cherif",
+            "pos": "FW",
+            "start": 0.38,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.73,
+            "sot90": 0.49,
+            "fouls90": 0.25,
+            "tackles90": 0,
+            "mins": 364
+          },
+          {
+            "name": "Victor Torp",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.44,
+            "sot90": 0.58,
+            "fouls90": 1.15,
+            "tackles90": 0.86,
+            "mins": 313
+          },
+          {
+            "name": "Yann Gboho",
+            "pos": "FW",
+            "start": 0.3,
+            "shots": 8,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.98,
+            "sot90": 1.49,
+            "fouls90": 1.49,
+            "tackles90": 1.86,
+            "mins": 242
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 228,
+          "goals": 13,
+          "assists": 10
+        },
+        "away": {
+          "shots": 131,
+          "goals": 12,
+          "assists": 7
+        }
+      }
+    },
+    {
+      "id": "ray-lev",
+      "competition": "LaLiga (Spain)",
+      "kickoff": "2026-12-05T15:15:00.000Z",
+      "home": {
+        "name": "Rayo Vallecano",
+        "short": "Rayo Vallecano"
+      },
+      "away": {
+        "name": "Levante UD",
+        "short": "Levante UD"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 1.806,
+        "d": 3.92,
+        "a": 4.48,
+        "ou": {
+          "0.5": [
+            1.049,
+            13.62
+          ],
+          "2.5": [
+            1.787,
+            2.11
+          ],
+          "3.5": [
+            2.93,
+            1.431
+          ]
+        },
+        "btts": [
+          1.729,
+          2.17
+        ],
+        "ah": [
+          {
+            "line": -1,
+            "home": 2.45,
+            "away": 1.609
+          },
+          {
+            "line": -0.5,
+            "home": 1.8,
+            "away": 2.11
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.729,
+            2.09
+          ],
+          "10.5": [
+            2.15,
+            1.689
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 1.8,
+          "d": 3.66,
+          "a": 4.15,
+          "ou": {
+            "0.5": [
+              1.01,
+              13.4
+            ],
+            "1.5": [
+              1.21,
+              4.15
+            ],
+            "2.5": [
+              1.7,
+              2.08
+            ],
+            "3.5": [
+              2.83,
+              1.39
+            ],
+            "4.5": [
+              5.4,
+              1.13
+            ],
+            "5.5": [
+              11.4,
+              1.02
+            ]
+          },
+          "btts": [
+            1.68,
+            2.13
+          ],
+          "text": "1X2 1.8/3.66/4.15, O/U 2.5 1.7/2.08"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Vallecano, Levante: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.4,
+          "ga": 1.4,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.4,
+          "ga": 1.8,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.23,
+          "ga": 1.69,
+          "corners": 5.27,
+          "fouls": 13.35,
+          "shots": 14.85,
+          "sot": 5.25
+        },
+        "away": {
+          "gf": 1.29,
+          "ga": 1.79,
+          "corners": 4.33,
+          "fouls": 10.6,
+          "shots": 13.95,
+          "sot": 4.35
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.55,
+          "redsPg": 0.15
+        },
+        "away": {
+          "yellowsPg": 1.75,
+          "redsPg": 0.05
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Florian Lejeune",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 25,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 2.04,
+            "sot90": 0.41,
+            "fouls90": 1.3,
+            "tackles90": 1.79,
+            "mins": 1105
+          },
+          {
+            "name": "Unai López",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 12,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 1.09,
+            "sot90": 0.36,
+            "fouls90": 1,
+            "tackles90": 2.28,
+            "mins": 989
+          },
+          {
+            "name": "Pathé Ciss",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "pens": true,
+            "shots90": 0.35,
+            "sot90": 0,
+            "fouls90": 1.24,
+            "tackles90": 1.51,
+            "mins": 1015
+          },
+          {
+            "name": "Jorge de Frutos",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 12,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 1.39,
+            "sot90": 1.04,
+            "fouls90": 1.5,
+            "tackles90": 1.62,
+            "mins": 778
+          },
+          {
+            "name": "Sergio Camello",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 26,
+            "goals": 7,
+            "assists": 2,
+            "shots90": 2.72,
+            "sot90": 1.46,
+            "fouls90": 1.46,
+            "tackles90": 1.05,
+            "mins": 861
+          },
+          {
+            "name": "Álvaro García",
+            "pos": "MF",
+            "start": 0.82,
+            "shots": 14,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 1.59,
+            "sot90": 0.57,
+            "fouls90": 0.68,
+            "tackles90": 1.48,
+            "mins": 790
+          },
+          {
+            "name": "Emil Audero",
+            "pos": "GK",
+            "start": 0.74,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 745
+          },
+          {
+            "name": "Adrià Pedrosa",
+            "pos": "DF",
+            "start": 0.74,
+            "shots": 9,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.09,
+            "sot90": 0.36,
+            "fouls90": 1.33,
+            "tackles90": 2.3,
+            "mins": 743
+          },
+          {
+            "name": "Andrei Ratiu",
+            "pos": "DF",
+            "start": 0.74,
+            "shots": 9,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1,
+            "sot90": 0.22,
+            "fouls90": 0.56,
+            "tackles90": 1.56,
+            "mins": 810
+          },
+          {
+            "name": "Mujaid Sadick",
+            "pos": "DF",
+            "start": 0.67,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.3,
+            "sot90": 0.15,
+            "fouls90": 0.44,
+            "tackles90": 0.89,
+            "mins": 610
+          },
+          {
+            "name": "Pedro Díaz",
+            "pos": "MF",
+            "start": 0.59,
+            "shots": 28,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 3.9,
+            "sot90": 0.7,
+            "fouls90": 0.7,
+            "tackles90": 1.95,
+            "mins": 646
+          },
+          {
+            "name": "Iván Balliu",
+            "pos": "DF",
+            "start": 0.43,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 1.22,
+            "tackles90": 1.47,
+            "mins": 368
+          },
+          {
+            "name": "Óscar Valentín",
+            "pos": "MF",
+            "start": 0.43,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.19,
+            "sot90": 0,
+            "fouls90": 1.54,
+            "tackles90": 2.7,
+            "mins": 467
+          },
+          {
+            "name": "Isi Palazón",
+            "pos": "MF",
+            "start": 0.36,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 2.57,
+            "sot90": 0.64,
+            "fouls90": 1.61,
+            "tackles90": 1.61,
+            "mins": 280
+          },
+          {
+            "name": "Giorgi Tsitaishvili",
+            "pos": "FW",
+            "start": 0.36,
+            "shots": 12,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 2.31,
+            "sot90": 0.58,
+            "fouls90": 0.58,
+            "tackles90": 1.16,
+            "mins": 467
+          },
+          {
+            "name": "Gnangoro Bouare Samake",
+            "pos": "MF",
+            "start": 0.2,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.08,
+            "sot90": 0.72,
+            "fouls90": 2.52,
+            "tackles90": 3.24,
+            "mins": 250
+          }
+        ],
+        "away": [
+          {
+            "name": "Mathew Ryan",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1170
+          },
+          {
+            "name": "Aïssa Mandi",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.09,
+            "sot90": 0,
+            "fouls90": 0.37,
+            "tackles90": 1.59,
+            "mins": 963
+          },
+          {
+            "name": "Manu Sánchez",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.19,
+            "sot90": 0.1,
+            "fouls90": 0.86,
+            "tackles90": 3.84,
+            "mins": 937
+          },
+          {
+            "name": "Roger Brugué",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 29,
+            "goals": 5,
+            "assists": 1,
+            "shots90": 2.58,
+            "sot90": 0.89,
+            "fouls90": 0.89,
+            "tackles90": 1.69,
+            "mins": 1011
+          },
+          {
+            "name": "Jon Ander Olasagasti",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 16,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 1.35,
+            "sot90": 0.25,
+            "fouls90": 1.35,
+            "tackles90": 2.2,
+            "mins": 1065
+          },
+          {
+            "name": "Iván Romero",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 24,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.39,
+            "sot90": 1.19,
+            "fouls90": 1.09,
+            "tackles90": 1.49,
+            "mins": 905
+          },
+          {
+            "name": "Adrián de la Fuente",
+            "pos": "DF",
+            "start": 0.82,
+            "shots": 22,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.32,
+            "sot90": 0.63,
+            "fouls90": 0.95,
+            "tackles90": 1.05,
+            "mins": 855
+          },
+          {
+            "name": "Thiago Fernández",
+            "pos": "FW",
+            "start": 0.82,
+            "shots": 16,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.81,
+            "sot90": 0.23,
+            "fouls90": 0.45,
+            "tackles90": 1.7,
+            "mins": 795
+          },
+          {
+            "name": "Nacho Pérez",
+            "pos": "DF",
+            "start": 0.67,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.52,
+            "sot90": 0.39,
+            "fouls90": 0.78,
+            "tackles90": 2.07,
+            "mins": 695
+          },
+          {
+            "name": "Orio Rey",
+            "pos": "MF",
+            "start": 0.67,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.35,
+            "sot90": 0,
+            "fouls90": 1.29,
+            "tackles90": 1.52,
+            "mins": 770
+          },
+          {
+            "name": "Jeremy Toljan",
+            "pos": "DF",
+            "start": 0.59,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.57,
+            "sot90": 0,
+            "fouls90": 0.57,
+            "tackles90": 0.85,
+            "mins": 633
+          },
+          {
+            "name": "Dani Requena",
+            "pos": "MF",
+            "start": 0.59,
+            "shots": 11,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 1.53,
+            "sot90": 0.7,
+            "fouls90": 2.79,
+            "tackles90": 3.77,
+            "mins": 645
+          },
+          {
+            "name": "Ifeanyi Ndukwe",
+            "pos": "DF",
+            "start": 0.51,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0.17,
+            "fouls90": 0.33,
+            "tackles90": 1.5,
+            "mins": 541
+          },
+          {
+            "name": "Enzo Bardeli",
+            "pos": "MF",
+            "start": 0.51,
+            "shots": 3,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.6,
+            "sot90": 0.4,
+            "fouls90": 1.2,
+            "tackles90": 1.4,
+            "mins": 449
+          },
+          {
+            "name": "Víctor García",
+            "pos": "DF",
+            "start": 0.28,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.45,
+            "sot90": 0,
+            "fouls90": 1.82,
+            "tackles90": 0.91,
+            "mins": 396
+          },
+          {
+            "name": "Petar Ratkov",
+            "pos": "FW",
+            "start": 0.28,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.26,
+            "sot90": 0,
+            "fouls90": 0.31,
+            "tackles90": 0,
+            "mins": 286
+          },
+          {
+            "name": "Etta Eyong",
+            "pos": "FW",
+            "start": 0.2,
+            "shots": 9,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 3.4,
+            "sot90": 1.13,
+            "fouls90": 2.65,
+            "tackles90": 0.38,
+            "mins": 238
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 180,
+          "goals": 15,
+          "assists": 12
+        },
+        "away": {
+          "shots": 157,
+          "goals": 17,
+          "assists": 9
+        }
+      }
+    },
+    {
+      "id": "fro-int",
+      "competition": "Serie A (Italy)",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "home": {
+        "name": "Frosinone Calcio",
+        "short": "Frosinone Calcio"
+      },
+      "away": {
+        "name": "Inter Milano",
+        "short": "Inter Milano"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 5.31,
+        "d": 5.53,
+        "a": 1.502,
+        "ou": {
+          "0.5": [
+            1.012,
+            36.71
+          ],
+          "3.5": [
+            1.649,
+            2.29
+          ],
+          "4.5": [
+            2.47,
+            1.564
+          ]
+        },
+        "btts": [
+          1.389,
+          3.14
+        ],
+        "ah": [
+          {
+            "line": 0.5,
+            "home": 2.74,
+            "away": 1.49
+          },
+          {
+            "line": 1,
+            "home": 2.22,
+            "away": 1.719
+          },
+          {
+            "line": 1.5,
+            "home": 1.769,
+            "away": 2.14
+          },
+          {
+            "line": 2,
+            "home": 1.438,
+            "away": 2.93
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.571,
+            2.35
+          ],
+          "10.5": [
+            1.934,
+            1.9
+          ],
+          "11.5": [
+            2.37,
+            1.558
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 4.8,
+          "d": 5.05,
+          "a": 1.5,
+          "ou": {
+            "1.5": [
+              1.03,
+              9.6
+            ],
+            "2.5": [
+              1.22,
+              4.05
+            ],
+            "3.5": [
+              1.6,
+              2.23
+            ],
+            "4.5": [
+              2.39,
+              1.53
+            ],
+            "5.5": [
+              3.98,
+              1.22
+            ]
+          },
+          "btts": [
+            1.31,
+            3.24
+          ],
+          "text": "1X2 4.8/5.05/1.5, O/U 2.5 1.22/4.05"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Frosinone, Inter: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 2.25,
+          "ga": 1.15,
+          "games": 20
+        },
+        "away": {
+          "gf": 2.7,
+          "ga": 1.3,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2.15,
+          "ga": 1.54,
+          "corners": 5.22,
+          "fouls": 14.85,
+          "shots": 18.5,
+          "sot": 6.5
+        },
+        "away": {
+          "gf": 2.77,
+          "ga": 1.31,
+          "corners": 5.31,
+          "fouls": 10.2,
+          "shots": 17.9,
+          "sot": 6.1
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.1,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 1.55,
+          "redsPg": 0
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Lorenzo Palmisani",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0.08,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
+            "name": "Gabriele Calvani",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.56,
+            "sot90": 0,
+            "fouls90": 0.84,
+            "tackles90": 2.8,
+            "mins": 964
+          },
+          {
+            "name": "Giacomo Calo",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 30,
+            "goals": 5,
+            "assists": 1,
+            "pens": true,
+            "shots90": 2.64,
+            "sot90": 1.14,
+            "fouls90": 1.32,
+            "tackles90": 0.79,
+            "mins": 1022
+          },
+          {
+            "name": "Romano Schmid",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 13,
+            "goals": 2,
+            "assists": 4,
+            "shots90": 1.28,
+            "sot90": 0.49,
+            "fouls90": 0.99,
+            "tackles90": 1.09,
+            "mins": 911
+          },
+          {
+            "name": "Giorgi Kvernadze",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 35,
+            "goals": 3,
+            "assists": 4,
+            "shots90": 3.27,
+            "sot90": 0.75,
+            "fouls90": 1.03,
+            "tackles90": 1.5,
+            "mins": 963
+          },
+          {
+            "name": "Anthony Oyono",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 11,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.11,
+            "sot90": 0.2,
+            "fouls90": 0.91,
+            "tackles90": 2.62,
+            "mins": 893
+          },
+          {
+            "name": "Gabriele Bracaglia",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 8,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.94,
+            "sot90": 0.59,
+            "fouls90": 1.29,
+            "tackles90": 2.7,
+            "mins": 766
+          },
+          {
+            "name": "Antonio Raimondo",
+            "pos": "FW",
+            "start": 0.88,
+            "shots": 32,
+            "goals": 8,
+            "assists": 0,
+            "shots90": 3.78,
+            "sot90": 1.3,
+            "fouls90": 2.01,
+            "tackles90": 0.47,
+            "mins": 761
+          },
+          {
+            "name": "Patrizio Masini",
+            "pos": "MF",
+            "start": 0.8,
+            "shots": 7,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.84,
+            "sot90": 0.12,
+            "fouls90": 2.29,
+            "tackles90": 3.61,
+            "mins": 748
+          },
+          {
+            "name": "Farès Ghedjemis",
+            "pos": "FW",
+            "start": 0.8,
+            "shots": 34,
+            "goals": 1,
+            "assists": 4,
+            "shots90": 3.94,
+            "sot90": 1.51,
+            "fouls90": 0.23,
+            "tackles90": 0.93,
+            "mins": 776
+          },
+          {
+            "name": "Ilario Monterisi",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.01,
+            "sot90": 0.25,
+            "fouls90": 3.02,
+            "tackles90": 2.01,
+            "mins": 716
+          },
+          {
+            "name": "Giorgio Cittadini",
+            "pos": "DF",
+            "start": 0.63,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.48,
+            "sot90": 0.16,
+            "fouls90": 2.54,
+            "tackles90": 3.98,
+            "mins": 566
+          },
+          {
+            "name": "Matteo Cichella",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.78,
+            "sot90": 1.02,
+            "fouls90": 1.02,
+            "tackles90": 1.27,
+            "mins": 354
+          },
+          {
+            "name": "Seydou Fini",
+            "pos": "FW",
+            "start": 0.3,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.15,
+            "sot90": 0.38,
+            "fouls90": 1.53,
+            "tackles90": 0.77,
+            "mins": 235
+          },
+          {
+            "name": "Aleksa Terzic",
+            "pos": "DF",
+            "start": 0.13,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.65,
+            "sot90": 0.38,
+            "fouls90": 1.89,
+            "tackles90": 4.16,
+            "mins": 238
+          },
+          {
+            "name": "Daniel Birligea",
+            "pos": "FW",
+            "start": 0.13,
+            "shots": 14,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 6.21,
+            "sot90": 2.66,
+            "fouls90": 2.22,
+            "tackles90": 1.33,
+            "mins": 203
+          },
+          {
+            "name": "Wisdom Amey",
+            "pos": "DF",
+            "start": 0.05,
+            "shots": 0,
+            "goals": 0,
+            "assists": 1,
+            "mins": 69
+          }
+        ],
+        "away": [
+          {
+            "name": "Josep Martínez",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 900
+          },
+          {
+            "name": "Alessandro Bastoni",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.4,
+            "sot90": 0.1,
+            "fouls90": 1.19,
+            "tackles90": 1.48,
+            "mins": 910
+          },
+          {
+            "name": "Nicolò Barella",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 21,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 2.09,
+            "sot90": 0.7,
+            "fouls90": 1.49,
+            "tackles90": 1.29,
+            "mins": 906
+          },
+          {
+            "name": "Federico Dimarco",
+            "pos": "DF",
+            "start": 0.87,
+            "shots": 20,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 2.5,
+            "sot90": 0.75,
+            "fouls90": 0.37,
+            "tackles90": 1,
+            "mins": 721
+          },
+          {
+            "name": "Manuel Akanji",
+            "pos": "DF",
+            "start": 0.87,
+            "shots": 12,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.28,
+            "sot90": 0.11,
+            "fouls90": 0.64,
+            "tackles90": 2.13,
+            "mins": 844
+          },
+          {
+            "name": "Marcus Thuram",
+            "pos": "FW",
+            "start": 0.87,
+            "shots": 40,
+            "goals": 6,
+            "assists": 3,
+            "shots90": 4.43,
+            "sot90": 1.66,
+            "fouls90": 1.66,
+            "tackles90": 1.22,
+            "mins": 813
+          },
+          {
+            "name": "Pio Esposito",
+            "pos": "FW",
+            "start": 0.87,
+            "shots": 24,
+            "goals": 6,
+            "assists": 1,
+            "shots90": 3.29,
+            "sot90": 1.78,
+            "fouls90": 0.96,
+            "tackles90": 0.68,
+            "mins": 657
+          },
+          {
+            "name": "Yann Bisseck",
+            "pos": "DF",
+            "start": 0.78,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.8,
+            "sot90": 0.4,
+            "fouls90": 0.4,
+            "tackles90": 2,
+            "mins": 676
+          },
+          {
+            "name": "Andy Diouf",
+            "pos": "MF",
+            "start": 0.78,
+            "shots": 10,
+            "goals": 0,
+            "assists": 4,
+            "shots90": 1.3,
+            "sot90": 0.52,
+            "fouls90": 0.91,
+            "tackles90": 1.82,
+            "mins": 694
+          },
+          {
+            "name": "Carlos Augusto",
+            "pos": "DF",
+            "start": 0.69,
+            "shots": 15,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 1.89,
+            "sot90": 0.5,
+            "fouls90": 1.13,
+            "tackles90": 1.38,
+            "mins": 715
+          },
+          {
+            "name": "Hakan Çalhanoglu",
+            "pos": "MF",
+            "start": 0.69,
+            "shots": 10,
+            "goals": 3,
+            "assists": 0,
+            "pens": true,
+            "shots90": 1.74,
+            "sot90": 0.69,
+            "fouls90": 1.22,
+            "tackles90": 1.74,
+            "mins": 518
+          },
+          {
+            "name": "Piotr Zielinski",
+            "pos": "MF",
+            "start": 0.69,
+            "shots": 14,
+            "goals": 2,
+            "assists": 2,
+            "pens": true,
+            "shots90": 2.02,
+            "sot90": 0.43,
+            "fouls90": 0.29,
+            "tackles90": 0.72,
+            "mins": 623
+          },
+          {
+            "name": "Petar Sucic",
+            "pos": "MF",
+            "start": 0.6,
+            "shots": 7,
+            "goals": 2,
+            "assists": 0,
+            "pens": true,
+            "shots90": 1.1,
+            "sot90": 0.78,
+            "fouls90": 0.94,
+            "tackles90": 2.82,
+            "mins": 575
+          },
+          {
+            "name": "Henrikh Mkhitaryan",
+            "pos": "MF",
+            "start": 0.41,
+            "shots": 12,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 3.05,
+            "sot90": 0.25,
+            "fouls90": 1.27,
+            "tackles90": 1.53,
+            "mins": 354
+          },
+          {
+            "name": "Lautaro Martínez",
+            "pos": "FW",
+            "start": 0.41,
+            "shots": 25,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 6.16,
+            "sot90": 1.48,
+            "fouls90": 1.23,
+            "tackles90": 1.48,
+            "mins": 365
+          },
+          {
+            "name": "Benjamin Pavard",
+            "pos": "DF",
+            "start": 0.32,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.6,
+            "sot90": 0,
+            "fouls90": 0.9,
+            "tackles90": 1.5,
+            "mins": 300
+          },
+          {
+            "name": "Djed Spence",
+            "pos": "DF",
+            "start": 0.32,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.31,
+            "sot90": 0.31,
+            "fouls90": 0,
+            "tackles90": 1.86,
+            "mins": 291
+          },
+          {
+            "name": "Ange-Yoan Bonny",
+            "pos": "FW",
+            "start": 0.14,
+            "shots": 14,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 5.14,
+            "sot90": 2.57,
+            "fouls90": 1.84,
+            "tackles90": 3.31,
+            "mins": 245
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 236,
+          "goals": 25,
+          "assists": 17
+        },
+        "away": {
+          "shots": 250,
+          "goals": 30,
+          "assists": 19
+        }
+      }
+    },
+    {
+      "id": "not-bri",
+      "competition": "Premier League (England)",
+      "kickoff": "2026-12-05T17:30:00.000Z",
+      "home": {
+        "name": "Nottingham Forest",
+        "short": "Nottingham Forest"
+      },
+      "away": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton &"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 2.9,
+        "d": 3.43,
+        "a": 2.53,
+        "ou": {
+          "0.5": [
+            1.065,
+            11.15
+          ],
+          "1.5": [
+            1.284,
+            3.81
+          ],
+          "2.5": [
+            1.9,
+            1.99
+          ],
+          "3.5": [
+            3.14,
+            1.383
+          ]
+        },
+        "btts": [
+          1.689,
+          2.24
+        ],
+        "ah": [
+          {
+            "line": -0.5,
+            "home": 2.89,
+            "away": 1.458
+          },
+          {
+            "line": 0,
+            "home": 2.1,
+            "away": 1.826
+          },
+          {
+            "line": 0.5,
+            "home": 1.574,
+            "away": 2.52
+          }
+        ],
+        "corners": {
+          "8.5": [
+            1.537,
+            2.42
+          ],
+          "9.5": [
+            1.917,
+            1.917
+          ],
+          "10.5": [
+            2.38,
+            1.555
+          ]
+        },
+        "cards": {
+          "3.5": [
+            1.384,
+            2.91
+          ],
+          "4.5": [
+            1.892,
+            1.925
+          ],
+          "5.5": [
+            2.72,
+            1.432
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Nott'm Forest, Brighton: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.5,
+          "ga": 1.3,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.85,
+          "ga": 0.95,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1,
+          "ga": 1.38,
+          "corners": 4.64,
+          "fouls": 13.15,
+          "shots": 14.35,
+          "sot": 4.05
+        },
+        "away": {
+          "gf": 2,
+          "ga": 0.77,
+          "corners": 4.5,
+          "fouls": 12.7,
+          "shots": 16.1,
+          "sot": 5.45
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.9,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 2,
+          "redsPg": 0.1
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Matz Sels",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
+            "name": "Neco Williams",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 14,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.19,
+            "sot90": 0.17,
+            "fouls90": 1.11,
+            "tackles90": 2.05,
+            "mins": 1056
+          },
+          {
+            "name": "Murillo",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 19,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.59,
+            "sot90": 0.5,
+            "fouls90": 1.34,
+            "tackles90": 2.17,
+            "mins": 1078
+          },
+          {
+            "name": "Morgan Gibbs-White",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 23,
+            "goals": 3,
+            "assists": 3,
+            "pens": true,
+            "shots90": 2.09,
+            "sot90": 0.55,
+            "fouls90": 0.82,
+            "tackles90": 1,
+            "mins": 990
+          },
+          {
+            "name": "James McAtee",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 22,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.98,
+            "sot90": 0.63,
+            "fouls90": 1.08,
+            "tackles90": 2.61,
+            "mins": 999
+          },
+          {
+            "name": "Jair Cunha",
+            "pos": "DF",
+            "start": 0.88,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.6,
+            "sot90": 0.3,
+            "fouls90": 0.8,
+            "tackles90": 1.81,
+            "mins": 895
+          },
+          {
+            "name": "Xaver Schlager",
+            "pos": "MF",
+            "start": 0.88,
+            "shots": 14,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.42,
+            "sot90": 0.1,
+            "fouls90": 1.22,
+            "tackles90": 3.56,
+            "mins": 886
+          },
+          {
+            "name": "Dan Ndoye",
+            "pos": "FW",
+            "start": 0.88,
+            "shots": 21,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.75,
+            "sot90": 0.52,
+            "fouls90": 1.7,
+            "tackles90": 0.52,
+            "mins": 688
+          },
+          {
+            "name": "Liam Delap",
+            "pos": "FW",
+            "start": 0.88,
+            "shots": 29,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 3.06,
+            "sot90": 0.63,
+            "fouls90": 2.42,
+            "tackles90": 0.63,
+            "mins": 854
+          },
+          {
+            "name": "Daniel Muñoz",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 9,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.07,
+            "sot90": 0.12,
+            "fouls90": 1.79,
+            "tackles90": 3.21,
+            "mins": 756
+          },
+          {
+            "name": "Nikola Milenkovic",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.38,
+            "sot90": 0,
+            "fouls90": 1.5,
+            "tackles90": 1.13,
+            "mins": 720
+          },
+          {
+            "name": "Ola Aina",
+            "pos": "DF",
+            "start": 0.55,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.61,
+            "sot90": 0.2,
+            "fouls90": 1.21,
+            "tackles90": 2.83,
+            "mins": 445
+          },
+          {
+            "name": "Ousmane Diomande",
+            "pos": "DF",
+            "start": 0.38,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.78,
+            "sot90": 0,
+            "fouls90": 1.05,
+            "tackles90": 1.05,
+            "mins": 344
+          },
+          {
+            "name": "Igor Jesus",
+            "pos": "FW",
+            "start": 0.3,
+            "shots": 15,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 3.59,
+            "sot90": 1.44,
+            "fouls90": 2.63,
+            "tackles90": 1.2,
+            "mins": 376
+          }
+        ],
+        "away": [
+          {
+            "name": "Bart Verbruggen",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
+            "name": "Olivier Boscagli",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.4,
+            "sot90": 0.1,
+            "fouls90": 1.3,
+            "tackles90": 0.6,
+            "mins": 897
+          },
+          {
+            "name": "Maxim De Cuyper",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 18,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 1.61,
+            "sot90": 0.27,
+            "fouls90": 1.16,
+            "tackles90": 1.52,
+            "mins": 1007
+          },
+          {
+            "name": "Luka Vuskovic",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 18,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.59,
+            "sot90": 0.18,
+            "fouls90": 1.59,
+            "tackles90": 0.97,
+            "mins": 1022
+          },
+          {
+            "name": "Pascal Gross",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 20,
+            "goals": 4,
+            "assists": 4,
+            "pens": true,
+            "shots90": 1.7,
+            "sot90": 0.51,
+            "fouls90": 1.61,
+            "tackles90": 1.27,
+            "mins": 1061
+          },
+          {
+            "name": "Diego Gómez",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 35,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 3.08,
+            "sot90": 1.05,
+            "fouls90": 1.23,
+            "tackles90": 2.37,
+            "mins": 1024
+          },
+          {
+            "name": "Yasin Ayari",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 28,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.79,
+            "sot90": 1,
+            "fouls90": 0.7,
+            "tackles90": 0.7,
+            "mins": 903
+          },
+          {
+            "name": "Lewis Dunk",
+            "pos": "DF",
+            "start": 0.8,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.21,
+            "sot90": 0.21,
+            "fouls90": 0.75,
+            "tackles90": 0.75,
+            "mins": 839
+          },
+          {
+            "name": "Charalambos Kostoulas",
+            "pos": "FW",
+            "start": 0.8,
+            "shots": 26,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 3.01,
+            "sot90": 1.27,
+            "fouls90": 1.39,
+            "tackles90": 0.93,
+            "mins": 777
+          },
+          {
+            "name": "Ferdi Kadioglu",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.75,
+            "sot90": 0.3,
+            "fouls90": 0.3,
+            "tackles90": 0.45,
+            "mins": 597
+          },
+          {
+            "name": "Chema Andrés",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 4,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.57,
+            "sot90": 0.14,
+            "fouls90": 2.71,
+            "tackles90": 3.42,
+            "mins": 632
+          },
+          {
+            "name": "Costinha",
+            "pos": "DF",
+            "start": 0.3,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.22,
+            "sot90": 0.2,
+            "fouls90": 1.83,
+            "tackles90": 2.44,
+            "mins": 443
+          },
+          {
+            "name": "Malick Yalcouyé",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 7,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.94,
+            "sot90": 1.11,
+            "fouls90": 0.83,
+            "tackles90": 2.78,
+            "mins": 324
+          },
+          {
+            "name": "Georginio Rutter",
+            "pos": "FW",
+            "start": 0.3,
+            "shots": 16,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 4.63,
+            "sot90": 2.03,
+            "fouls90": 0.87,
+            "tackles90": 2.32,
+            "mins": 311
+          },
+          {
+            "name": "Jack Hinshelwood",
+            "pos": "MF",
+            "start": 0.13,
+            "shots": 6,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.98,
+            "sot90": 1.49,
+            "fouls90": 1.49,
+            "tackles90": 1.99,
+            "mins": 181
+          },
+          {
+            "name": "Jaouen Hadjam",
+            "pos": "DF",
+            "start": 0.05,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "mins": 37
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 191,
+          "goals": 12,
+          "assists": 8
+        },
+        "away": {
+          "shots": 209,
+          "goals": 23,
+          "assists": 15
+        }
+      }
+    },
+    {
+      "id": "vil-rea",
+      "competition": "LaLiga (Spain)",
+      "kickoff": "2026-12-05T17:30:00.000Z",
+      "home": {
+        "name": "Villarreal CF",
+        "short": "Villarreal CF"
+      },
+      "away": {
+        "name": "Real Sociedad San Sebastian",
+        "short": "Real Sociedad"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 1.769,
+        "d": 4.54,
+        "a": 4.06,
+        "ou": {
+          "0.5": [
+            1.023,
+            23.88
+          ],
+          "2.5": [
+            1.396,
+            3.01
+          ],
+          "3.5": [
+            2.02,
+            1.847
+          ]
+        },
+        "btts": [
+          1.458,
+          2.83
+        ],
+        "ah": [
+          {
+            "line": -1.5,
+            "home": 2.78,
+            "away": 1.476
+          },
+          {
+            "line": -1,
+            "home": 2.23,
+            "away": 1.714
+          },
+          {
+            "line": -0.5,
+            "home": 1.757,
+            "away": 2.16
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.555,
+            2.38
+          ],
+          "10.5": [
+            1.892,
+            1.934
+          ],
+          "11.5": [
+            2.3,
+            1.595
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-04 11:31 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 1.74,
+          "d": 4.25,
+          "a": 3.84,
+          "ou": {
+            "1.5": [
+              1.09,
+              6.6
+            ],
+            "2.5": [
+              1.37,
+              2.95
+            ],
+            "3.5": [
+              1.97,
+              1.78
+            ],
+            "4.5": [
+              3.23,
+              1.31
+            ],
+            "5.5": [
+              5.95,
+              1.11
+            ]
+          },
+          "btts": [
+            1.41,
+            2.82
+          ],
+          "text": "1X2 1.74/4.25/3.84, O/U 2.5 1.37/2.95"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-04 11:31 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Villarreal, Sociedad: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.8,
+          "ga": 1.4,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.6,
+          "ga": 2,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.5,
+          "ga": 1.36,
+          "corners": 6.05,
+          "fouls": 11.4,
+          "shots": 14.1,
+          "sot": 5.15
+        },
+        "away": {
+          "gf": 1.67,
+          "ga": 2.07,
+          "corners": 5.05,
+          "fouls": 12.35,
+          "shots": 13.85,
+          "sot": 4.7
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.2,
+          "redsPg": 0.1
+        },
+        "away": {
+          "yellowsPg": 2.4,
+          "redsPg": 0.15
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Renato Veiga",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.42,
+            "sot90": 0,
+            "fouls90": 0.83,
+            "tackles90": 0.33,
+            "mins": 1080
+          },
+          {
+            "name": "Pape Gueye",
+            "pos": "MF",
+            "start": 0.88,
+            "shots": 20,
+            "goals": 3,
+            "assists": 0,
+            "pens": true,
+            "shots90": 2,
+            "sot90": 0.7,
+            "fouls90": 1.3,
+            "tackles90": 1.3,
+            "mins": 899
+          },
+          {
+            "name": "Alberto Moleiro",
+            "pos": "MF",
+            "start": 0.88,
+            "shots": 21,
+            "goals": 2,
+            "assists": 5,
+            "shots90": 2.37,
+            "sot90": 0.9,
+            "fouls90": 1.01,
+            "tackles90": 1.13,
+            "mins": 799
+          },
+          {
+            "name": "Péter Gulácsi",
+            "pos": "GK",
+            "start": 0.8,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 810
+          },
+          {
+            "name": "Santi Comesaña",
+            "pos": "MF",
+            "start": 0.8,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.26,
+            "sot90": 0.13,
+            "fouls90": 2.78,
+            "tackles90": 1.46,
+            "mins": 680
+          },
+          {
+            "name": "Ayoze Pérez",
+            "pos": "FW",
+            "start": 0.72,
+            "shots": 19,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 2.58,
+            "sot90": 1.09,
+            "fouls90": 1.09,
+            "tackles90": 1.49,
+            "mins": 663
+          },
+          {
+            "name": "Tajon Buchanan",
+            "pos": "FW",
+            "start": 0.72,
+            "shots": 24,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 3.04,
+            "sot90": 1.01,
+            "fouls90": 1.39,
+            "tackles90": 1.14,
+            "mins": 711
+          },
+          {
+            "name": "Alex Freeman",
+            "pos": "DF",
+            "start": 0.63,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.51,
+            "sot90": 0.25,
+            "fouls90": 0.76,
+            "tackles90": 3.17,
+            "mins": 710
+          },
+          {
+            "name": "Santiago Mouriño",
+            "pos": "DF",
+            "start": 0.63,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.77,
+            "sot90": 0.31,
+            "fouls90": 1.54,
+            "tackles90": 3.69,
+            "mins": 585
+          },
+          {
+            "name": "Georges Mikautadze",
+            "pos": "FW",
+            "start": 0.63,
+            "shots": 26,
+            "goals": 3,
+            "assists": 1,
+            "pens": true,
+            "shots90": 3.12,
+            "sot90": 1.68,
+            "fouls90": 0.48,
+            "tackles90": 0.12,
+            "mins": 750
+          },
+          {
+            "name": "Juan Foyth",
+            "pos": "DF",
+            "start": 0.55,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.75,
+            "sot90": 0.19,
+            "fouls90": 0.56,
+            "tackles90": 1.68,
+            "mins": 481
+          },
+          {
+            "name": "Carlos Romero",
+            "pos": "DF",
+            "start": 0.55,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.04,
+            "sot90": 0.3,
+            "fouls90": 0.59,
+            "tackles90": 2.08,
+            "mins": 607
+          },
+          {
+            "name": "Sergi Cardona",
+            "pos": "DF",
+            "start": 0.55,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.67,
+            "sot90": 0.17,
+            "fouls90": 1.68,
+            "tackles90": 2.69,
+            "mins": 536
+          },
+          {
+            "name": "Pau Navarro",
+            "pos": "DF",
+            "start": 0.55,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 1.03,
+            "tackles90": 1.38,
+            "mins": 522
+          },
+          {
+            "name": "Gerard Moreno",
+            "pos": "FW",
+            "start": 0.47,
+            "shots": 11,
+            "goals": 2,
+            "assists": 0,
+            "pens": true,
+            "shots90": 2.29,
+            "sot90": 0.62,
+            "fouls90": 1.04,
+            "tackles90": 0.83,
+            "mins": 433
+          },
+          {
+            "name": "Nicolas Pépé",
+            "pos": "FW",
+            "start": 0.47,
+            "shots": 17,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 2.93,
+            "sot90": 1.38,
+            "fouls90": 0.17,
+            "tackles90": 0.86,
+            "mins": 523
+          },
+          {
+            "name": "Ilias Akhomach",
+            "pos": "FW",
+            "start": 0.47,
+            "shots": 10,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 2.32,
+            "sot90": 0.46,
+            "fouls90": 0.93,
+            "tackles90": 1.16,
+            "mins": 388
+          },
+          {
+            "name": "Luiz Júnior",
+            "pos": "GK",
+            "start": 0.38,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 360
+          }
+        ],
+        "away": [
+          {
+            "name": "Álex Remiro",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0.08,
+            "tackles90": 0.08,
+            "mins": 1170
+          },
+          {
+            "name": "Jon Martín",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 7,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.63,
+            "sot90": 0.18,
+            "fouls90": 1.27,
+            "tackles90": 2.08,
+            "mins": 996
+          },
+          {
+            "name": "Carlos Soler",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 13,
+            "goals": 1,
+            "assists": 3,
+            "pens": true,
+            "shots90": 1.24,
+            "sot90": 0.48,
+            "fouls90": 0.38,
+            "tackles90": 1.14,
+            "mins": 944
+          },
+          {
+            "name": "Luka Sucic",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 30,
+            "goals": 5,
+            "assists": 0,
+            "shots90": 2.58,
+            "sot90": 1.03,
+            "fouls90": 0.52,
+            "tackles90": 1.03,
+            "mins": 1048
+          },
+          {
+            "name": "Sergio Gómez",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.51,
+            "sot90": 0.17,
+            "fouls90": 0.51,
+            "tackles90": 2.29,
+            "mins": 1062
+          },
+          {
+            "name": "Jon Aramburu",
+            "pos": "DF",
+            "start": 0.82,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.63,
+            "sot90": 0.21,
+            "fouls90": 3.46,
+            "tackles90": 3.36,
+            "mins": 858
+          },
+          {
+            "name": "Mikel Oyarzabal",
+            "pos": "FW",
+            "start": 0.82,
+            "shots": 33,
+            "goals": 3,
+            "assists": 4,
+            "shots90": 3.24,
+            "sot90": 1.47,
+            "fouls90": 0.79,
+            "tackles90": 0.88,
+            "mins": 917
+          },
+          {
+            "name": "Mamadou Sarr",
+            "pos": "DF",
+            "start": 0.67,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.39,
+            "sot90": 0,
+            "fouls90": 0.92,
+            "tackles90": 2.49,
+            "mins": 688
+          },
+          {
+            "name": "Gonçalo Guedes",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 31,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 3.8,
+            "sot90": 1.1,
+            "fouls90": 0.98,
+            "tackles90": 1.1,
+            "mins": 734
+          },
+          {
+            "name": "Ander Barrenetxea",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 13,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 1.87,
+            "sot90": 0.58,
+            "fouls90": 1.87,
+            "tackles90": 1.29,
+            "mins": 626
+          },
+          {
+            "name": "Orri Óskarsson",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 27,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 3.38,
+            "sot90": 1,
+            "fouls90": 1.63,
+            "tackles90": 0.5,
+            "mins": 718
+          },
+          {
+            "name": "Igor Zubeldia",
+            "pos": "DF",
+            "start": 0.51,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.43,
+            "sot90": 0.14,
+            "fouls90": 0.87,
+            "tackles90": 2.89,
+            "mins": 623
+          },
+          {
+            "name": "Yangel Herrera",
+            "pos": "MF",
+            "start": 0.51,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.05,
+            "sot90": 0.35,
+            "fouls90": 2.11,
+            "tackles90": 3.16,
+            "mins": 512
+          },
+          {
+            "name": "Jon Gorrotxategi",
+            "pos": "MF",
+            "start": 0.51,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.63,
+            "sot90": 0,
+            "fouls90": 1.1,
+            "tackles90": 2.67,
+            "mins": 572
+          },
+          {
+            "name": "Takefusa Kubo",
+            "pos": "FW",
+            "start": 0.51,
+            "shots": 7,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.35,
+            "sot90": 0.19,
+            "fouls90": 0.97,
+            "tackles90": 1.55,
+            "mins": 466
+          },
+          {
+            "name": "Beñat Turrientes",
+            "pos": "MF",
+            "start": 0.43,
+            "shots": 8,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.68,
+            "sot90": 1.05,
+            "fouls90": 0.21,
+            "tackles90": 2.73,
+            "mins": 428
+          },
+          {
+            "name": "Héctor Fort",
+            "pos": "DF",
+            "start": 0.28,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.38,
+            "sot90": 0,
+            "fouls90": 1.38,
+            "tackles90": 4.14,
+            "mins": 261
+          },
+          {
+            "name": "Luken Beitia",
+            "pos": "DF",
+            "start": 0.28,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1,
+            "sot90": 0.33,
+            "fouls90": 0.67,
+            "tackles90": 1.33,
+            "mins": 270
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 206,
+          "goals": 18,
+          "assists": 14
+        },
+        "away": {
+          "shots": 226,
+          "goals": 25,
+          "assists": 18
+        }
+      }
+    }
+  ]
+}
