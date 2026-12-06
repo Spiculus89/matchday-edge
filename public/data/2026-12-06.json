@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-06T08:54:30.000Z",
+  "updated": "2026-12-06T19:06:59.637Z",
   "updateNote": "Morning update: 16 top-five league games, predicted XIs and absences from Rotowire (Serie A page, Premier League previews) and Sports Mole (LaLiga, Bundesliga, Ligue 1: Rotowire pages showed an old week), automatic form and player stats.",
   "matches": [
     {
@@ -8784,36 +8784,38 @@
         }
       ],
       "lineups": {
-        "status": "predicted",
-        "source": "Rotowire predicted XIs (6 Dec)",
+        "status": "confirmed",
+        "source": "ESPN confirmed lineups, read 19:06 UTC",
         "home": {
+          "formation": "3-4-2-1",
           "xi": [
-            "Maignan",
-            "Tomori",
-            "De Winter",
-            "Diawara",
-            "Bartesaghi",
-            "Musah",
-            "Modric",
-            "Moreira",
-            "Rabiot",
-            "Pulisic",
-            "Ramos"
+            "Mike Maignan",
+            "Diego Moreira",
+            "Davide Bartesaghi",
+            "Sankhoun Diawara",
+            "Koni De Winter",
+            "Fikayo Tomori",
+            "Yunus Musah",
+            "Luka Modric",
+            "Gonçalo Ramos",
+            "Adrien Rabiot",
+            "Christian Pulisic"
           ]
         },
         "away": {
+          "formation": "3-5-2",
           "xi": [
-            "Daffara",
-            "Troilo",
-            "Ndiaye",
-            "Carlos",
-            "Valeri",
-            "Keita",
-            "Fabbian",
-            "Nicolussi Caviglia",
-            "Delprato",
-            "Toure",
-            "Elphege"
+            "Giovanni Daffara",
+            "Enrico Del Prato",
+            "Emanuele Valeri",
+            "Abdoulaye Ndiaye",
+            "Mariano Troilo",
+            "Diego Carlos",
+            "Christian Ordoñez",
+            "Mandela Keita",
+            "Simone Lontani",
+            "Nesta Elphege",
+            "Hans Nicolussi Caviglia"
           ]
         }
       },
@@ -8833,6 +8835,10 @@
         {
           "title": "Rotowire Serie A lineups (predicted XIs, injuries)",
           "url": "https://www.rotowire.com/soccer/lineups.php?league=SERI"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401874995"
         }
       ],
       "form20": {
@@ -8881,7 +8887,7 @@
           {
             "name": "Mike Maignan",
             "pos": "GK",
-            "start": 0.85,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -8894,16 +8900,29 @@
           {
             "name": "Fikayo Tomori",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 2,
             "goals": 0,
             "assists": 1,
             "mins": 155
           },
           {
+            "name": "Koni De Winter",
+            "pos": "DF",
+            "start": 1,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.39,
+            "sot90": 0,
+            "fouls90": 1.33,
+            "tackles90": 1.33,
+            "mins": 1150
+          },
+          {
             "name": "Davide Bartesaghi",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 3,
             "goals": 0,
             "assists": 0,
@@ -8916,7 +8935,7 @@
           {
             "name": "Sankhoun Diawara",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 1,
             "goals": 0,
             "assists": 0,
@@ -8929,7 +8948,7 @@
           {
             "name": "Luka Modric",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 1,
             "goals": 0,
             "assists": 2,
@@ -8942,7 +8961,7 @@
           {
             "name": "Adrien Rabiot",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 14,
             "goals": 6,
             "assists": 6,
@@ -8955,7 +8974,7 @@
           {
             "name": "Christian Pulisic",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 14,
             "goals": 5,
             "assists": 1,
@@ -8968,7 +8987,7 @@
           {
             "name": "Yunus Musah",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 3,
             "goals": 0,
             "assists": 0,
@@ -8981,7 +9000,7 @@
           {
             "name": "Gonçalo Ramos",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 31,
             "goals": 3,
             "assists": 2,
@@ -8995,7 +9014,7 @@
           {
             "name": "Diego Moreira",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 16,
             "goals": 4,
             "assists": 4,
@@ -9008,7 +9027,7 @@
           {
             "name": "Strahinja Pavlovic",
             "pos": "DF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 8,
             "goals": 0,
             "assists": 1,
@@ -9021,7 +9040,7 @@
           {
             "name": "Mario Gila",
             "pos": "DF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 2,
             "goals": 1,
             "assists": 0,
@@ -9034,7 +9053,7 @@
           {
             "name": "Ardon Jashari",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 7,
             "goals": 1,
             "assists": 0,
@@ -9047,7 +9066,7 @@
           {
             "name": "Alphadjo Cissè",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 16,
             "goals": 6,
             "assists": 0,
@@ -9060,7 +9079,7 @@
           {
             "name": "Samuel Chukwueze",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 8,
             "goals": 0,
             "assists": 2,
@@ -9073,7 +9092,7 @@
           {
             "name": "Alexis Saelemaekers",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 2,
             "goals": 0,
             "assists": 1,
@@ -9086,7 +9105,7 @@
           {
             "name": "Omari Hutchinson",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 4,
             "goals": 1,
             "assists": 0,
@@ -9101,7 +9120,7 @@
           {
             "name": "Giovanni Daffara",
             "pos": "GK",
-            "start": 0.85,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -9114,7 +9133,7 @@
           {
             "name": "Diego Carlos",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 4,
             "goals": 0,
             "assists": 0,
@@ -9127,7 +9146,7 @@
           {
             "name": "Emanuele Valeri",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 5,
             "goals": 0,
             "assists": 0,
@@ -9138,9 +9157,22 @@
             "mins": 1020
           },
           {
+            "name": "Enrico Del Prato",
+            "pos": "DF",
+            "start": 1,
+            "shots": 15,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.15,
+            "sot90": 0,
+            "fouls90": 0.38,
+            "tackles90": 1.08,
+            "mins": 1170
+          },
+          {
             "name": "Abdoulaye Ndiaye",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 2,
             "goals": 0,
             "assists": 0,
@@ -9153,7 +9185,7 @@
           {
             "name": "Mariano Troilo",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 8,
             "goals": 0,
             "assists": 1,
@@ -9164,9 +9196,18 @@
             "mins": 1165
           },
           {
+            "name": "Hans Nicolussi Caviglia",
+            "pos": "MF",
+            "start": 1,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "mins": 76
+          },
+          {
             "name": "Mandela Keita",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 9,
             "goals": 0,
             "assists": 0,
@@ -9177,35 +9218,22 @@
             "mins": 1155
           },
           {
-            "name": "Giovanni Fabbian",
+            "name": "Christian Ordoñez",
             "pos": "MF",
-            "start": 0.85,
-            "shots": 7,
-            "goals": 1,
-            "assists": 2,
-            "shots90": 1.27,
-            "sot90": 0.36,
-            "fouls90": 2.18,
-            "tackles90": 0.73,
-            "mins": 495
-          },
-          {
-            "name": "El Bilal Toure",
-            "pos": "FW",
-            "start": 0.85,
-            "shots": 16,
+            "start": 1,
+            "shots": 8,
             "goals": 0,
-            "assists": 1,
-            "shots90": 1.46,
-            "sot90": 0.64,
-            "fouls90": 1.28,
-            "tackles90": 0.73,
-            "mins": 988
+            "assists": 0,
+            "shots90": 2.17,
+            "sot90": 0,
+            "fouls90": 0.27,
+            "tackles90": 1.9,
+            "mins": 332
           },
           {
             "name": "Nesta Elphege",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 11,
             "goals": 1,
             "assists": 1,
@@ -9216,9 +9244,22 @@
             "mins": 414
           },
           {
+            "name": "Simone Lontani",
+            "pos": "FW",
+            "start": 1,
+            "shots": 17,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.68,
+            "sot90": 0.63,
+            "fouls90": 0.79,
+            "tackles90": 1.58,
+            "mins": 571
+          },
+          {
             "name": "Vincent Sierro",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 4,
             "goals": 1,
             "assists": 1,
@@ -9230,18 +9271,44 @@
             "mins": 633
           },
           {
+            "name": "Giovanni Fabbian",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 7,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 1.27,
+            "sot90": 0.36,
+            "fouls90": 2.18,
+            "tackles90": 0.73,
+            "mins": 495
+          },
+          {
             "name": "Pontus Almqvist",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 1,
             "goals": 1,
             "assists": 1,
             "mins": 129
           },
           {
+            "name": "El Bilal Toure",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 16,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.46,
+            "sot90": 0.64,
+            "fouls90": 1.28,
+            "tackles90": 0.73,
+            "mins": 988
+          },
+          {
             "name": "José Romero",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 16,
             "goals": 2,
             "assists": 0,
@@ -9250,19 +9317,6 @@
             "fouls90": 1.42,
             "tackles90": 0.4,
             "mins": 445
-          },
-          {
-            "name": "Simone Lontani",
-            "pos": "FW",
-            "start": 0.15,
-            "shots": 17,
-            "goals": 3,
-            "assists": 0,
-            "shots90": 2.68,
-            "sot90": 0.63,
-            "fouls90": 0.79,
-            "tackles90": 1.58,
-            "mins": 571
           }
         ]
       },
@@ -9435,38 +9489,38 @@
         }
       ],
       "lineups": {
-        "status": "predicted",
-        "source": "Sports Mole predicted XIs (Rotowire Ligue 1 page showed an old week)",
+        "status": "confirmed",
+        "source": "ESPN confirmed lineups, read 19:06 UTC",
         "home": {
           "formation": "4-2-3-1",
           "xi": [
-            "De Lange",
-            "Weah",
-            "Egan-Riley",
-            "Aguerd",
-            "Garcia",
-            "Hojbjerg",
-            "Nnadi",
-            "Paixao",
-            "Abdelli",
-            "Harit",
-            "Gouiri"
+            "Jeffrey de Lange",
+            "Timothy Weah",
+            "Ulisses Garcia",
+            "Pierre-Emile Højbjerg",
+            "CJ Egan-Riley",
+            "Nayef Aguerd",
+            "Amine Harit",
+            "Tochukwu Nnadi",
+            "Amine Gouiri",
+            "Himad Abdelli",
+            "Igor Paixão"
           ]
         },
         "away": {
           "formation": "3-4-2-1",
           "xi": [
-            "Diouf",
-            "Seidu",
-            "Ndayishimiye",
-            "Abdelmonem",
-            "Clauss",
-            "Witsel",
-            "Boudaoui",
-            "Sanson",
-            "Diop",
-            "Hein",
-            "Wahi"
+            "Yehvann Diouf",
+            "Jonathan Clauss",
+            "Niels Nkounkou",
+            "Mohamed Abdelmoneim",
+            "Youssouf Ndayishimiye",
+            "Alidu Seidu",
+            "Hicham Boudaoui",
+            "Axel Witsel",
+            "Elye Wahi",
+            "Gauthier Hein",
+            "Mohamed Amoura"
           ]
         }
       },
@@ -9486,6 +9540,10 @@
         {
           "title": "Sports Mole Marseille v Nice preview (predicted XIs, team news)",
           "url": "https://www.sportsmole.co.uk/football/marseille/preview/marseille-vs-nice-prediction-team-news-lineups_610489.html"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401876383"
         }
       ],
       "form20": {
@@ -9532,9 +9590,22 @@
         "source": "ESPN season stats",
         "home": [
           {
+            "name": "Jeffrey de Lange",
+            "pos": "GK",
+            "start": 1,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
             "name": "Ulisses Garcia",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 1,
             "goals": 0,
             "assists": 0,
@@ -9547,7 +9618,7 @@
           {
             "name": "Nayef Aguerd",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 8,
             "goals": 0,
             "assists": 0,
@@ -9558,9 +9629,22 @@
             "mins": 868
           },
           {
+            "name": "CJ Egan-Riley",
+            "pos": "DF",
+            "start": 1,
+            "shots": 1,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.08,
+            "sot90": 0.08,
+            "fouls90": 0.68,
+            "tackles90": 1.1,
+            "mins": 1065
+          },
+          {
             "name": "Pierre-Emile Højbjerg",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 16,
             "goals": 1,
             "assists": 0,
@@ -9573,7 +9657,7 @@
           {
             "name": "Amine Harit",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 11,
             "goals": 3,
             "assists": 2,
@@ -9586,7 +9670,7 @@
           {
             "name": "Himad Abdelli",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 11,
             "goals": 3,
             "assists": 0,
@@ -9600,7 +9684,7 @@
           {
             "name": "Tochukwu Nnadi",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 4,
             "goals": 0,
             "assists": 1,
@@ -9613,7 +9697,7 @@
           {
             "name": "Amine Gouiri",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 32,
             "goals": 9,
             "assists": 4,
@@ -9627,7 +9711,7 @@
           {
             "name": "Timothy Weah",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 11,
             "goals": 1,
             "assists": 2,
@@ -9640,7 +9724,7 @@
           {
             "name": "Igor Paixão",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 26,
             "goals": 4,
             "assists": 1,
@@ -9654,7 +9738,7 @@
           {
             "name": "Emerson",
             "pos": "DF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 5,
             "goals": 0,
             "assists": 3,
@@ -9665,22 +9749,9 @@
             "mins": 732
           },
           {
-            "name": "CJ Egan-Riley",
-            "pos": "DF",
-            "start": 0.15,
-            "shots": 1,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 0.08,
-            "sot90": 0.08,
-            "fouls90": 0.68,
-            "tackles90": 1.1,
-            "mins": 1065
-          },
-          {
             "name": "Angel Gomes",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 11,
             "goals": 1,
             "assists": 1,
@@ -9693,7 +9764,7 @@
           {
             "name": "Nouhoum Kamissoko",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 2,
             "goals": 1,
             "assists": 0,
@@ -9702,7 +9773,7 @@
           {
             "name": "Keyliane Abdallah",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 9,
             "goals": 2,
             "assists": 0,
@@ -9717,7 +9788,7 @@
           {
             "name": "Yehvann Diouf",
             "pos": "GK",
-            "start": 0.85,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -9730,7 +9801,7 @@
           {
             "name": "Jonathan Clauss",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 22,
             "goals": 3,
             "assists": 4,
@@ -9741,9 +9812,35 @@
             "mins": 1017
           },
           {
+            "name": "Mohamed Abdelmoneim",
+            "pos": "DF",
+            "start": 1,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0,
+            "fouls90": 0.98,
+            "tackles90": 2.5,
+            "mins": 827
+          },
+          {
+            "name": "Niels Nkounkou",
+            "pos": "DF",
+            "start": 1,
+            "shots": 9,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.97,
+            "sot90": 0.43,
+            "fouls90": 1.4,
+            "tackles90": 2.69,
+            "mins": 837
+          },
+          {
             "name": "Alidu Seidu",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 2,
             "goals": 0,
             "assists": 0,
@@ -9756,7 +9853,7 @@
           {
             "name": "Axel Witsel",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 7,
             "goals": 0,
             "assists": 0,
@@ -9767,18 +9864,9 @@
             "mins": 741
           },
           {
-            "name": "Morgan Sanson",
-            "pos": "MF",
-            "start": 0.85,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "mins": 68
-          },
-          {
             "name": "Gauthier Hein",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 7,
             "goals": 0,
             "assists": 3,
@@ -9791,7 +9879,7 @@
           {
             "name": "Youssouf Ndayishimiye",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 2,
             "goals": 1,
             "assists": 0,
@@ -9802,22 +9890,9 @@
             "mins": 1048
           },
           {
-            "name": "Sofiane Diop",
-            "pos": "MF",
-            "start": 0.85,
-            "shots": 8,
-            "goals": 2,
-            "assists": 3,
-            "shots90": 1.24,
-            "sot90": 0.78,
-            "fouls90": 1.24,
-            "tackles90": 2.02,
-            "mins": 579
-          },
-          {
             "name": "Hicham Boudaoui",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 8,
             "goals": 0,
             "assists": 0,
@@ -9830,7 +9905,7 @@
           {
             "name": "Elye Wahi",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 26,
             "goals": 9,
             "assists": 2,
@@ -9842,31 +9917,9 @@
             "mins": 854
           },
           {
-            "name": "Ali Abdi",
-            "pos": "DF",
-            "start": 0.15,
-            "shots": 2,
-            "goals": 1,
-            "assists": 0,
-            "mins": 87
-          },
-          {
-            "name": "Niels Nkounkou",
-            "pos": "DF",
-            "start": 0.15,
-            "shots": 9,
-            "goals": 0,
-            "assists": 2,
-            "shots90": 0.97,
-            "sot90": 0.43,
-            "fouls90": 1.4,
-            "tackles90": 2.69,
-            "mins": 837
-          },
-          {
             "name": "Mohamed Amoura",
             "pos": "FW",
-            "start": 0.15,
+            "start": 1,
             "shots": 22,
             "goals": 3,
             "assists": 3,
@@ -9875,6 +9928,28 @@
             "fouls90": 1.44,
             "tackles90": 2.15,
             "mins": 752
+          },
+          {
+            "name": "Ali Abdi",
+            "pos": "DF",
+            "start": 0.12,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "mins": 87
+          },
+          {
+            "name": "Sofiane Diop",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 8,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 1.24,
+            "sot90": 0.78,
+            "fouls90": 1.24,
+            "tackles90": 2.02,
+            "mins": 579
           }
         ]
       },
@@ -10037,38 +10112,38 @@
         }
       ],
       "lineups": {
-        "status": "predicted",
-        "source": "Sports Mole predicted XIs (Rotowire LaLiga page showed an old week)",
+        "status": "confirmed",
+        "source": "ESPN confirmed lineups, read 19:06 UTC",
         "home": {
           "formation": "4-4-2",
           "xi": [
-            "Oblak",
-            "Llorente",
-            "Pubill",
-            "Hancko",
-            "Grimaldo",
+            "Jan Oblak",
+            "Marcos Llorente",
+            "Daniel Martinez",
+            "Johnny Cardoso",
+            "Marc Pubill",
+            "Dávid Hancko",
             "Giuliano Simeone",
-            "Cardoso",
-            "Barrios",
-            "Baena",
-            "Julian Alvarez",
-            "Jonathan David"
+            "Pablo Barrios",
+            "Lee Kang-In",
+            "Jonathan David",
+            "Álex Baena"
           ]
         },
         "away": {
-          "formation": "4-3-3",
+          "formation": "4-2-3-1",
           "xi": [
-            "Valles",
-            "Bellerin",
-            "Bartra",
+            "Álvaro Valles",
+            "Héctor Bellerín",
+            "Fran García",
+            "Marc Roca",
+            "Marc Bartra",
             "Natan",
-            "Garcia",
-            "Fornals",
+            "Nelson Deossa",
+            "Pablo Fornals",
+            "Cucho Hernández",
             "Isco",
-            "Roca",
-            "Antony",
-            "Cucho Hernandez",
-            "Ezzalzouli"
+            "Abde Ezzalzouli"
           ]
         }
       },
@@ -10088,6 +10163,10 @@
         {
           "title": "Sports Mole Atletico v Betis preview (predicted XIs, team news)",
           "url": "https://www.sportsmole.co.uk/football/atletico-madrid/race-for-the-la-liga-title/preview/atletico-vs-betis-prediction-team-news-lineups_610568.html"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401882784"
         }
       ],
       "form20": {
@@ -10136,7 +10215,7 @@
           {
             "name": "Jan Oblak",
             "pos": "GK",
-            "start": 0.85,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -10147,23 +10226,9 @@
             "mins": 1350
           },
           {
-            "name": "Alejandro Grimaldo",
-            "pos": "DF",
-            "start": 0.85,
-            "shots": 20,
-            "goals": 6,
-            "assists": 2,
-            "pens": true,
-            "shots90": 1.5,
-            "sot90": 0.83,
-            "fouls90": 0.9,
-            "tackles90": 3.08,
-            "mins": 1197
-          },
-          {
             "name": "Dávid Hancko",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 14,
             "goals": 0,
             "assists": 2,
@@ -10176,7 +10241,7 @@
           {
             "name": "Marc Pubill",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 5,
             "goals": 1,
             "assists": 0,
@@ -10187,9 +10252,18 @@
             "mins": 853
           },
           {
+            "name": "Daniel Martinez",
+            "pos": "DF",
+            "start": 1,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "mins": 148
+          },
+          {
             "name": "Marcos Llorente",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 8,
             "goals": 0,
             "assists": 1,
@@ -10200,9 +10274,22 @@
             "mins": 1130
           },
           {
+            "name": "Lee Kang-In",
+            "pos": "MF",
+            "start": 1,
+            "shots": 32,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 3.11,
+            "sot90": 0.87,
+            "fouls90": 1.65,
+            "tackles90": 1.46,
+            "mins": 926
+          },
+          {
             "name": "Johnny Cardoso",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 6,
             "goals": 1,
             "assists": 1,
@@ -10215,7 +10302,7 @@
           {
             "name": "Álex Baena",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 31,
             "goals": 6,
             "assists": 4,
@@ -10228,7 +10315,7 @@
           {
             "name": "Pablo Barrios",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 8,
             "goals": 0,
             "assists": 1,
@@ -10241,7 +10328,7 @@
           {
             "name": "Jonathan David",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 16,
             "goals": 4,
             "assists": 2,
@@ -10252,22 +10339,9 @@
             "mins": 401
           },
           {
-            "name": "Julián Álvarez",
-            "pos": "FW",
-            "start": 0.85,
-            "shots": 32,
-            "goals": 2,
-            "assists": 5,
-            "shots90": 4.27,
-            "sot90": 1.73,
-            "fouls90": 0.67,
-            "tackles90": 0.4,
-            "mins": 675
-          },
-          {
             "name": "Giuliano Simeone",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 18,
             "goals": 4,
             "assists": 2,
@@ -10280,7 +10354,7 @@
           {
             "name": "Cristian Romero",
             "pos": "DF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 6,
             "goals": 1,
             "assists": 0,
@@ -10291,9 +10365,23 @@
             "mins": 435
           },
           {
+            "name": "Alejandro Grimaldo",
+            "pos": "DF",
+            "start": 0.12,
+            "shots": 20,
+            "goals": 6,
+            "assists": 2,
+            "pens": true,
+            "shots90": 1.5,
+            "sot90": 0.83,
+            "fouls90": 0.9,
+            "tackles90": 3.08,
+            "mins": 1197
+          },
+          {
             "name": "Robin Le Normand",
             "pos": "DF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 4,
             "goals": 1,
             "assists": 0,
@@ -10304,22 +10392,9 @@
             "mins": 563
           },
           {
-            "name": "Lee Kang-In",
-            "pos": "MF",
-            "start": 0.15,
-            "shots": 32,
-            "goals": 3,
-            "assists": 1,
-            "shots90": 3.11,
-            "sot90": 0.87,
-            "fouls90": 1.65,
-            "tackles90": 1.46,
-            "mins": 926
-          },
-          {
             "name": "Ademola Lookman",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 15,
             "goals": 1,
             "assists": 0,
@@ -10328,13 +10403,26 @@
             "fouls90": 1.33,
             "tackles90": 0.74,
             "mins": 609
+          },
+          {
+            "name": "Julián Álvarez",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 32,
+            "goals": 2,
+            "assists": 5,
+            "shots90": 4.27,
+            "sot90": 1.73,
+            "fouls90": 0.67,
+            "tackles90": 0.4,
+            "mins": 675
           }
         ],
         "away": [
           {
             "name": "Álvaro Valles",
             "pos": "GK",
-            "start": 0.85,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -10347,7 +10435,7 @@
           {
             "name": "Marc Bartra",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 11,
             "goals": 3,
             "assists": 0,
@@ -10360,7 +10448,7 @@
           {
             "name": "Héctor Bellerín",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 7,
             "goals": 0,
             "assists": 1,
@@ -10373,7 +10461,7 @@
           {
             "name": "Fran García",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 3,
             "goals": 0,
             "assists": 1,
@@ -10386,7 +10474,7 @@
           {
             "name": "Natan",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 7,
             "goals": 1,
             "assists": 0,
@@ -10399,7 +10487,7 @@
           {
             "name": "Isco",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 26,
             "goals": 2,
             "assists": 2,
@@ -10413,7 +10501,7 @@
           {
             "name": "Pablo Fornals",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 23,
             "goals": 1,
             "assists": 1,
@@ -10426,7 +10514,7 @@
           {
             "name": "Marc Roca",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 5,
             "goals": 0,
             "assists": 1,
@@ -10437,22 +10525,22 @@
             "mins": 956
           },
           {
-            "name": "Antony",
-            "pos": "FW",
-            "start": 0.85,
-            "shots": 41,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 4.39,
-            "sot90": 1.82,
-            "fouls90": 0.86,
-            "tackles90": 1.39,
-            "mins": 841
+            "name": "Nelson Deossa",
+            "pos": "MF",
+            "start": 1,
+            "shots": 22,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 4.15,
+            "sot90": 1.13,
+            "fouls90": 2.64,
+            "tackles90": 2.45,
+            "mins": 477
           },
           {
             "name": "Abde Ezzalzouli",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 20,
             "goals": 3,
             "assists": 0,
@@ -10465,7 +10553,7 @@
           {
             "name": "Cucho Hernández",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 19,
             "goals": 2,
             "assists": 2,
@@ -10478,7 +10566,7 @@
           {
             "name": "Valentín Gómez",
             "pos": "DF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 1,
             "goals": 1,
             "assists": 0,
@@ -10491,7 +10579,7 @@
           {
             "name": "Rodrigo Riquelme",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 12,
             "goals": 3,
             "assists": 0,
@@ -10504,7 +10592,7 @@
           {
             "name": "Dani Ceballos",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 1,
             "goals": 0,
             "assists": 1,
@@ -10517,29 +10605,16 @@
           {
             "name": "Giovani Lo Celso",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 0,
             "goals": 0,
             "assists": 1,
             "mins": 92
           },
           {
-            "name": "Nelson Deossa",
-            "pos": "MF",
-            "start": 0.15,
-            "shots": 22,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 4.15,
-            "sot90": 1.13,
-            "fouls90": 2.64,
-            "tackles90": 2.45,
-            "mins": 477
-          },
-          {
             "name": "Troy Parrott",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 11,
             "goals": 1,
             "assists": 1,
@@ -10550,9 +10625,22 @@
             "mins": 442
           },
           {
+            "name": "Antony",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 41,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 4.39,
+            "sot90": 1.82,
+            "fouls90": 0.86,
+            "tackles90": 1.39,
+            "mins": 841
+          },
+          {
             "name": "José Morante",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 2,
             "goals": 1,
             "assists": 0,
