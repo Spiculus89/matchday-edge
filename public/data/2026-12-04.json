@@ -891,7 +891,11 @@
           "games": 17
         }
       },
-      "preview": "Two mid-table sides a point apart after 17 games, with no team news published. The model makes FCSB 42% against the bookmaker's 45% (priced 2.09) and expects an open game: over 2.5 goals 56% (priced 1.70), both teams to score 59%. Bet builder: over 2.5 goals and both teams to score (47%, fair 2.13). No value bet."
+      "preview": "Two mid-table sides a point apart after 17 games, with no team news published. The model makes FCSB 42% against the bookmaker's 45% (priced 2.09) and expects an open game: over 2.5 goals 56% (priced 1.70), both teams to score 59%. Bet builder: over 2.5 goals and both teams to score (47%, fair 2.13). No value bet.",
+      "result": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "id": "bay-pad",
@@ -1706,7 +1710,11 @@
           "ga": 1.25
         }
       },
-      "preview": "No team news was published for this Ekstraklasa game. The model makes Wisła 41% (priced 2.19, 43% after the margin) and Zagłębie 31%, with 2.6 expected goals: over 2.5 goals 48%, both teams to score 53%. Bet builder: under 3.5 goals and not both teams to score (44%, fair 2.25). No value bet."
+      "preview": "No team news was published for this Ekstraklasa game. The model makes Wisła 41% (priced 2.19, 43% after the margin) and Zagłębie 31%, with 2.6 expected goals: over 2.5 goals 48%, both teams to score 53%. Bet builder: under 3.5 goals and not both teams to score (44%, fair 2.25). No value bet.",
+      "result": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "bol-rom",
@@ -4381,8 +4389,6 @@
   ],
   "gradingTodo": [
     "pfc-pof: result and picks (no ESPN league for \"Parva Liga (Bulgaria)\" on the 2026-12-04 ESPN grading run)",
-    "alu-mur: result and picks (no ESPN league for \"PrvaLiga (Slovenia)\" on the 2026-12-05 ESPN grading run)",
-    "far-fot: result and picks (no ESPN league for \"Superliga (Romania)\" on the 2026-12-05 ESPN grading run)",
-    "zag-wis: result and picks (not found on ESPN pol.1 on the 2026-12-05 ESPN grading run)"
+    "alu-mur: result and picks (no ESPN league for \"PrvaLiga (Slovenia)\" on the 2026-12-05 ESPN grading run)"
   ]
 }
