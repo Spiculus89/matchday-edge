@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-08",
+  "updated": "2026-12-07T20:58:44.860Z",
+  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
+  "skeleton": true,
+  "matches": [
+    {
+      "id": "nea-kar",
+      "competition": "1st Division (Cyprus)",
+      "kickoff": "2026-12-08T17:00:00.000Z",
+      "home": {
+        "name": "Nea Salamina Famagusta",
+        "short": "Nea Salamina"
+      },
+      "away": {
+        "name": "Karmiotissa FC",
+        "short": "Karmiotissa FC"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "h": 1.598,
+        "d": 3.95,
+        "a": 5.21,
+        "ou": {
+          "0.5": [
+            1.04,
+            11.76
+          ],
+          "2.5": [
+            1.735,
+            2.06
+          ],
+          "3.5": [
+            2.81,
+            1.4
+          ]
+        },
+        "btts": [
+          1.781,
+          2
+        ],
+        "ah": [
+          {
+            "line": -1.5,
+            "home": 2.59,
+            "away": 1.471
+          },
+          {
+            "line": -1,
+            "home": 2.02,
+            "away": 1.806
+          },
+          {
+            "line": -0.5,
+            "home": 1.574,
+            "away": 2.32
+          }
+        ],
+        "book": "Pinnacle via OddsPapi, 2026-12-07 20:58 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-07 20:58 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    }
+  ]
+}
