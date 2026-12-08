@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-09",
+  "updated": "2026-12-08T05:40:09.971Z",
+  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
+  "skeleton": true,
+  "matches": [
+    {
+      "id": "sia-zks",
+      "competition": "Puchar Polski (Poland)",
+      "kickoff": "2026-12-09T11:00:00.000Z",
+      "home": {
+        "name": "Siarka Tarnobrzeg",
+        "short": "Siarka Tarnobrzeg"
+      },
+      "away": {
+        "name": "ZKS Stal Rzeszow",
+        "short": "ZKS Stal"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "h": 3.18,
+        "d": 3.5,
+        "a": 2.01,
+        "ou": {
+          "2.5": [
+            1.574,
+            2.23
+          ],
+          "3.5": [
+            2.42,
+            1.492
+          ]
+        },
+        "ah": [
+          {
+            "line": 0,
+            "home": 2.42,
+            "away": 1.515
+          },
+          {
+            "line": 0.5,
+            "home": 1.751,
+            "away": 1.99
+          }
+        ],
+        "book": "Pinnacle via OddsPapi, 2026-12-08 05:40 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-08 05:40 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    }
+  ]
+}
