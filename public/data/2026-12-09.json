@@ -18,9 +18,9 @@
       },
       "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
       "odds": {
-        "h": 3.18,
+        "h": 3.19,
         "d": 3.5,
-        "a": 2.01,
+        "a": 2,
         "ou": {
           "2.5": [
             1.574,
@@ -31,19 +31,56 @@
             1.492
           ]
         },
+        "btts": [
+          1.53,
+          2.39
+        ],
         "ah": [
           {
             "line": 0,
-            "home": 2.42,
-            "away": 1.515
+            "home": 2.4,
+            "away": 1.5
           },
           {
             "line": 0.5,
-            "home": 1.751,
-            "away": 1.99
+            "home": 1.769,
+            "away": 2
           }
         ],
-        "book": "Pinnacle via OddsPapi, 2026-12-08 05:40 UTC"
+        "book": "Pinnacle via OddsPapi, 2026-12-08 19:43 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 3.14,
+          "d": 3.64,
+          "a": 2.06,
+          "ou": {
+            "1.5": [
+              1.15,
+              4.7
+            ],
+            "2.5": [
+              1.56,
+              2.28
+            ],
+            "3.5": [
+              2.48,
+              1.48
+            ],
+            "4.5": [
+              4.5,
+              1.16
+            ],
+            "5.5": [
+              9.15,
+              1.03
+            ]
+          },
+          "btts": [
+            1.53,
+            2.39
+          ],
+          "text": "1X2 3.14/3.64/2.06, O/U 2.5 1.56/2.28"
+        }
       },
       "news": [],
       "lineups": {
