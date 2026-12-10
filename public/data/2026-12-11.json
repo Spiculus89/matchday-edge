@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-10T11:16:34.138Z",
+  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
+  "skeleton": true,
+  "matches": [
+    {
+      "id": "cor-ame",
+      "competition": "Super Lig (Turkiye)",
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "home": {
+        "name": "Corum FK",
+        "short": "Corum FK"
+      },
+      "away": {
+        "name": "Amed Sportif Faaliyetler",
+        "short": "Amed Sportif"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 2.66,
+        "d": 3.43,
+        "a": 2.64,
+        "ou": {
+          "1.5": [
+            1.245,
+            3.97
+          ],
+          "2.5": [
+            1.826,
+            2.02
+          ],
+          "3.5": [
+            2.97,
+            1.392
+          ],
+          "4.5": [
+            5.47,
+            1.148
+          ]
+        },
+        "ah": [
+          {
+            "line": -0.5,
+            "home": 2.65,
+            "away": 1.497
+          },
+          {
+            "line": 0,
+            "home": 1.934,
+            "away": 1.917
+          },
+          {
+            "line": 0.5,
+            "home": 1.505,
+            "away": 2.63
+          }
+        ],
+        "book": "Pinnacle via OddsPapi, 2026-12-10 11:16 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-10 11:16 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Corum, Amedspor: last 14 and 14 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.64,
+          "ga": 2.07,
+          "games": 14
+        },
+        "away": {
+          "gf": 2.21,
+          "ga": 1.36,
+          "games": 14
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.64,
+          "ga": 2.07,
+          "corners": 4.5,
+          "fouls": 13.29,
+          "shots": 13.14,
+          "sot": 4.71
+        },
+        "away": {
+          "gf": 2.21,
+          "ga": 1.36,
+          "corners": 4.67,
+          "fouls": 14.5,
+          "shots": 15.36,
+          "sot": 5.21
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2,
+          "redsPg": 0.07
+        },
+        "away": {
+          "yellowsPg": 2.93,
+          "redsPg": 0.21
+        }
+      }
+    }
+  ]
+}
