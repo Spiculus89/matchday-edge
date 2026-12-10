@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T17:19:20.032Z",
+  "updated": "2026-12-10T17:34:01.545Z",
   "updateNote": "Evening update (user request): all 35 priced games have full betting previews (table and stakes, team news, referee, weather where found, goals, corners and cards angles with fair odds); predicted XIs for most 21:00 games; Celje v Olympiacos moved to 18:45.",
   "matches": [
     {
@@ -971,15 +971,48 @@
           "tag": "info",
           "text": "Table: Hapoel Beer Sheva 35th (1 pt), Juventus 2nd (13).",
           "src": "Sports Mole tables"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Heavy rotation: Neto in goal, Ekhator, Kolo Muani and Nico Gonzalez up front, Douglas Luiz in midfield (Italian press: Spalletti changes everything). Model trims Juventus goals 4% (adjust 0.96), news after the last odds fetch.",
+          "src": "gianlucadimarzio.com, virgilio.it"
         }
       ],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
+        "source": "Official XIs via gianlucadimarzio.com and juvenews.eu, read 17:33 UTC",
         "home": {
-          "xi": []
+          "formation": "4-3-3",
+          "xi": [
+            "Wolff",
+            "Mizrahi",
+            "Miguel Vitor",
+            "Nachmias",
+            "Pedro Amador",
+            "Forson",
+            "Yehoshua",
+            "Peretz",
+            "Abu Rumi",
+            "Zlatanovic",
+            "Ahmad"
+          ]
         },
         "away": {
-          "xi": []
+          "formation": "3-4-3",
+          "xi": [
+            "Neto",
+            "Gatti",
+            "Bremer",
+            "Lucumi",
+            "Celik",
+            "Douglas Luiz",
+            "Sarr",
+            "Cambiaso",
+            "Nico Gonzalez",
+            "Ekhator",
+            "Kolo Muani"
+          ]
         }
       },
       "sources": [
@@ -1118,6 +1151,9 @@
           },
           "text": "1X2 10.4/6.2/1.26, O/U 2.5 1.42/2.88"
         }
+      },
+      "adjust": {
+        "away": 0.96
       }
     },
     {
@@ -3631,7 +3667,7 @@
         {
           "team": "away",
           "tag": "suspended",
-          "text": "Suspended: Kendouci (red card), Martim Marques (yellow cards).",
+          "text": "Suspended: Kendouci (red card). Martim Marques starts (the reported yellow-card ban was wrong).",
           "src": "Sports Gambler (10 Dec)"
         },
         {
@@ -3645,15 +3681,48 @@
           "tag": "info",
           "text": "Table: Copenhagen 12th (7 pts), Lugano 6th (9).",
           "src": "Sports Mole tables"
+        },
+        {
+          "team": "home",
+          "tag": "suspended",
+          "text": "Suspended: Akos Markgraf. Birger Meling drops to the bench.",
+          "src": "bold.dk"
         }
       ],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
+        "source": "Official XIs via bold.dk, read 17:33 UTC",
         "home": {
-          "xi": []
+          "formation": "4-2-3-1",
+          "xi": [
+            "Alex Runarsson",
+            "Rodrigo Huescas",
+            "Felix Beijmo",
+            "Junnosuke Suzuki",
+            "Marcos Lopez",
+            "William Clem",
+            "Mads Emil Madsen",
+            "Thapelo Maseko",
+            "Mohamed Elyounoussi",
+            "Robert",
+            "Andreas Cornelius"
+          ]
         },
         "away": {
-          "xi": []
+          "formation": "3-5-2",
+          "xi": [
+            "David von Ballmoos",
+            "Antonios Papadopoulos",
+            "Damian Kelvin",
+            "Joel Bichsel",
+            "Mattia Zanotti",
+            "Yanis Cimignani",
+            "Uran Bislimi",
+            "Daniel Dos Santos",
+            "Martim Marques",
+            "Dereck Moncada",
+            "Beckham Castro"
+          ]
         }
       },
       "sources": [
@@ -3832,12 +3901,39 @@
         }
       ],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
+        "source": "Official XIs via mozzartsport.com, read 17:34 UTC",
         "home": {
-          "xi": []
+          "formation": "4-3-3",
+          "xi": [
+            "Makaridze",
+            "Nachkebia",
+            "Amisulashvili",
+            "Selimovic",
+            "Jinjolava",
+            "Dadiani",
+            "Kutsia",
+            "Kardava",
+            "Kafe",
+            "Jagania",
+            "Sikharulashvili"
+          ]
         },
         "away": {
-          "xi": []
+          "formation": "3-2-4-1",
+          "xi": [
+            "Mateus",
+            "Gastarov",
+            "Gudelj",
+            "Nakajima",
+            "Krunic",
+            "Handel",
+            "Bukari",
+            "Kostov",
+            "Ivanic",
+            "Lucic",
+            "Arnautovic"
+          ]
         }
       },
       "sources": [
