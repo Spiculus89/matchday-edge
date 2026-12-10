@@ -116,3 +116,12 @@ test("anchoring: probabilities stay close to the price, and a game with nothing 
   assert.equal(r.picks.top, null);
   assert.ok(home.takeAt > 1 / home.p);
 });
+
+test("goals by half: the halves add up to the match and a first-half price moves the split", () => {
+  const r = E.analyse(base), H = r.markets.halves, lam = r.xg.home + r.xg.away;
+  assert.ok(Math.abs(H.h1.xg + H.h2.xg - lam) < 1e-9 && H.h2.xg > H.h1.xg);
+  assert.ok(H.h1.over[0.5] < r.markets.over[0.5] && H.h2.over[0.5] < r.markets.over[0.5]);
+  assert.ok(Math.abs(H.more1 + H.more2 + H.same - 1) < 1e-6);
+  const hi = E.analyse({ ...base, odds: { ...base.odds, ou1h: { "0.5": [1.25, 4.0] } } }).markets.halves;
+  assert.ok(hi.share > H.share && hi.share <= 0.52); assert.match(hi.source, /price/);
+});

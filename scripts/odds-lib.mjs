@@ -35,6 +35,10 @@ export function normalize(fx, slug, MK, sport) {
     for (const [k, key] of [["corners", "totals-corners|fulltime"], ["cards", "totals-bookings|fulltime"]]) {
       const o = {}; (g[key] || []).forEach(t => { if (t.hcp % 1 === 0.5) o[t.hcp.toFixed(1)] = two(t, "Over", "Under"); }); if (Object.keys(o).length) out[k] = o;
     }
+    // goals in each half (user request, 10 Dec): first-half and second-half totals
+    for (const [k, key] of [["ou1h", "totals|p1"], ["ou2h", "totals|p2"]]) {
+      const o = {}; (g[key] || []).forEach(t => { if (t.hcp % 1 === 0.5 && t.hcp <= 3.5) o[t.hcp.toFixed(1)] = two(t, "Over", "Under"); }); if (Object.keys(o).length) out[k] = o;
+    }
   } else {
     const ml = g["moneyline|result"] && g["moneyline|result"][0]; if (ml) out.ml = two(ml, "1", "2");
     const tot = pickMain(g["totals|result"], "Over", "Under"); if (tot) out.total = line(tot, "Over", "Under", "o", "u");

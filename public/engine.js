@@ -11,6 +11,7 @@
   var BASE_GOALS = 1.35;      // average goals per team per international match
   var DC_RHO = -0.06;         // Dixon-Coles low-score correction
   var MARKET_WEIGHT = 0.75;   // how much the bookmaker-implied goal rates count vs. team stats
+  var H1_SHARE = 0.45;        // share of goals scored before half-time (about 45% in Europe's top leagues)
 
   // ---------- small maths helpers ----------
   var LOGF = [0];
@@ -149,6 +150,29 @@
     m.correctScores = cs.slice(0, 8);
     m.totalDist = []; for (var g = 0; g <= 7; g++) m.totalDist[g] = sumIf(M, function (h, a) { return g < 7 ? h + a === g : h + a >= 7; });
     return m;
+  }
+
+  // ---------- goals by half (10 Dec, user request) ----------
+  // The match's expected goals split about 45/55 between the halves; each half's total is Poisson.
+  // A bookmaker first-half total, when listed, moves the split (half weight, kept within 38-52%).
+  function poisOver(L, lam) { var s = 0; for (var k = 0; k <= Math.floor(L); k++) s += pois(k, lam); return 1 - s; }
+  function lamForOver(L, p) { var lo = 0.01, hi = 8; for (var i = 0; i < 50; i++) { var mid = (lo + hi) / 2; if (poisOver(L, mid) < p) lo = mid; else hi = mid; } return (lo + hi) / 2; }
+  function halves(lh, la, o) {
+    var lam = lh + la, share = H1_SHARE, source = "league average split";
+    var b = o && o.ou1h, L = b && (b["0.5"] ? "0.5" : b["1.5"] ? "1.5" : null);
+    if (L && b[L][0] && b[L][1]) {
+      var pb = devig(b[L]).probs[0];
+      share = clamp(0.5 * H1_SHARE + 0.5 * lamForOver(+L, pb) / lam, 0.38, 0.52); source = "first-half price";
+    }
+    function half(f) {
+      var x = lam * f, over = {}; [0.5, 1.5, 2.5].forEach(function (k) { over[k] = poisOver(k, x); });
+      return { xg: x, home: lh * f, away: la * f, over: over, homeScores: 1 - Math.exp(-lh * f), awayScores: 1 - Math.exp(-la * f) };
+    }
+    var h1 = half(share), h2 = half(1 - share);
+    // more goals in the second half than the first (independent Poisson halves)
+    var more2 = 0, same = 0;
+    for (var i = 0; i <= 10; i++) for (var j = 0; j <= 10; j++) { var q = pois(i, h1.xg) * pois(j, h2.xg); if (j > i) more2 += q; else if (i === j) same += q; }
+    return { share: share, source: source, h1: h1, h2: h2, both: h1.over[0.5] * h2.over[0.5], more2: more2, same: same, more1: 1 - more2 - same };
   }
 
   // Fit the mean of an over-dispersed count to a bookmaker over/under line (corners, cards).
@@ -611,6 +635,7 @@
     lh *= wx.factor; la *= wx.factor;
     var M = scoreMatrix(lh, la, DC_RHO);
     var m = markets(M, lh, la);
+    m.halves = halves(lh, la, o);
     var marketProbs = o.h ? devig([o.h, o.d, o.a]) : null;
     var ctx = {
       info: !!st || CUR.k > ANCHOR.k, // form stats or fresh team news: something the price may not have

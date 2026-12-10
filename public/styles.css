@@ -147,6 +147,10 @@ td.r, th.r { text-align: right; white-space: nowrap; }
 .kv > div { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
 .kv span { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
 .kv b { font: 700 24px var(--display); }
+.kv.halves { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.kv.halves > div { min-width: 0; overflow-wrap: anywhere; }
+.kv.halves b { font-size: 20px; }
+.kv.halves .market { white-space: normal; }
 .yc { display: inline-block; width: 10px; height: 14px; background: var(--card-yellow); border-radius: 2px; vertical-align: -2px; margin-right: 4px; }
 .refnote { font-size: 13px; color: var(--muted); margin-top: 8px; }
 
@@ -215,6 +219,7 @@ footer p { margin: 0 0 8px; max-width: 65ch; }
   .section-title p { text-align: left; }
   .csgrid { grid-template-columns: repeat(2, 1fr); }
   .kv { grid-template-columns: 1fr 1fr; }
+  .kv.halves { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .xi ol { columns: 1; }
   .hide-sm { display: none; }
   .show-sm { display: block; margin-top: 2px; white-space: nowrap; }

@@ -28,3 +28,12 @@ test("odds: a refresh retires team-news adjustments the new price already contai
   applyToGame(g, { odds: { pinnacle: { ml: [1.5, 2.6] } } }, "basketball", new Date().toISOString());
   assert.equal(g.adjust, undefined); assert.equal(g.adjustPriced.home, -3);
 });
+test("odds: football first- and second-half totals", () => {
+  const f = { sportId: 10, bookmakerOdds: { pinnacle: { markets: {
+    10256: { outcomes: { 10256: pl(1.3), 10257: pl(3.4) } } } } } };
+  const half2 = Object.entries(MK).find(([, d]) => d[0] === 10 && d[1] === "totals" && d[2] === "p2" && d[3] === 0.5);
+  if (half2) { const [id, d] = half2; const ids = Object.keys(d[4]); f.bookmakerOdds.pinnacle.markets[id] = { outcomes: { [ids[0]]: pl(1.2), [ids[1]]: pl(4.2) } }; }
+  const o = normalize(f, "pinnacle", MK, "football");
+  assert.deepEqual(o.ou1h["0.5"], [1.3, 3.4]);
+  if (half2) assert.equal(o.ou2h["0.5"].length, 2);
+});

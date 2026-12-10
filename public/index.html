@@ -161,6 +161,24 @@
     return '<div class="tablewrap ladder"><table><thead><tr><th>Goals</th><th class="r">Over</th><th class="r">Fair</th><th class="r">Book</th><th class="r">Under fair</th><th class="r">Book</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
   }
 
+  // Goals by half (10 Dec, user request): first and second half over 0.5 / 1.5, a goal in both halves
+  function halfLadder(m, r) {
+    var H = r.markets.halves; if (!H) return "";
+    var od = m.odds || {};
+    var row = function (label, p, b) {
+      return '<tr><td>' + label + '</td><td class="r num">' + pct(p) + '</td><td class="r num">' + odd(1 / p) + '</td><td class="r num">' + (b ? odd(b[0]) : "–") + '</td><td class="r num">' + odd(1 / (1 - p)) + '</td><td class="r num">' + (b ? odd(b[1]) : "–") + "</td></tr>";
+    };
+    var b1 = od.ou1h || {}, b2 = od.ou2h || {};
+    var rows = row("1st half over 0.5", H.h1.over[0.5], b1["0.5"]) + row("1st half over 1.5", H.h1.over[1.5], b1["1.5"]) +
+      row("2nd half over 0.5", H.h2.over[0.5], b2["0.5"]) + row("2nd half over 1.5", H.h2.over[1.5], b2["1.5"]);
+    return '<h3 style="margin-top:16px">Goals by half <small>expected ' + H.h1.xg.toFixed(2) + " before the break, " + H.h2.xg.toFixed(2) + " after</small></h3>" +
+      '<div class="tablewrap ladder"><table><thead><tr><th>Half</th><th class="r">Over</th><th class="r">Fair</th><th class="r">Book</th><th class="r">Under fair</th><th class="r">Book</th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
+      '<div class="kv halves"><div><span>Goal in both halves</span><b class="num">' + pct(H.both) + '</b><div class="market">fair ' + odd(1 / H.both) + "</div></div>" +
+      '<div><span>More goals in</span><b class="num">' + (H.more2 >= H.more1 ? "2nd half" : "1st half") + '</b><div class="market">1st ' + pct(H.more1) + " · 2nd " + pct(H.more2) + " · level " + pct(H.same) + "</div></div>" +
+      '<div><span>' + esc(m.home.short || m.home.name) + ' score in the 1st half</span><b class="num">' + pct(H.h1.homeScores) + '</b><div class="market">' + esc(m.away.short || m.away.name) + " " + pct(H.h1.awayScores) + "</div></div></div>" +
+      '<p class="refnote">The match\'s expected goals split ' + Math.round(H.share * 100) + "/" + Math.round(100 - H.share * 100) + " between the halves (" + (H.source === "first-half price" ? "set from the bookmaker's first-half total" : "the usual split in Europe's top leagues; no first-half price listed") + "). A guide, not a priced pick.</p>";
+  }
+
   function ahLadder(m, r) {
     var fav = r.markets.home >= r.markets.away ? "home" : "away";
     var name = m[fav].name;
@@ -256,7 +274,7 @@
         '<div class="panel"><h3>Bet slip <small>one pick per market</small></h3>' + topBet(r) + slipTable(m, r) +
           (r.picks.value && r.picks.value.ev > 0 ? '<div class="builder"><b>Value shot:</b> ' + esc(r.picks.value.label) + ' <span class="num">@ ' + odd(r.picks.value.odds) + " · chance " + pct(r.picks.value.p) + " · edge +" + (r.picks.value.ev * 100).toFixed(1) + "%</span> " + confChip(r.picks.value.confidence) + "</div>" : "") +
           (b ? '<div class="builder"><b>Bet builder:</b> ' + b.legs.map(esc).join(" + ") + ' <span class="num">· chance ' + pct(b.p) + " · fair odds " + odd(b.fair) + "</span></div>" : "") + "</div>" +
-        '<div class="panel"><h3>Most likely scores <small>chance · fair odds</small></h3>' + scoreGrid(r) + goalLadder(m, r) + ahLadder(m, r) + "</div>" +
+        '<div class="panel"><h3>Most likely scores <small>chance · fair odds</small></h3>' + scoreGrid(r) + goalLadder(m, r) + halfLadder(m, r) + ahLadder(m, r) + "</div>" +
         '<div class="panel full">' + lineups(m) + "</div>" +
         '<div class="panel"><h3>Scorers and assists <small>chance in 90 minutes</small></h3>' + playerTable(m, r) + statTable(m, r) + props(m, r) + "</div>" +
         '<div class="panel"><h3>Corners and cards</h3>' + cornersCards(m, r) + "</div>" +
