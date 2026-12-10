@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T15:01:04.074Z",
+  "updated": "2026-12-10T16:54:31.940Z",
   "updateNote": "Morning update: all 18 Europa League (matchday 6) and 18 Conference League (matchday 5) games added unpriced, with absences from Sports Gambler and context from UEFA's briefings; the 18:15 Warsaw odds run prices them, the Lineups Action fills confirmed XIs.",
   "matches": [
     {
@@ -15,8 +15,15 @@
         "name": "Universitatea Craiova",
         "short": "U Craiova"
       },
-      "context": "Not priced yet: kick-off (16:30) comes before the 18:15 Warsaw odds run, so this game will probably stay unpriced; don't bet from them. Kairat have no listed absences; U Craiova have no listed absences (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
-      "news": [],
+      "context": "Kairat 23rd (5 pts), Universitatea Craiova 15th (7) with one round left after this. Not priced yet: kick-off (16:30) comes before the 18:15 Warsaw odds run, so this game will probably stay unpriced; don't bet from them. Kairat have no listed absences; U Craiova have no listed absences (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Kairat 23rd (5 pts), Universitatea Craiova 15th (7) with one round left after this.",
+          "src": "Sports Mole tables"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -34,9 +41,13 @@
         {
           "title": "UEFA: Conference League matchday 5 briefing (9 Dec 2026)",
           "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
-      "preview": "Neither side has an injury or suspension listed. It kicks off before the evening odds run, so expect no price and no model pick; don't bet from it."
+      "preview": "Stakes: Kairat sit 23rd on five points, right on the play-off line, and Craiova 15th on seven with one round to go after this, so Kairat need the win more. Neither side has an injury or suspension listed. It kicked off before the odds run, so there is no price and no model pick; don't bet from it."
     },
     {
       "id": "aza-stu",
@@ -50,7 +61,7 @@
         "name": "Sturm Graz",
         "short": "Sturm Graz"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. AZ are without Oufkir, Kees Smit, Schouten, De Grand, Zoet, Hornkamp; Sturm Graz are without Khudyakov (Sports Gambler, 10 Dec). AZ score 2 and concede 1.3 per game over their last 20 league games, Sturm Graz 1.65 and 1.25 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "AZ 10th (9 pts), Sturm 31st (4). AZ are without Oufkir, Kees Smit, Schouten, De Grand, Zoet, Hornkamp; Sturm Graz are without Khudyakov (Sports Gambler, 10 Dec). AZ score 2 and concede 1.3 per game over their last 20 league games, Sturm Graz 1.65 and 1.25 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "home",
@@ -63,6 +74,12 @@
           "tag": "out",
           "text": "Out: Khudyakov (GK).",
           "src": "Sports Gambler (10 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: AZ 10th (9 pts), Sturm 31st (4).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -90,6 +107,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
       "form20": {
@@ -569,7 +590,7 @@
           "assists": 5
         }
       },
-      "preview": "AZ have six players listed out, Kees Smit among them, against a Sturm side missing only a back-up keeper. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: AZ are 10th on nine points, one point off the top eight, and Sturm 31st on four, two points below the play-off line, so both need the win. AZ are without six (Kees Smit, keeper Zoet, Oufkir, Hornkamp, Schouten, De Grand), Sturm only a back-up keeper. The price makes AZ 66% (1.47) and the model agrees (64%, expected goals 2.25 to 1.17). Goals: both teams to score is a Lean at 61.6% (fair 1.62, priced 1.595) because Sturm have to come out. Corners: the model expects 10.5 (AZ 6.0, Sturm 4.5); over 9.5 is 53.6%, so take it only at 1.87 or better (Pinnacle 1.775). Cards: about 4.2 expected; under 4.5 cards 59% (1.59). Bet builder: AZ to win + over 2.5 goals (46%, fair 2.16). No value bet.",
       "odds": {
         "h": 1.469,
         "d": 5.14,
@@ -701,7 +722,7 @@
         "name": "NEC Nijmegen",
         "short": "NEC"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Ararat-Armenia have no listed absences; NEC are without Schuurs, Storm, Emre Mor, Sandler, Nuytinck, Ayodele Thomas (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Ararat-Armenia 36th (0 pts), NEC 8th (10). Ararat-Armenia have no listed absences; NEC are without Schuurs, Storm, Emre Mor, Sandler, Nuytinck, Ayodele Thomas (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "away",
@@ -720,6 +741,12 @@
           "tag": "info",
           "text": "NEC are eighth in the league phase and won 3-1 at Rennes last time; Bryan Linssen leads the Europa League scorers with five (UEFA).",
           "src": "UEFA briefing"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Ararat-Armenia 36th (0 pts), NEC 8th (10).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -739,9 +766,13 @@
         {
           "title": "UEFA: Europa League matchday 6 briefing (9 Dec 2026)",
           "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
-      "preview": "NEC come in eighth and in form, but with five defenders and Emre Mor out; Ararat have no listed absences. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: Ararat are bottom with no points and a goal difference of -12, so they are all but out; NEC are 8th on ten and defending the last automatic last-16 place, with Bryan Linssen the competition's top scorer (five). NEC are without five defenders (Schuurs, Storm, Sandler, Nuytinck) plus Emre Mor and the club-banned Ayodele Thomas, so their back line is makeshift against a side that has conceded 16 in five. Price NEC 65% (1.49), model 64.9% (fair 1.54), expected goals 1.07 to 2.32. Goals: over 2.5 is 1.454 and both teams to score 60% (1.613), so this should be open. Corners: model 9.7, line 9.5 (2.02 over). Cards: model 4.0; under 4.5 cards 62.5% (1.50). Bet builder: NEC to win + over 2.5 goals (48%, fair 2.07). No value bet.",
       "odds": {
         "h": 5.97,
         "d": 5.12,
@@ -877,13 +908,19 @@
         "name": "Juventus",
         "short": "Juventus"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Hapoel Beer Sheva have no listed absences; Juventus are without Yildiz, Locatelli, K. Thuram, Cabal, Openda (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Hapoel Beer Sheva 35th (1 pt), Juventus 2nd (13). Hapoel Beer Sheva have no listed absences; Juventus are without Yildiz, Locatelli, K. Thuram, Cabal, Openda (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "away",
           "tag": "out",
           "text": "Out: Yildiz (foot), Locatelli (knee), K. Thuram (knee), Cabal (groin), Openda.",
           "src": "Sports Gambler (10 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Hapoel Beer Sheva 35th (1 pt), Juventus 2nd (13).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -903,9 +940,13 @@
         {
           "title": "UEFA: Europa League matchday 6 briefing (9 Dec 2026)",
           "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
-      "preview": "Juventus travel without Yildiz, Locatelli, Thuram and Openda; Hapoel Beer Sheva have no listed absences. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: Hapoel have one point and a 2-10 goal difference, so this is close to a dead rubber for them; Juventus are 2nd on 13 and one more win all but locks a top-eight place. Juventus are without Yildiz, Locatelli, Thuram, Cabal and Openda, so expect a rotated, controlled away display rather than a rout. Price Juventus 76% (1.27), model 75.8% (fair 1.32): no edge on the win. Goals: model expected goals 0.76 to 2.56; Juventus -1.5 is 54.5% (fair 1.83, priced 1.77), both teams to score No 51%. Corners: model 9.9 with Juventus 5.6; line 9.5. Cards: a low-intensity game, about 3.6 expected; under 4.5 cards 69% (1.34). Bet builder: Juventus to win + under 3.5 goals (40%, fair 2.51). No value bet.",
       "odds": {
         "h": 10.17,
         "d": 6.48,
@@ -1041,7 +1082,7 @@
         "name": "Crystal Palace",
         "short": "Crystal Palace"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Jagiellonia are without Montoia; Crystal Palace are without Sarr, Mitchell, Tomiyasu, Riad (Sports Gambler, 10 Dec). Jagiellonia score 1.5 and concede 1.3 per game over their last 20 league games, Crystal Palace 1.2 and 2.5 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Jagiellonia 30th (4 pts), Crystal Palace 12th (8). Jagiellonia are without Montoia; Crystal Palace are without Sarr, Mitchell, Tomiyasu, Riad (Sports Gambler, 10 Dec). Jagiellonia score 1.5 and concede 1.3 per game over their last 20 league games, Crystal Palace 1.2 and 2.5 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "home",
@@ -1060,6 +1101,12 @@
           "tag": "info",
           "text": "Palace beat Real Sociedad 2-1 on matchday 5 under new coach Thomas Frank (UEFA).",
           "src": "UEFA briefing"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Jagiellonia 30th (4 pts), Crystal Palace 12th (8).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -1083,6 +1130,10 @@
         {
           "title": "football-data.co.uk results and match stats (Jagiellonia, Crystal Palace: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
       "form20": {
@@ -1105,7 +1156,7 @@
           "sot": 3.95
         }
       },
-      "preview": "Palace are without Sarr, Mitchell and Tomiyasu; Jagiellonia lose defender Montoia to a suspension. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: Jagiellonia are 30th on four and need a win to stay in the play-off race (24th has six); Palace are 12th on eight and chasing the top eight under new coach Thomas Frank, who beat Real Sociedad 2-1 last time. Palace are without Sarr, Mitchell, Tomiyasu and Riad; Jagiellonia lose defender Montoia to a suspension. The price makes Palace 51% (1.88), but the model rates Jagiellonia's home side higher than that: expected goals 1.53 to 1.63. Value bet: Jagiellonia +0.5 Asian handicap (Jagiellonia or draw) 51.1% at 2.02, take it at 1.96 or better. Goals: both teams to score is a Lean at 61% (1.636); builder over 2.5 goals + both teams to score 52.6% (fair 1.90). Corners: model 9.3, under 9.5 57% (1.67). Cards: a scrappy, must-win home game; model 4.5, over 3.5 cards 62% (1.52).",
       "odds": {
         "h": 4.02,
         "d": 3.96,
@@ -1237,7 +1288,7 @@
         "name": "Celta Vigo",
         "short": "Celta"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Marseille are without Emerson, Cornelius; Celta are without Dotor, Hugo Gonzalez, Manu Sanchez, Miguel Roman (Sports Gambler, 10 Dec). Marseille score 1.8 and concede 1.35 per game over their last 20 league games, Celta 1.05 and 1.15 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Corners, fouls and cards from football-data.co.uk. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Marseille 24th (6 pts), Celta Vigo 32nd (3). Marseille are without Emerson, Cornelius; Celta are without Dotor, Hugo Gonzalez, Manu Sanchez, Miguel Roman (Sports Gambler, 10 Dec). Marseille score 1.8 and concede 1.35 per game over their last 20 league games, Celta 1.05 and 1.15 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Corners, fouls and cards from football-data.co.uk. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "home",
@@ -1250,6 +1301,12 @@
           "tag": "out",
           "text": "Out: Dotor (hamstring), Hugo Gonzalez, Manu Sanchez (ACL), Miguel Roman (knee).",
           "src": "Sports Gambler (10 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Marseille 24th (6 pts), Celta Vigo 32nd (3).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -1277,6 +1334,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
       "form20": {
@@ -1315,7 +1376,7 @@
           "redsPg": 0.05
         }
       },
-      "preview": "Marseille miss two defenders, Emerson and Cornelius; Celta are without four, none of them first-choice forwards. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: Marseille hold the last play-off place (24th, six points) and Celta are 32nd on three, so Celta must win and Marseille can't afford to lose. Marseille have scored only three goals in five games and miss defenders Emerson and Cornelius; Celta are without Dotor, Hugo Gonzalez, Manu Sanchez and Miguel Roman. The price is close to a coin flip (Marseille 2.62, draw 3.42, Celta 2.81) and the model agrees (Marseille draw no bet 56%). Goals: low-scoring signs everywhere: over 2.5 is 2.07 and the model makes under 3.5 goals 70.5%. Corners: Marseille average 4.9 corners a game in Ligue 1, Celta 3.6 in La Liga, so the model expects only 8.9; under 9.5 corners 60% (fair 1.66, Pinnacle 1.57). Cards: the bookmaker expects a feisty game (over 3.5 at 1.49) and both sides commit about 12 fouls a game; model 4.6. Bet builder: under 3.5 goals + both teams to score No (45%, fair 2.24). No value bet.",
       "players": {
         "source": "ESPN season stats",
         "home": [
@@ -1917,7 +1978,7 @@
         "name": "Celtic",
         "short": "Celtic"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Omonia have no listed absences; Celtic are without Johnston, Baur, Balikwisha (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Omonia 26th (6 pts), Celtic 25th (6); referee Mohammed Al-Hakim (Sweden). Omonia have no listed absences; Celtic are without Johnston, Baur, Balikwisha (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "away",
@@ -1930,6 +1991,12 @@
           "tag": "info",
           "text": "Both sides have six points and sit just outside the play-off places (UEFA).",
           "src": "UEFA briefing"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Omonia 26th (6 pts), Celtic 25th (6); referee Mohammed Al-Hakim (Sweden).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -1953,6 +2020,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
       "players": {
@@ -2417,7 +2488,7 @@
           "assists": 23
         }
       },
-      "preview": "Both teams have six points and need a result to reach the play-off places; Celtic are without Johnston, Baur and Balikwisha. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: a straight six-pointer: both sides have six points and sit 25th and 26th, just outside the play-off places, so the loser is in real trouble. Referee: Mohammed Al-Hakim (Sweden). Celtic are without Johnston, Baur and Balikwisha and lost 3-1 at Hearts at the weekend; Omonia have no absences listed. Both defences leak (Celtic have conceded 12 in five, Omonia 11), so goals are the angle: both teams to score is 65% (1.50) and the bet builder over 2.5 goals + both teams to score is 52% (fair 1.92). Price Celtic 43% (2.28), model Celtic draw no bet 57%. Corners: model 10.4, line 9.5 (1.78 over, 53%). Cards: the bookmaker's line is low (2.5); model about 3.4, over 2.5 cards 62% (1.52). No value bet.",
       "odds": {
         "h": 3.08,
         "d": 3.74,
@@ -2549,7 +2620,7 @@
         "name": "Hoffenheim",
         "short": "Hoffenheim"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Anderlecht are without N'Diaye, Bentayeb, Camara, Hey; Hoffenheim are without Bernardo, Burger, De Cat, Hranac, Gendrey, Hajdari (Sports Gambler, 10 Dec). Anderlecht score 1.25 and concede 1.45 per game over their last 20 league games, Hoffenheim 1.4 and 2.05 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Corners, fouls and cards from football-data.co.uk. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Anderlecht 11th (9 pts), Hoffenheim 15th (7). Anderlecht are without N'Diaye, Bentayeb, Camara, Hey; Hoffenheim are without Bernardo, Burger, De Cat, Hranac, Gendrey, Hajdari (Sports Gambler, 10 Dec). Anderlecht score 1.25 and concede 1.45 per game over their last 20 league games, Hoffenheim 1.4 and 2.05 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Corners, fouls and cards from football-data.co.uk. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "home",
@@ -2562,6 +2633,12 @@
           "tag": "out",
           "text": "Out: Bernardo, Burger (rib), De Cat (knee), Hranac (knee), Gendrey, Hajdari (knee).",
           "src": "Sports Gambler (10 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Anderlecht 11th (9 pts), Hoffenheim 15th (7).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -2589,6 +2666,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
       "form20": {
@@ -3113,7 +3194,7 @@
           "assists": 13
         }
       },
-      "preview": "Hoffenheim are short in defence (Bernardo, Hranac, Gendrey, Hajdari out) and Anderlecht miss four, so neither back line is first choice. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: both are in the play-off zone and chasing the top eight (8th has ten), so neither will settle for a draw. Both back lines are depleted: Anderlecht miss N'Diaye, Hey, Camara and Bentayeb, Hoffenheim miss six including defenders Bernardo, Hranac, Gendrey and Hajdari. Price Hoffenheim 42% (2.31), model Hoffenheim or draw 63% (fair 1.59). Goals: expected goals 1.60 to 1.62; both teams to score 66% (1.47). Corners: Anderlecht average 5.4 corners a game, Hoffenheim 4.5; model 10.5, over 9.5 54% (1.775, fair 1.87). Cards: the bookmaker's line is a high 4.5 and both sides commit 12-13 fouls a game; model 5.4, over 4.5 cards 58.5% (fair 1.71, Pinnacle 1.61). No value bet.",
       "odds": {
         "h": 3.01,
         "d": 3.78,
@@ -3245,7 +3326,7 @@
         "name": "Dinamo Zagreb",
         "short": "Dinamo Zagreb"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Rennes are without Samba, Merlin, Mahdi Camara; Dinamo Zagreb are without Zebic (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Rennes 22nd (6 pts), Dinamo Zagreb 17th (7). Rennes are without Samba, Merlin, Mahdi Camara; Dinamo Zagreb are without Zebic (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "home",
@@ -3264,6 +3345,12 @@
           "tag": "info",
           "text": "Rennes lost 3-1 at home to NEC on matchday 5; Dinamo lost 2-0 to Leverkusen (UEFA).",
           "src": "UEFA briefing"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Rennes 22nd (6 pts), Dinamo Zagreb 17th (7).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -3283,9 +3370,13 @@
         {
           "title": "UEFA: Europa League matchday 6 briefing (9 Dec 2026)",
           "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
-      "preview": "Rennes are without keeper Samba, Merlin and Camara after losing 3-1 to NEC; Dinamo come off a 2-0 home defeat by Leverkusen. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: both sit inside the play-off places but only just (24th has six), so a loss could drop either out. Rennes are without keeper Samba, Merlin and Mahdi Camara after losing 3-1 at home to NEC; Dinamo come off a 2-0 home defeat by Leverkusen and miss only Zebic. Price Rennes 54% (1.79), model 54% (expected goals 2.07 to 1.31). Goals: with a back-up keeper behind a shaky defence, both teams to score is 65.5% (1.48). Corners: model 10.4, Rennes 5.8; over 9.5 53% (1.79). Cards: model 3.9, line 3.5. Bet builder: Rennes or draw + over 1.5 goals + both teams to score (50%, fair 2.01). No value bet.",
       "odds": {
         "h": 1.787,
         "d": 4.23,
@@ -3421,7 +3512,7 @@
         "name": "Lugano",
         "short": "Lugano"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Copenhagen are without Mattsson, Garananga; Lugano are without Behrens, Delcroix, Kendouci, Martim Marques (Sports Gambler, 10 Dec). Copenhagen score 2.15 and concede 1.1 per game over their last 20 league games, Lugano 2.45 and 1.15 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Copenhagen 12th (7 pts), Lugano 6th (9). Copenhagen are without Mattsson, Garananga; Lugano are without Behrens, Delcroix, Kendouci, Martim Marques (Sports Gambler, 10 Dec). Copenhagen score 2.15 and concede 1.1 per game over their last 20 league games, Lugano 2.45 and 1.15 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "home",
@@ -3446,6 +3537,12 @@
           "tag": "info",
           "text": "Lugano were unbeaten in their first 23 games but lost twice in November, including a 2-0 Conference League defeat at Jablonec (UEFA).",
           "src": "UEFA briefing"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Copenhagen 12th (7 pts), Lugano 6th (9).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -3469,6 +3566,10 @@
         {
           "title": "football-data.co.uk results and match stats (FC Copenhagen, Lugano: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
       "form20": {
@@ -3487,7 +3588,7 @@
         "home": {},
         "away": {}
       },
-      "preview": "Lugano have two suspended (Kendouci, Martim Marques) and have lost twice in November; Copenhagen miss Mattsson. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: one round left after this; Lugano (6th, nine) can almost secure the top eight with a win, Copenhagen (12th, seven) need the points to stay in that race. Lugano are without Kendouci (red card) and Martim Marques (yellow cards) plus Behrens and Delcroix, and have lost twice in November, including 2-0 at Jablonec; Copenhagen miss Mattsson and Garananga. Price Copenhagen 56% (1.73), model 54.5%. Goals: both teams to score is a Lean at 58% (fair 1.72, priced 1.69). Corners: model 10.2 with Copenhagen 5.7; over 8.5 corners 61% (1.53). Cards: the line is 4.5 and Lugano already carry two suspensions; model 4.4, under 4.5 cards 56% (1.63). Bet builder: Copenhagen or draw + over 1.5 goals + both teams to score (46%). No value bet.",
       "odds": {
         "h": 1.729,
         "d": 3.95,
@@ -3619,8 +3720,15 @@
         "name": "Crvena Zvezda",
         "short": "Crvena Zvezda"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Iberia have no listed absences; Crvena Zvezda have no listed absences (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
-      "news": [],
+      "context": "Iberia (Saburtalo) 24th (4 pts), Crvena Zvezda 19th (5). Iberia have no listed absences; Crvena Zvezda have no listed absences (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Iberia (Saburtalo) 24th (4 pts), Crvena Zvezda 19th (5).",
+          "src": "Sports Mole tables"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -3638,9 +3746,13 @@
         {
           "title": "UEFA: Conference League matchday 5 briefing (9 Dec 2026)",
           "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
-      "preview": "No absences listed for either side. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: both are on the play-off line with one round left after this; a Crvena Zvezda win almost secures the top 24, a loss could knock them out. No absences listed for either side. Price Crvena Zvezda 71% (1.357), model 70.7% (fair 1.41), so no edge on the win. Goals: expected goals 0.81 to 2.31; over 2.5 1.595. Corners: model 9.2 (Zvezda 5.1); under 9.5 corners 57% (1.645). Cards: the bookmaker's line is a high 4.5; model 5.0, over 4.5 cards 53% (fair 1.89, Pinnacle 1.72), so skip. Bet builder: Crvena Zvezda to win + over 2.5 goals (49%, fair 2.04). No value bet.",
       "odds": {
         "h": 8.45,
         "d": 5.37,
@@ -3768,13 +3880,19 @@
         "name": "Inter Escaldes",
         "short": "Inter Escaldes"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Getafe are without Djene, Kiko, Abqar; Inter Escaldes have no listed absences (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Getafe 34th (1 pt), Inter Escaldes 28th (3). Getafe are without Djene, Kiko, Abqar; Inter Escaldes have no listed absences (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "home",
           "tag": "out",
           "text": "Out: Djene, Kiko (groin), Abqar.",
           "src": "Sports Gambler (10 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Getafe 34th (1 pt), Inter Escaldes 28th (3).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -3794,9 +3912,13 @@
         {
           "title": "UEFA: Conference League matchday 5 briefing (9 Dec 2026)",
           "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
-      "preview": "Getafe are without three defenders but face Andorra's Inter Escaldes at home. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: Getafe have one point from four and must win this and the last game to reach the play-offs; Inter Escaldes (28th, three) also need a win. Getafe are without three defenders (Djene, Kiko, Abqar) and have scored only three in four games in this competition: they win games 1-0, not 4-0. Price Getafe 85% (1.13), model 84.6% (fair 1.18). Goals: both teams to score No 65% (1.49); Getafe -2.5 is only 42% (2.33). Corners: model 9.9 with Getafe 6.4 to 3.4; Getafe most corners is a Lean at 71% (fair 1.41, no Pinnacle price). Cards: Getafe are a high-foul side; line 4.5, model 4.9. Bet builder: Getafe to win + over 1.5 goals + both teams to score No (47%, fair 2.11). No value bet.",
       "odds": {
         "h": 1.133,
         "d": 8.95,
@@ -3928,8 +4050,15 @@
         "name": "CSKA Sofia",
         "short": "CSKA Sofia"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. KuPS have no listed absences; CSKA Sofia have no listed absences (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
-      "news": [],
+      "context": "KuPS 36th (1 pt), CSKA Sofia 32nd (1); Kuopio about -3C, dry, 20 km/h wind. KuPS have no listed absences; CSKA Sofia have no listed absences (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: KuPS 36th (1 pt), CSKA Sofia 32nd (1); Kuopio about -3C, dry, 20 km/h wind.",
+          "src": "Sports Mole tables"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -3947,9 +4076,13 @@
         {
           "title": "UEFA: Conference League matchday 5 briefing (9 Dec 2026)",
           "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
-      "preview": "No absences listed for either side; KuPS's league season is over, so match sharpness is the open question. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: both have one point and the loser is out; a draw probably eliminates both. Weather in Kuopio: about -3C, dry, wind around 20 km/h. KuPS's league season is over, so their match sharpness is a question; no absences listed for either side. Price CSKA 57% (1.68), model 57%. Goals: expected goals 1.00 to 1.88; both teams to score 55% (1.74). Corners: model 9.9, line 9.5. Cards: two desperate sides; model 4.2, over 3.5 cards 57.5% (fair 1.74, Pinnacle 1.58), so skip. Bet builder: CSKA to win + over 1.5 goals (47%, fair 2.11). No value bet.",
       "odds": {
         "h": 5.09,
         "d": 4.02,
@@ -4081,13 +4214,19 @@
         "name": "Midtjylland",
         "short": "Midtjylland"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Lincoln have no listed absences; Midtjylland are without David Martinez (Sports Gambler, 10 Dec). Lincoln score 0.95 and concede 1.7 per game over their last 20 league games, Midtjylland 1.95 and 1.2 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Lincoln Red Imps 29th (3 pts), Midtjylland 25th (4). Lincoln have no listed absences; Midtjylland are without David Martinez (Sports Gambler, 10 Dec). Lincoln score 0.95 and concede 1.7 per game over their last 20 league games, Midtjylland 1.95 and 1.2 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "away",
           "tag": "out",
           "text": "Out: David Martinez.",
           "src": "Sports Gambler (10 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Lincoln Red Imps 29th (3 pts), Midtjylland 25th (4).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -4115,6 +4254,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
       "form20": {
@@ -4137,7 +4280,7 @@
         },
         "away": {}
       },
-      "preview": "Midtjylland, missing only David Martinez, visit Gibraltar's Lincoln Red Imps. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: Midtjylland are 25th, one place outside the play-offs, and must win; Lincoln (29th, three) are almost out. Midtjylland miss only David Martinez. Price Midtjylland 74% (1.28), model 73.5% (fair 1.36). Goals: expected goals 0.88 to 2.46; over 2.5 is 1.40. Friday Etim is their likeliest scorer (43%, fair 2.33). Corners: model 10.3 with Midtjylland 5.7; over 8.5 corners 62% (1.51). Cards: line 4.5, model 4.5. Bet builder: Midtjylland to win + over 2.5 goals (52.5%, fair 1.90). No value bet.",
       "players": {
         "source": "ESPN season stats",
         "home": [
@@ -4754,13 +4897,19 @@
         "name": "Atalanta",
         "short": "Atalanta"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Riga have no listed absences; Atalanta are without Carnesecchi, Raspadori, Zalewski (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Riga 27th (3 pts), Atalanta 14th (7). Riga have no listed absences; Atalanta are without Carnesecchi, Raspadori, Zalewski (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "away",
           "tag": "out",
           "text": "Out: Carnesecchi (GK, knee), Raspadori (muscle), Zalewski.",
           "src": "Sports Gambler (10 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Riga 27th (3 pts), Atalanta 14th (7).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -4780,9 +4929,13 @@
         {
           "title": "UEFA: Conference League matchday 5 briefing (9 Dec 2026)",
           "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
-      "preview": "Atalanta are without keeper Carnesecchi, Raspadori and Zalewski but still the much stronger side; watch for rotation. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: Riga (27th, three) need a win to have any hope; Atalanta (14th, seven) are chasing the top eight, two points off it. Atalanta are without keeper Carnesecchi, Raspadori and Zalewski. Price Atalanta 64.5% (1.49), model 64.6% (fair 1.55). Goals: expected goals 0.96 to 2.18; over 2.5 1.58. Corners: model 10.4 with Atalanta 5.6; over 8.5 corners 62% (1.50). Cards: line 3.5, model 4.2. Bet builder: Atalanta to win + over 2.5 goals (45%, fair 2.20). No value bet.",
       "odds": {
         "h": 6.46,
         "d": 4.66,
@@ -4910,7 +5063,7 @@
         "name": "Panathinaikos",
         "short": "Panathinaikos"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Freiburg are without Beste, Steinmann, Scherhant, Ogbus; Panathinaikos are without Ounahi, Ingason, Andino, Pantelidis, Kontouris (Sports Gambler, 10 Dec). Freiburg score 1.9 and concede 1.35 per game over their last 20 league games, Panathinaikos 1.75 and 0.65 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Corners, fouls and cards from football-data.co.uk. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Freiburg 9th (9 pts), Panathinaikos 5th (9). Freiburg are without Beste, Steinmann, Scherhant, Ogbus; Panathinaikos are without Ounahi, Ingason, Andino, Pantelidis, Kontouris (Sports Gambler, 10 Dec). Freiburg score 1.9 and concede 1.35 per game over their last 20 league games, Panathinaikos 1.75 and 0.65 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Corners, fouls and cards from football-data.co.uk. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "home",
@@ -4929,6 +5082,12 @@
           "tag": "info",
           "text": "Panathinaikos won their first three, then lost at Nordsjaelland after leading 2-0; they have nine points (UEFA).",
           "src": "UEFA briefing"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Freiburg 9th (9 pts), Panathinaikos 5th (9).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -4956,6 +5115,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
       "form20": {
@@ -5446,7 +5609,7 @@
           "assists": 15
         }
       },
-      "preview": "Panathinaikos (nine points) are without Ounahi and Ingason after losing at Nordsjaelland; Freiburg miss Beste. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: a top-eight shoot-out: both have nine points, Freiburg sit 9th, just outside, so the winner is very likely in the last 16 directly. Panathinaikos are without Ounahi, Ingason, Andino, Pantelidis and Kontouris after throwing away a 2-0 lead at Nordsjaelland; Freiburg miss Beste, Steinmann, Scherhant and Ogbus. Price Freiburg 58% (1.65), model 55.7%; Panathinaikos +0.5 is 44% at 2.33 (fair 2.28). Goals: under 3.5 goals is the model's side; builder Freiburg or draw + under 3.5 goals 49% (fair 2.03). Corners: Freiburg take only 3.7 corners a game in the Bundesliga, so the model expects just 9.0; under 9.5 corners 60% (fair 1.68, Pinnacle 1.58). Cards: Panathinaikos commit 16 fouls a game in Greece against Freiburg's 9.5; line 4.5, model 4.4. No value bet.",
       "odds": {
         "h": 1.653,
         "d": 4.25,
@@ -5578,7 +5741,7 @@
         "name": "Braga",
         "short": "Braga"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Brann are without Tronstad, Soerensen, Kjartansson, Pedersen; Braga are without Lagerbielke (Sports Gambler, 10 Dec). Brann score 1.7 and concede 1.85 per game over their last 20 league games, Braga 1.35 and 1.15 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Brann 13th (7 pts), Braga 10th (7); Bergen: rain turning to sleet, 2-4C, gusts to 14 m/s. Brann are without Tronstad, Soerensen, Kjartansson, Pedersen; Braga are without Lagerbielke (Sports Gambler, 10 Dec). Brann score 1.7 and concede 1.85 per game over their last 20 league games, Braga 1.35 and 1.15 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "home",
@@ -5597,6 +5760,12 @@
           "tag": "info",
           "text": "Both sides have seven points; Brann lost 4-1 at home to AGF on matchday 4, and Brann's Niklas Castro leads the Conference League scorers with four (UEFA).",
           "src": "UEFA briefing"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Brann 13th (7 pts), Braga 10th (7); Bergen: rain turning to sleet, 2-4C, gusts to 14 m/s.",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -5620,6 +5789,10 @@
         {
           "title": "football-data.co.uk results and match stats (Brann, Sp Braga: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
       "form20": {
@@ -5642,7 +5815,7 @@
           "sot": 3.65
         }
       },
-      "preview": "Both teams have seven points; Brann are without Tronstad and two other midfielders after a 4-1 home defeat by AGF. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: both have seven points, two off the top eight, with one round left after this. Weather in Bergen: heavy rain at kick-off turning to sleet, 2-4C and gusts up to 13-14 m/s, which makes clean passing hard and favours errors over patterns. Brann are without Tronstad, Soerensen, Kjartansson and Pedersen after losing 4-1 at home to AGF; Braga miss only Lagerbielke. Price Braga 56% (1.70), model 55%. Goals: the price says goals (over 2.5 at 1.53, both teams to score 62%), but the weather argues for fewer; the bet builder over 2.5 goals + both teams to score is 52% (fair 1.93), so skip it in this weather. Corners: model 9.8; under 10.5 62% (1.52). Cards: line 4.5, model 4.4. No value bet.",
       "odds": {
         "h": 4.61,
         "d": 4.23,
@@ -5770,7 +5943,7 @@
         "name": "Jablonec",
         "short": "Jablonec"
       },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Trabzonspor have no listed absences; Jablonec are without Hanus (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Trabzonspor 8th (9 pts), Jablonec 18th (5). Trabzonspor have no listed absences; Jablonec are without Hanus (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
         {
           "team": "away",
@@ -5783,6 +5956,12 @@
           "tag": "info",
           "text": "Jablonec beat Lugano 2-0 at home on matchday 4 (UEFA).",
           "src": "UEFA briefing"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Trabzonspor 8th (9 pts), Jablonec 18th (5).",
+          "src": "Sports Mole tables"
         }
       ],
       "lineups": {
@@ -5802,9 +5981,13 @@
         {
           "title": "UEFA: Conference League matchday 5 briefing (9 Dec 2026)",
           "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/"
+        },
+        {
+          "title": "Sports Mole: Europa League and Conference League tables (10 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/europa-league/2026-2027/"
         }
       ],
-      "preview": "Jablonec are without keeper Hanus but beat Lugano 2-0 last time out in this competition; Trabzonspor have no listed absences. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
+      "preview": "Stakes: Trabzonspor hold the last top-eight spot on nine and a home win would put them close to a direct last-16 place; Jablonec (18th, five) are in the play-off zone after beating Lugano 2-0. Jablonec are without keeper Hanus; Trabzonspor have no listed absences. Price Trabzonspor 69% (1.39), model 69% (fair 1.45). Goals: expected goals 2.33 to 0.90; over 2.5 1.53. Corners: model 10.5 with Trabzonspor 6.3; Trabzonspor most corners 62.5% (fair 1.60). Cards: line 4.5, model 4.6. Bet builder: Trabzonspor to win + over 2.5 goals (49%, fair 2.02). No value bet.",
       "odds": {
         "h": 1.39,
         "d": 5.46,
