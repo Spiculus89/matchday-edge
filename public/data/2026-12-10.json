@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T16:54:31.940Z",
+  "updated": "2026-12-10T17:04:58.288Z",
   "updateNote": "Morning update: all 18 Europa League (matchday 6) and 18 Conference League (matchday 5) games added unpriced, with absences from Sports Gambler and context from UEFA's briefings; the 18:15 Warsaw odds run prices them, the Lineups Action fills confirmed XIs.",
   "matches": [
     {
@@ -6100,6 +6100,211 @@
       }
     },
     {
+      "id": "nkc-oly",
+      "competition": "UEFA Europa League, league phase matchday 6",
+      "kickoff": "2026-12-10T17:45:00.000Z",
+      "home": {
+        "name": "NK Celje",
+        "short": "Celje"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "short": "Olympiacos"
+      },
+      "context": "Celje 28th (5 pts), Olympiacos 9th (10). Kick-off 18:45 CET (Pinnacle and Sports Mole; UEFA briefing implied 21:00). Celje are without the suspended Tutyskinas; Olympiacos without El Kaabi, Hezze, Puerta, Chiquinho, Bailey and Yazici (Sports Gambler, Sports Mole). No form: football-data.co.uk doesn't cover these leagues. Predicted XIs from Sports Mole.",
+      "news": [
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: El Kaabi (lower leg), Hezze (knee), Puerta (knee), Chiquinho, Bailey, Yazici.",
+          "src": "Sports Gambler, Sports Mole"
+        },
+        {
+          "team": "home",
+          "tag": "suspended",
+          "text": "Suspended: Tutyskinas.",
+          "src": "Sports Mole (8 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Celje 28th (5 pts), Olympiacos 9th (10). Celje league is paused until late January, so no weekend game to save legs for.",
+          "src": "Sports Mole"
+        }
+      ],
+      "lineups": {
+        "status": "predicted",
+        "source": "Sports Mole predicted XIs (8 Dec)",
+        "home": {
+          "xi": [
+            "Leban",
+            "Ivansek",
+            "Bejger",
+            "Zuzek",
+            "Avdyli",
+            "Zabukovnik",
+            "Seslar",
+            "Kvesic",
+            "Tusha",
+            "Kramer",
+            "Verbic"
+          ]
+        },
+        "away": {
+          "xi": [
+            "Ortega",
+            "Retsos",
+            "Samjlovic",
+            "Pirola",
+            "Onyemaechi",
+            "Freuler",
+            "Sa",
+            "Pedersen",
+            "Jota Silva",
+            "Martins",
+            "Gonzalez"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Gambler: Europa League injuries and suspensions (10 Dec 2026)",
+          "url": "https://www.sportsgambler.com/football/injuries-suspensions/uefa-europa-league"
+        },
+        {
+          "title": "UEFA: Europa League matchday 6 briefing (9 Dec 2026)",
+          "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/"
+        },
+        {
+          "title": "Sports Mole: Celje v Olympiacos preview (8 Dec 2026)",
+          "url": "https://www.sportsmole.co.uk/football/celje/europa-league/preview/celje-vs-olympiacos-prediction-team-news-lineups_610759.html"
+        }
+      ],
+      "preview": "Stakes: Olympiacos are 9th on ten points, one point off the top eight, after losing 4-2 at Milan; Celje are 28th on five and need points to climb into the top 24 (24th has six), and with their league paused until late January they have nothing to save legs for. Olympiacos travel without top scorer El Kaabi and midfielders Hezze, Puerta and Chiquinho, plus Bailey and Yazici; Celje lose Tutyskinas to a suspension. Price Olympiacos 66% (1.46), model 66% (fair 1.51), so no edge on the win; expected goals 0.86 to 2.14. Goals: over 2.5 is 1.67 and both teams to score is 52% (1.87). Corners: model expects about 9; under 9.5 corners 54% (1.75). Cards: the bookmaker's line is a low 2.5 to 3.5; model makes over 2.5 cards 68% (fair 1.46, Pinnacle 1.36), so skip. Bet builder: Olympiacos to win + over 2.5 goals (45%, fair 2.24). No value bet.",
+      "odds": {
+        "h": 7.22,
+        "d": 4.72,
+        "a": 1.46,
+        "ou": {
+          "0.5": [
+            1.042,
+            15.4
+          ],
+          "1.5": [
+            1.212,
+            4.58
+          ],
+          "2.5": [
+            1.671,
+            2.27
+          ],
+          "3.5": [
+            2.65,
+            1.502
+          ],
+          "4.5": [
+            4.89,
+            1.192
+          ]
+        },
+        "btts": [
+          1.869,
+          1.99
+        ],
+        "corners": {
+          "8.5": [
+            1.694,
+            2.17
+          ],
+          "9.5": [
+            2.08,
+            1.746
+          ]
+        },
+        "cards": {
+          "2.5": [
+            1.362,
+            2.94
+          ],
+          "3.5": [
+            1.877,
+            1.909
+          ],
+          "4.5": [
+            2.87,
+            1.377
+          ]
+        },
+        "ah": [
+          {
+            "line": 0.5,
+            "home": 2.88,
+            "away": 1.446
+          },
+          {
+            "line": 1,
+            "home": 2.21,
+            "away": 1.719
+          },
+          {
+            "line": 1.5,
+            "home": 1.689,
+            "away": 2.26
+          }
+        ],
+        "book": "Pinnacle via OddsPapi, 2026-12-10 16:50 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 6.15,
+          "d": 4.35,
+          "a": 1.52,
+          "ou": {
+            "0.5": [
+              1.02,
+              14.6
+            ],
+            "1.5": [
+              1.21,
+              4.45
+            ],
+            "2.5": [
+              1.68,
+              2.21
+            ],
+            "3.5": [
+              2.73,
+              1.46
+            ],
+            "4.5": [
+              5.1,
+              1.17
+            ],
+            "5.5": [
+              10.6,
+              1.05
+            ]
+          },
+          "btts": [
+            1.84,
+            2
+          ],
+          "corners": {
+            "9.5": [
+              1.97,
+              1.68
+            ]
+          },
+          "cards": {
+            "3.5": [
+              1.84,
+              1.8
+            ]
+          },
+          "text": "1X2 6.15/4.35/1.52, O/U 2.5 1.68/2.21"
+        }
+      }
+    },
+    {
       "id": "acm-sun",
       "competition": "UEFA Europa League, league phase matchday 6",
       "kickoff": "2026-12-10T20:00:00.000Z",
@@ -8486,170 +8691,6 @@
             ]
           },
           "text": "1X2 2.74/3.6/2.45, O/U 2.5 1.68/2.2"
-        }
-      }
-    },
-    {
-      "id": "nkc-oly",
-      "competition": "UEFA Europa League, league phase matchday 6",
-      "kickoff": "2026-12-10T20:00:00.000Z",
-      "home": {
-        "name": "NK Celje",
-        "short": "Celje"
-      },
-      "away": {
-        "name": "Olympiacos Piraeus",
-        "short": "Olympiacos"
-      },
-      "context": "Not priced yet: the 18:15 Warsaw odds run prices this game; until then the numbers are form-only, so don't bet from them. Celje have no listed absences; Olympiacos are without El Kaabi, Hezze, Puerta, Chiquinho (Sports Gambler, 10 Dec). No form: football-data.co.uk doesn't cover one or both of these leagues, so the model leans on the price once it arrives. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
-      "news": [
-        {
-          "team": "away",
-          "tag": "out",
-          "text": "Out: El Kaabi (lower leg), Hezze (knee), Puerta (knee), Chiquinho.",
-          "src": "Sports Gambler (10 Dec)"
-        }
-      ],
-      "lineups": {
-        "status": "pending",
-        "home": {
-          "xi": []
-        },
-        "away": {
-          "xi": []
-        }
-      },
-      "sources": [
-        {
-          "title": "Sports Gambler: Europa League injuries and suspensions (10 Dec 2026)",
-          "url": "https://www.sportsgambler.com/football/injuries-suspensions/uefa-europa-league"
-        },
-        {
-          "title": "UEFA: Europa League matchday 6 briefing (9 Dec 2026)",
-          "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/"
-        }
-      ],
-      "preview": "Olympiacos travel without top scorer El Kaabi and midfielders Hezze, Puerta and Chiquinho; Celje have no listed absences. The model's chances, most likely pick and any value bet appear here once the evening odds run prices the game; no value bet before that.",
-      "odds": {
-        "h": 7.22,
-        "d": 4.72,
-        "a": 1.46,
-        "ou": {
-          "0.5": [
-            1.042,
-            15.4
-          ],
-          "1.5": [
-            1.212,
-            4.58
-          ],
-          "2.5": [
-            1.671,
-            2.27
-          ],
-          "3.5": [
-            2.65,
-            1.502
-          ],
-          "4.5": [
-            4.89,
-            1.192
-          ]
-        },
-        "btts": [
-          1.869,
-          1.99
-        ],
-        "corners": {
-          "8.5": [
-            1.694,
-            2.17
-          ],
-          "9.5": [
-            2.08,
-            1.746
-          ]
-        },
-        "cards": {
-          "2.5": [
-            1.362,
-            2.94
-          ],
-          "3.5": [
-            1.877,
-            1.909
-          ],
-          "4.5": [
-            2.87,
-            1.377
-          ]
-        },
-        "ah": [
-          {
-            "line": 0.5,
-            "home": 2.88,
-            "away": 1.446
-          },
-          {
-            "line": 1,
-            "home": 2.21,
-            "away": 1.719
-          },
-          {
-            "line": 1.5,
-            "home": 1.689,
-            "away": 2.26
-          }
-        ],
-        "book": "Pinnacle via OddsPapi, 2026-12-10 16:50 UTC; lines Pinnacle lacks are AdmiralBet BA",
-        "local": {
-          "book": "AdmiralBet BA",
-          "h": 6.15,
-          "d": 4.35,
-          "a": 1.52,
-          "ou": {
-            "0.5": [
-              1.02,
-              14.6
-            ],
-            "1.5": [
-              1.21,
-              4.45
-            ],
-            "2.5": [
-              1.68,
-              2.21
-            ],
-            "3.5": [
-              2.73,
-              1.46
-            ],
-            "4.5": [
-              5.1,
-              1.17
-            ],
-            "5.5": [
-              10.6,
-              1.05
-            ]
-          },
-          "btts": [
-            1.84,
-            2
-          ],
-          "corners": {
-            "9.5": [
-              1.97,
-              1.68
-            ]
-          },
-          "cards": {
-            "3.5": [
-              1.84,
-              1.8
-            ]
-          },
-          "text": "1X2 6.15/4.35/1.52, O/U 2.5 1.68/2.21"
         }
       }
     },
