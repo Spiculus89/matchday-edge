@@ -1132,18 +1132,12 @@
         "name": "Crystal Palace",
         "short": "Crystal Palace"
       },
-      "context": "Jagiellonia 30th (4 pts), Crystal Palace 12th (8). Jagiellonia are without Montoia; Crystal Palace are without Sarr, Mitchell, Tomiyasu, Riad (Sports Gambler, 10 Dec). Jagiellonia score 1.5 and concede 1.3 per game over their last 20 league games, Crystal Palace 1.2 and 2.5 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "context": "Jagiellonia 30th (4 pts), Crystal Palace 12th (8). Crystal Palace are without Sarr, Mitchell, Riad (Sports Gambler, 10 Dec). Jagiellonia score 1.5 and concede 1.3 per game over their last 20 league games, Crystal Palace 1.2 and 2.5 over 20 (football-data.co.uk; different leagues, so the price matters more than the form). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
       "news": [
-        {
-          "team": "home",
-          "tag": "suspended",
-          "text": "Suspended: Montoia (yellow cards).",
-          "src": "Sports Gambler (10 Dec)"
-        },
         {
           "team": "away",
           "tag": "out",
-          "text": "Out: Sarr (groin), Mitchell, Tomiyasu (calf), Riad (knee).",
+          "text": "Out: Sarr (groin), Mitchell, Riad (knee). Tomiyasu starts.",
           "src": "Sports Gambler (10 Dec)"
         },
         {
@@ -1157,6 +1151,12 @@
           "tag": "info",
           "text": "Table: Jagiellonia 30th (4 pts), Crystal Palace 12th (8).",
           "src": "Sports Mole tables"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Confirmed XIs: Montoia starts for Jagiellonia (the Sports Gambler suspension was wrong) and Tomiyasu starts for Palace.",
+          "src": "ESPN confirmed lineups"
         }
       ],
       "lineups": {
@@ -1237,7 +1237,7 @@
           "sot": 3.95
         }
       },
-      "preview": "Stakes: Jagiellonia are 30th on four and need a win to stay in the play-off race (24th has six); Palace are 12th on eight and chasing the top eight under new coach Thomas Frank, who beat Real Sociedad 2-1 last time. Palace are without Sarr, Mitchell, Tomiyasu and Riad; Jagiellonia lose defender Montoia to a suspension. The price makes Palace 51% (1.88), but the model rates Jagiellonia's home side higher than that: expected goals 1.53 to 1.63. Value bet: Jagiellonia +0.5 Asian handicap (Jagiellonia or draw) 51.1% at 2.02, take it at 1.96 or better. Goals: both teams to score is a Lean at 61% (1.636); builder over 2.5 goals + both teams to score 52.6% (fair 1.90). Corners: model 9.3, under 9.5 57% (1.67). Cards: a scrappy, must-win home game; model 4.5, over 3.5 cards 62% (1.52).",
+      "preview": "Stakes: Jagiellonia are 30th on four and need a win to stay in the play-off race (24th has six); Palace are 12th on eight and chasing the top eight under new coach Thomas Frank, who beat Real Sociedad 2-1 last time. Palace are without Sarr, Mitchell and Riad (Tomiyasu starts); Montoia starts for Jagiellonia after all. The price makes Palace 51% (1.88), but the model rates Jagiellonia's home side higher than that: expected goals 1.53 to 1.63. Value bet: Jagiellonia +0.5 Asian handicap (Jagiellonia or draw) 51.1% at 2.02, take it at 1.96 or better. Goals: both teams to score is a Lean at 61% (1.636); builder over 2.5 goals + both teams to score 52.6% (fair 1.90). Corners: model 9.3, under 9.5 57% (1.67). Cards: a scrappy, must-win home game; model 4.5, over 3.5 cards 62% (1.52).",
       "odds": {
         "h": 4.02,
         "d": 3.96,
