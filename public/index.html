@@ -487,7 +487,10 @@
       daysEl.appendChild(b); return b;
     });
     var want = null; try { want = new URLSearchParams(location.search).get("day"); } catch (e) { /* old browser */ }
-    var start = all.filter(function (d) { return d.date === want; })[0] || days[0];
+    // Default to today's Warsaw date (the newest file is often tomorrow's automatic fallback), else the newest day not after today
+    var today = null; try { today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Warsaw" }); } catch (e) { /* old browser */ }
+    var start = all.filter(function (d) { return d.date === want; })[0] ||
+      (today && (all.filter(function (d) { return d.date === today; })[0] || days.filter(function (d) { return d.date <= today; })[0])) || days[0];
     return loadDay(start, buttons, false);
   }).catch(function () { app.innerHTML = '<div class="err">Could not load the match list. Reload the page to try again.</div>'; });
 })();
