@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-11T08:52:14Z",
-  "updateNote": "Morning update: 8 games (Bundesliga, Serie A, Ligue 1, LaLiga, Ekstraklasa, Super Lig, Superliga, Liga Portugal) with team news, predicted XIs for the top-five games (Rotowire for Serie A and LaLiga) and previews. No Premier League or European games today.",
+  "updated": "2026-12-11T14:55:26Z",
+  "updateNote": "In-depth previews (user request): table and stakes, team news, referee, likeliest scores, goals, corners and cards views and what to aim for in every game. No value bet on the card; the leans are Corum-Amedspor: both teams to score (Lean, 61%, 1.66+); Auxerre-Toulouse: Toulouse draw no bet (Lean, 64%); Auxerre-Toulouse: both teams to score (Lean, 57%, 1.76+). Each pick shows the minimum price worth backing: today's Pinnacle prices sit just below it almost everywhere, and Meridian often pays 5-10% less, so wait for a better price or keep stakes small.",
   "matches": [
     {
       "id": "cor-ame",
@@ -9,11 +9,11 @@
       "kickoff": "2026-12-11T17:00:00.000Z",
       "home": {
         "name": "Corum FK",
-        "short": "Corum FK"
+        "short": "Corum"
       },
       "away": {
         "name": "Amed Sportif Faaliyetler",
-        "short": "Amed Sportif"
+        "short": "Amedspor"
       },
       "context": "Amedspor are 4th on 27 points from 14 games; promoted Corum sit lower. Amed are without the suspended Dia Saba and Furkan Soyalp, known before the prices (Milli Gazete, 8 Dec). Corum score 1.64 and concede 2.07 a game over their 14 league games, Amed 2.21 and 1.36 (football-data.co.uk). Corners, fouls and cards from football-data.co.uk. Lineups pending.",
       "odds": {
@@ -241,7 +241,7 @@
           "redsPg": 0.21
         }
       },
-      "preview": "Amedspor are 4th and chasing the top three but miss the suspended Dia Saba and Furkan Soyalp; promoted Corum concede over two a game. Price Amed Sportif 35% (2.76), model 37% (fair 2.69). Likeliest pick: Over 1.5 goals 75% (fair 1.33, price 1.255). Goals: expected 1.49 to 1.68, over 2.5 54%, both teams to score 61%. Builder: Over 2.5 goals + Both teams to score 52% (fair 1.91). Lean: both teams to score at 1.641. No value bet."
+      "preview": "Amedspor (4th, 27 points from 14) are chasing the top three and have the better attack, 2.2 goals a game, while promoted Corum concede 2.1 a game. Amed lose the suspended Dia Saba and Furkan Soyalp, and eight more of their players are one booking from a ban.\nThe numbers: Pinnacle has Corum 37%, draw 28%, Amedspor 35% (2.64/3.46/2.76). The model's own view (the bar above) is 33%/25%/42%; anchored to the price, which is what the picks use, 36%/27%/37%. Expected goals 1.49 to 1.68; likeliest scores 1-1 (11%), 1-2 (9%), 2-1 (8%).\nGoals: over 2.5 54% (price 1.847, fair 1.85), under 3.5 65%, both teams to score 61% (price 1.641). Corners: about 9.6 expected (Corum 4.8, Amedspor 4.7), over 9.5 46%. Cards: about 4.9 expected, over 4.5 52%.\nWhat to expect: An open game in which both sides should score; the model rates Amed a little above the price, but not by enough for a bet.\nWhat to aim for: lean both teams to score 61% (price 1.641; worth backing from 1.66); likeliest single pick for accumulators Over 1.5 goals 75% (price 1.255; worth backing from 1.35); bet builder Over 2.5 goals + Both teams to score 52% (fair 1.91).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "uni-cfr",
@@ -249,11 +249,11 @@
       "kickoff": "2026-12-11T18:00:00.000Z",
       "home": {
         "name": "FC Universitatea Cluj",
-        "short": "Universitatea Cluj"
+        "short": "U Cluj"
       },
       "away": {
         "name": "FC CFR 1907 Cluj",
-        "short": "CFR 1907"
+        "short": "CFR Cluj"
       },
       "context": "Cluj derby. U Cluj are 4th on 32 points (33 scored, 24 conceded in 18), CFR 9th on 23 (23 and 24 in 18): form is season goals per game from the league table, since football-data.co.uk has no Romanian match data. No reliable team news found this morning. Lineups pending.",
       "odds": {
@@ -298,6 +298,30 @@
           "tag": "info",
           "text": "Table: U Cluj 4th (32 pts, 33-24 in 18), CFR Cluj 9th (23 pts, 23-24 in 18).",
           "src": "Dailysports table (to 7 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Macalou (shoulder, rest of the year). Doubtful: Aliev, Loosli. Coach Bergodi suspended; Cebotaru on the bench.",
+          "src": "Pariurix (9 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Suspended: Cordea (8 league goals, fourth booking). Doubtful: Bus (shoulder), goalkeeper Valceanu (knee).",
+          "src": "Pariurix (9 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "CFR face an 11-point deduction from the federation's licensing body (appeal pending) and have been in insolvency since August.",
+          "src": "Pariurix (9 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "This season: U Cluj won 3-1 in the league (8 Oct) and 3-1 in the cup. CFR's last win at Cluj Arena was in August 2023.",
+          "src": "Pariurix (9 Dec)"
         }
       ],
       "lineups": {
@@ -317,6 +341,10 @@
         {
           "title": "Dailysports: Romanian Liga I table 2026/27 (to 7 Dec)",
           "url": "https://dailysports.net/tournaments/romania-liga-i/table/"
+        },
+        {
+          "title": "Pariurix: Universitatea Cluj vs CFR Cluj preview (9 Dec 2026)",
+          "url": "https://pariurix.com/ponturi/fotbal/liga-1/universitatea-cluj-cfr-cluj-317398.html"
         }
       ],
       "form20": {
@@ -331,7 +359,7 @@
           "games": 18
         }
       },
-      "preview": "Cluj derby: U Cluj (4th) are nine points clear of CFR (9th); no team news found, and form is the season rate from the table. Price Universitatea Cluj 54% (1.729), model 54% (fair 1.85). Likeliest pick: Universitatea Cluj -0.5 (Asian handicap) 54% (fair 1.84, price 1.724). Goals: expected 1.80 to 1.08, over 2.5 53%, both teams to score 56%. Builder: Universitatea Cluj or draw + Under 3.5 goals 52% (fair 1.93). Form partly from another division or from the table only, so trust the price. No value bet."
+      "preview": "A Cluj derby with plenty going on. U Cluj (4th, 32 points) beat CFR twice this season, both 3-1, and Lukic has 9 league goals, but Macalou is out (shoulder), Aliev and Loosli are doubts and coach Bergodi serves a touchline ban. CFR (9th) are in insolvency, face an 11-point deduction under appeal, have one league win in seven, have lost 5 of 9 away and lose joint top scorer Cordea (8 goals) to suspension.\nThe numbers: Pinnacle has U Cluj 54%, draw 24%, CFR Cluj 22% (1.729/3.95/4.32). The model's own view (the bar above) is 54%/24%/22%; anchored to the price, which is what the picks use, 54%/24%/22%. Expected goals 1.80 to 1.08; likeliest scores 1-1 (11%), 1-0 (10%), 2-1 (10%).\nGoals: over 2.5 53% (price 1.769, fair 1.87), under 3.5 66%, both teams to score 56%. Corners: about 9.5 expected (U Cluj 5.4, CFR Cluj 4.2), over 9.5 46%. Cards: about 4.0 expected, over 4.5 38%.\nWhat to expect: U Cluj should have more of the ball and more corners; CFR's best hope is a scrappy, low-scoring night.\nWhat to aim for: likeliest single pick for accumulators U Cluj -0.5 (Asian handicap) 54% (price 1.724; worth backing from 1.86); bet builder U Cluj or draw + Under 3.5 goals 52% (fair 1.93).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "ham-sch",
@@ -339,11 +367,11 @@
       "kickoff": "2026-12-11T19:30:00.000Z",
       "home": {
         "name": "Hamburger SV",
-        "short": "Hamburger SV"
+        "short": "Hamburg"
       },
       "away": {
         "name": "Schalke 04",
-        "short": "Schalke 04"
+        "short": "Schalke"
       },
       "context": "Hamburg 11th (16 pts from 12), Schalke 16th (7 from 12) and in the relegation fight. No new absences reported. Rotowire's Bundesliga page showed an old week and statz.ai's predicted Hamburg XI named players not in the current squad, so lineups are pending (the Lineups Action reads ESPN's confirmed XIs before kick-off) and the player list uses season starts. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
@@ -424,10 +452,16 @@
           "src": "statz.ai (10 Dec)"
         },
         {
-          "team": "both",
-          "tag": "info",
-          "text": "No new injuries or suspensions reported in the previews.",
-          "src": "statz.ai (10 Dec)"
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Poulsen, Sambi Lokonga, Muheim, Remberg, Nadir, Amoako.",
+          "src": "The Football Faithful (10 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Wober, Schallenberg, Tanaka, Matriciani, Ebimbe, Vozar.",
+          "src": "The Football Faithful (10 Dec)"
         }
       ],
       "lineups": {
@@ -455,6 +489,14 @@
         {
           "title": "statz.ai: Hamburger SV vs Schalke 04 predictions and team news (10 Dec 2026)",
           "url": "https://statz.ai/news/19735084-hamburg-vs-schalke-predictions-betting-tips"
+        },
+        {
+          "title": "The Football Faithful: Hamburger SV vs Schalke 04 prediction (10 Dec 2026)",
+          "url": "https://thefootballfaithful.com/hamburger-sv-vs-schalke-04-prediction-odds-11-12-2026/"
+        },
+        {
+          "title": "t-online: HSV v Schalke match centre (table, referee)",
+          "url": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59396/hsv-schalke-bundesliga-im-liveticker.html"
         }
       ],
       "form20": {
@@ -981,7 +1023,12 @@
           "assists": 4
         }
       },
-      "preview": "Schalke are 16th with 7 points from 12 and need points; Hamburg sit 11th. No new absences reported, lineups pending. Price Hamburger SV 43% (2.28), model 42% (fair 2.36). Likeliest pick: Under 3.5 goals 65% (fair 1.55, price 1.46). Goals: expected 1.53 to 1.30, over 2.5 55%, both teams to score 60%. Builder: Over 2.5 goals + Both teams to score 45% (fair 2.21). Form partly from another division or from the table only, so trust the price. No value bet."
+      "preview": "Schalke are 16th with one win all season and the weakest attack in the league (6 goals in 12); Hamburg are 11th but leak two a game (12 scored, 25 conceded). Hamburg miss Poulsen, Sambi Lokonga, Muheim, Remberg, Nadir and Amoako; Schalke miss Wober, Schallenberg, Tanaka, Matriciani, Ebimbe and Vozar. Referee: Richard Hempel.\nThe numbers: Pinnacle has Hamburg 43%, draw 27%, Schalke 31% (2.28/3.63/3.16). The model's own view (the bar above) is 42%/26%/32%; anchored to the price, which is what the picks use, 42%/27%/31%. Expected goals 1.53 to 1.30; likeliest scores 1-1 (12%), 1-0 (9%), 2-1 (9%).\nGoals: over 2.5 55% (price 1.74, fair 1.83), under 3.5 65%, both teams to score 60% (price 1.602). Corners: about 10.0 expected (Hamburg 5.5, Schalke 4.5), over 9.5 50%. Cards: about 4.2 expected, over 3.5 56% (price 1.625).\nWhat to expect: The market still expects goals (over 2.5 at 1.74) because Hamburg's defence is so loose, but Schalke have only six goals all season, so a 1-0 or 1-1 is as likely as a shoot-out.\nWhat to aim for: likeliest single pick for accumulators Under 3.5 goals 65% (price 1.46; worth backing from 1.56); bet builder Over 2.5 goals + Both teams to score 45% (fair 2.21).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small.",
+      "referee": {
+        "name": "Richard Hempel",
+        "country": "GER",
+        "note": "Named by t-online's match centre. No card stats found."
+      }
     },
     {
       "id": "leg-pog",
@@ -989,11 +1036,11 @@
       "kickoff": "2026-12-11T19:30:00.000Z",
       "home": {
         "name": "Legia Warszawa",
-        "short": "Legia Warszawa"
+        "short": "Legia"
       },
       "away": {
         "name": "Pogon Szczecin",
-        "short": "Pogon Szczecin"
+        "short": "Pogon"
       },
       "context": "Ekstraklasa round 18. Legia are without Arsenic (season) and Kuchta is not in the squad; Pogon miss Wahlqvist and Mendy (Flashscore.pl). Form from football-data.co.uk (last 20 league games; no Polish corners or cards data). Lineups pending.",
       "odds": {
@@ -1044,6 +1091,12 @@
           "tag": "out",
           "text": "Out: Wahlqvist (knee), Mendy (thigh).",
           "src": "Flashscore.pl"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Legia 3rd (31 pts after 17), Pogon 6th (27). Last league meetings: Legia 1-0 (Jul 2026), Legia 2-0 (Apr 2026).",
+          "src": "E-TOTO (10 Dec)"
         }
       ],
       "lineups": {
@@ -1067,6 +1120,10 @@
         {
           "title": "Flashscore.pl: Legia Warszawa - Pogon Szczecin preview and predicted lineups (round 18)",
           "url": "https://www.flashscore.pl/wiadomosci/pi-ka-nozna-pko-bp-ekstraklasa-legia-warszawa-pogon-szczecin-gdzie-ogladac-transmisja-zapowiedz-przewidywane-sk-ady-i-kursy/p63aEbp4"
+        },
+        {
+          "title": "E-TOTO: Legia Warszawa - Pogon Szczecin preview (10 Dec 2026)",
+          "url": "https://blog.etoto.pl/legia-warszawa-pogon-szczecin-typy-i-kursy-11-12-2026-ekstraklasa/"
         }
       ],
       "form20": {
@@ -1091,7 +1148,7 @@
           "ga": 1.19
         }
       },
-      "preview": "Legia are without Arsenic for the season and Kuchta is not in the squad; Pogon miss Wahlqvist and Mendy. Price Legia Warszawa 51% (1.847), model 51% (fair 1.95). Likeliest pick: Legia Warszawa -0.5 (Asian handicap) 52% (fair 1.94, price 1.847). Goals: expected 1.68 to 1.05, over 2.5 52%, both teams to score 53%. Builder: Legia Warszawa or draw + Over 1.5 goals + Both teams to score 42% (fair 2.38). No value bet."
+      "preview": "Legia (3rd, 31 points, four off the top) host Pogon (6th, 27). Legia concede under a goal a game and won the last two league meetings 1-0 and 2-0; Pogon lost 0-2 at Gornik last time out and have won two of five. Legia miss Arsenic for the season, Pogon miss Wahlqvist and Mendy.\nThe numbers: Pinnacle has Legia 51%, draw 26%, Pogon 23% (1.847/3.71/4.09). The model's own view (the bar above) is 51%/26%/23%; anchored to the price, which is what the picks use, 51%/26%/23%. Expected goals 1.68 to 1.05; likeliest scores 1-1 (12%), 1-0 (11%), 2-1 (10%).\nGoals: over 2.5 52% (price 1.819, fair 1.92), under 3.5 67%, both teams to score 53%. Corners: about 9.5 expected (Legia 5.3, Pogon 4.2), over 9.5 46%. Cards: about 4.1 expected, over 4.5 38%.\nWhat to expect: A cagey, physical game that Legia are slight favourites to edge. There's no Polish corners or cards data, so those numbers are league averages: treat them loosely.\nWhat to aim for: likeliest single pick for accumulators Legia -0.5 (Asian handicap) 52% (price 1.847; worth backing from 1.96); bet builder Legia or draw + Over 1.5 goals + Both teams to score 42% (fair 2.38).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "udi-fro",
@@ -1099,11 +1156,11 @@
       "kickoff": "2026-12-11T19:45:00.000Z",
       "home": {
         "name": "Udinese Calcio",
-        "short": "Udinese Calcio"
+        "short": "Udinese"
       },
       "away": {
         "name": "Frosinone Calcio",
-        "short": "Frosinone Calcio"
+        "short": "Frosinone"
       },
       "context": "Udinese are without forwards Keinan Davis and I. Gueye plus Bertola, Piotrowski and Zanoli; promoted Frosinone miss Birligea, with Kvernadze doubtful (Rotowire, 11 Dec; known before the prices). Predicted XIs from Rotowire. Form, corners, fouls and cards from football-data.co.uk (Frosinone's last 20 partly from Serie B, so trust the price more than the form).",
       "odds": {
@@ -1209,6 +1266,12 @@
           "tag": "doubt",
           "text": "Doubtful: Kvernadze.",
           "src": "Rotowire (11 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Udinese 19th (9 pts, 14-30), Frosinone 6th (24 pts, 32-24). Udinese one home win in seven; Frosinone 19 of 24 points at home, one away win.",
+          "src": "Football Whispers (10 Dec)"
         }
       ],
       "lineups": {
@@ -1262,6 +1325,10 @@
         {
           "title": "Rotowire: Serie A predicted lineups and injuries (11 Dec 2026)",
           "url": "https://www.rotowire.com/soccer/lineups.php?league=SERI"
+        },
+        {
+          "title": "Football Whispers: Udinese vs Frosinone prediction (10 Dec 2026)",
+          "url": "https://footballwhispers.com/blog/udinese-vs-frosinone-prediction-11-12-2026/"
         }
       ],
       "form20": {
@@ -1743,7 +1810,7 @@
           "assists": 19
         }
       },
-      "preview": "Udinese are without forwards Keinan Davis and I. Gueye plus Zanoli and Bertola; promoted Frosinone miss Birligea, and the price makes them away favourites. Price Frosinone Calcio 42% (2.33), model 44% (fair 2.29). Likeliest pick: Over 2.5 cards 69% (fair 1.45, price 1.361). Goals: expected 1.40 to 1.88, over 2.5 60%, both teams to score 65%. Builder: Under 3.5 goals + BTTS: No 32% (fair 3.14). Form partly from another division or from the table only, so trust the price. No value bet."
+      "preview": "An odd price: Frosinone (6th, 24 points) are away favourites, yet 19 of their 24 points came at home and they have won once on the road. Udinese are 19th with 9 points, one home win in seven and 30 goals conceded, and are without Keinan Davis, I. Gueye, Zanoli, Bertola and Piotrowski. Frosinone have scored 32 in 14 and nine of their games had two or more first-half goals.\nThe numbers: Pinnacle has Udinese 32%, draw 26%, Frosinone 42% (3.01/3.72/2.33). The model's own view (the bar above) is 28%/24%/48%; anchored to the price, which is what the picks use, 31%/25%/44%. Expected goals 1.40 to 1.88; likeliest scores 1-1 (10%), 1-2 (9%), 0-1 (7%).\nGoals: over 2.5 60% (price 1.595, fair 1.67), under 3.5 59%, both teams to score 65% (price 1.5). Corners: about 11.5 expected (Udinese 5.6, Frosinone 5.9), over 11.5 45%. Cards: about 3.7 expected, over 2.5 68% (price 1.361).\nWhat to expect: Goals at both ends: Udinese have scored in four of their last five and Frosinone have kept one clean sheet in six away games.\nWhat to aim for: likeliest single pick for accumulators Over 2.5 cards 69% (price 1.361; worth backing from 1.47); long-shot bet builder Under 3.5 goals + BTTS: No 32% (fair 3.14).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "aja-tou",
@@ -1751,11 +1818,11 @@
       "kickoff": "2026-12-11T19:45:00.000Z",
       "home": {
         "name": "AJ Auxerre",
-        "short": "AJ Auxerre"
+        "short": "Auxerre"
       },
       "away": {
         "name": "Toulouse FC",
-        "short": "Toulouse FC"
+        "short": "Toulouse"
       },
       "context": "Auxerre 15th, one point above the relegation play-off place and winless in six (D3 L3); Toulouse 12th. Auxerre miss Diousse and Okoh, with Faivre, Loader, Danois and Sy doubts; Toulouse have Nicolaisen and Messali doubtful (Sports Mole, 11 Dec). Predicted XIs from Sports Mole (Rotowire's Ligue 1 page showed an old week). Form, corners, fouls and cards from football-data.co.uk.",
       "odds": {
@@ -1851,8 +1918,8 @@
         {
           "team": "both",
           "tag": "info",
-          "text": "Table: Auxerre 15th, a point above the play-off place; Toulouse 12th.",
-          "src": "Sports Mole (11 Dec)"
+          "text": "Table: Auxerre 15th (12 pts, 15-28 in 13), Toulouse 12th (17 pts, 19-19).",
+          "src": "t-online (11 Dec)"
         }
       ],
       "lineups": {
@@ -1906,6 +1973,10 @@
         {
           "title": "Sports Mole: Auxerre vs Toulouse prediction, team news, lineups (11 Dec 2026)",
           "url": "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-toulouse-prediction-team-news-lineups_610796.html"
+        },
+        {
+          "title": "t-online: Auxerre v Toulouse match centre (table, referee)",
+          "url": "https://www.t-online.de/sport/live-ticker/fussball/french-ligue-1/sdc_fm-58258/auxerre-toulouse-french-ligue-1-im-liveticker.html"
         }
       ],
       "form20": {
@@ -2348,7 +2419,12 @@
           "assists": 12
         }
       },
-      "preview": "Auxerre are 15th and winless in six, with Faivre, Loader, Danois and Sy all doubts; Toulouse (12th) have Nicolaisen and Messali doubtful. Price Toulouse FC 51% (1.892), model 50% (fair 1.99). Likeliest pick: Under 4.5 cards 62% (fair 1.61, price 1.529). Goals: expected 1.24 to 1.72, over 2.5 54%, both teams to score 57%. Builder: Toulouse FC or draw + Under 3.5 goals 48% (fair 2.10). Lean: Toulouse FC draw no bet, both teams to score at 1.714. No value bet."
+      "preview": "Auxerre (15th, 12 points, 15 scored and 28 conceded in 13) are winless in six and sit a point above the relegation play-off place; Toulouse (12th, 17 points, 19-19) have drawn five of 13. Auxerre's doubts (Faivre, Loader, Danois, Sy) are mostly attackers. Referee: Willy Delajod.\nThe numbers: Pinnacle has Auxerre 23%, draw 25%, Toulouse 51% (4.14/3.82/1.892). The model's own view (the bar above) is 27%/25%/48%; anchored to the price, which is what the picks use, 24%/25%/50%. Expected goals 1.24 to 1.72; likeliest scores 1-1 (11%), 1-2 (10%), 0-1 (9%).\nGoals: over 2.5 54% (price 1.8, fair 1.86), under 3.5 65%, both teams to score 57% (price 1.714). Corners: about 9.6 expected (Auxerre 5.2, Toulouse 4.4), over 9.5 46%. Cards: about 4.1 expected, over 3.5 55% (price 1.606).\nWhat to expect: Toulouse are the better side, but Auxerre's need for points and Toulouse's draws make the draw-no-bet the safer way in than the straight win.\nWhat to aim for: lean Toulouse draw no bet 64% (no price yet, fair 1.56); lean both teams to score 57% (price 1.714; worth backing from 1.76); likeliest single pick for accumulators Under 4.5 cards 62% (price 1.529; worth backing from 1.63); bet builder Toulouse or draw + Under 3.5 goals 48% (fair 2.10).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small.",
+      "referee": {
+        "name": "Willy Delajod",
+        "country": "FRA",
+        "note": "Named by t-online's match centre. No card stats found."
+      }
     },
     {
       "id": "elc-sev",
@@ -2356,11 +2432,11 @@
       "kickoff": "2026-12-11T20:00:00.000Z",
       "home": {
         "name": "Elche CF",
-        "short": "Elche CF"
+        "short": "Elche"
       },
       "away": {
         "name": "Sevilla FC",
-        "short": "Sevilla FC"
+        "short": "Sevilla"
       },
       "context": "Elche miss the suspended Buonanotte plus de Santiago and R. Sanchez; Sevilla are without Carmona, Marcao, Alfon and Sierra (Rotowire, 11 Dec; known before the prices). Predicted XIs from Rotowire. Form, corners, fouls and cards from football-data.co.uk.",
       "odds": {
@@ -2450,6 +2526,12 @@
           "tag": "out",
           "text": "Out: Carmona, Marcao, Alfon, Sierra.",
           "src": "Rotowire (11 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Elche 19th (11 pts, 17-26 in 15), Sevilla 5th (25 pts, 28-23). Sevilla: 15.2 fouls and 3.27 yellow cards a game, both second-most in LaLiga.",
+          "src": "LaLiga, statz.ai (11 Dec)"
         }
       ],
       "lineups": {
@@ -2503,6 +2585,14 @@
         {
           "title": "Rotowire: La Liga predicted lineups and injuries (11 Dec 2026)",
           "url": "https://www.rotowire.com/soccer/lineups.php?league=LIGA"
+        },
+        {
+          "title": "LaLiga: Elche CF v Sevilla FC match page (officials, table)",
+          "url": "https://www.laliga.com/en-ID/match/temporada-2026-2027-laliga-ea-sports-elche-cf-sevilla-fc-16"
+        },
+        {
+          "title": "statz.ai: Elche vs Sevilla predictions (fouls and cards)",
+          "url": "https://statz.ai/news/19732589-elche-vs-sevilla-predictions-betting-tips"
         }
       ],
       "form20": {
@@ -3027,7 +3117,12 @@
           "assists": 14
         }
       },
-      "preview": "Elche miss the suspended Buonanotte; Sevilla are without Marcao, Carmona, Alfon and Sierra. Price Sevilla FC 49% (1.961), model 49% (fair 2.03). Likeliest pick: Over 1.5 goals 72% (fair 1.39, price 1.302). Goals: expected 1.11 to 1.65, over 2.5 50%, both teams to score 54%. Builder: Sevilla FC or draw + Under 3.5 goals 52% (fair 1.93). No value bet."
+      "preview": "Elche are 19th (11 points, two wins in 15) and have lost four of their last five; Sevilla are 5th and flying, three straight wins including 6-1 against Malaga and 4-2 at Real Sociedad. Fer Nino (6 goals) carries Elche's threat. Elche miss the suspended Buonanotte; Sevilla miss Marcao, Carmona, Alfon and Sierra.\nThe numbers: Pinnacle has Elche 24%, draw 27%, Sevilla 49% (4.03/3.63/1.961). The model's own view (the bar above) is 25%/26%/49%; anchored to the price, which is what the picks use, 24%/26%/49%. Expected goals 1.11 to 1.65; likeliest scores 1-1 (12%), 0-1 (10%), 1-2 (10%).\nGoals: over 2.5 50% (price 1.97, fair 2.00), under 3.5 69%, both teams to score 54% (price 1.813). Corners: about 9.3 expected (Elche 4.9, Sevilla 4.4), over 9.5 43%. Cards: about 5.5 expected, over 4.5 60% (price 1.574).\nWhat to expect: Sevilla are the side in form but still less than an even-money shot (49%), and it should be a feisty game: they commit the second-most fouls in LaLiga (15.2 a game) and collect the second-most yellow cards (3.27 a game), though the cards price (over 4.5 at 1.574) already reflects that.\nWhat to aim for: likeliest single pick for accumulators Over 1.5 goals 72% (price 1.302; worth backing from 1.4); bet builder Sevilla or draw + Under 3.5 goals 52% (fair 1.93).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small.",
+      "referee": {
+        "name": "Jon Ander Gonzalez Esteban",
+        "country": "ESP",
+        "note": "Listed first of the six officials on laliga.com's match page (roles not shown). No card stats found."
+      }
     },
     {
       "id": "aca-aro",
@@ -3035,7 +3130,7 @@
       "kickoff": "2026-12-11T20:15:00.000Z",
       "home": {
         "name": "Academico de Viseu FC",
-        "short": "Academico de"
+        "short": "Academico Viseu"
       },
       "away": {
         "name": "FC Arouca",
@@ -3118,6 +3213,10 @@
         {
           "title": "The Football Faithful: Academico Viseu vs Arouca prediction (11 Dec 2026)",
           "url": "https://thefootballfaithful.com/academico-viseu-vs-arouca-prediction-odds-11-12-2026/"
+        },
+        {
+          "title": "A Bola: referees for matchday 14 (9 Dec 2026)",
+          "url": "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101"
         }
       ],
       "form20": {
@@ -3160,7 +3259,12 @@
           "redsPg": 0.1
         }
       },
-      "preview": "Arouca (5th) visit Academico de Viseu (8th), who have lost four of their last five; Arouca miss Puche and Galovic. Price Arouca 38% (2.52), model 38% (fair 2.62). Likeliest pick: Arouca +0.5 (Asian handicap) 66% (fair 1.52, price 1.429). Goals: expected 1.21 to 1.33, over 2.5 48%, both teams to score 52%. Builder: Over 1.5 goals + Both teams to score 52% (fair 1.91). No value bet."
+      "preview": "Promoted Academico de Viseu (8th, 20 points from 13) have lost four of their last five; Arouca (5th, 21) have won one of their last five themselves and miss Puche and Galovic. Referee: Carlos Macedo.\nThe numbers: Pinnacle has Academico Viseu 33%, draw 29%, Arouca 38% (2.9/3.28/2.52). The model's own view (the bar above) is 33%/28%/39%; anchored to the price, which is what the picks use, 33%/29%/38%. Expected goals 1.21 to 1.33; likeliest scores 1-1 (13%), 0-1 (10%), 1-0 (10%).\nGoals: over 2.5 48% (price 1.97, fair 2.07), under 3.5 70%, both teams to score 52%. Corners: about 9.3 expected (Academico Viseu 5.2, Arouca 4.1), over 9.5 43%. Cards: about 5.5 expected, over 4.5 60%.\nWhat to expect: Two sides out of form, so a tight game: 1-1 is the likeliest score and under 3.5 goals is about 70% likely, but at 1.32 it is priced below fair (1.43).\nWhat to aim for: likeliest single pick for accumulators Arouca +0.5 (Asian handicap) 66% (price 1.429; worth backing from 1.54); bet builder Over 1.5 goals + Both teams to score 52% (fair 1.91).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small.",
+      "referee": {
+        "name": "Carlos Macedo",
+        "country": "POR",
+        "note": "Appointed for matchday 14 (A Bola). No card stats found."
+      }
     }
   ]
 }
