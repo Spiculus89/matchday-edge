@@ -2,7 +2,7 @@ name: Lineups
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "*/20 11-21 * * *"   # every 20 minutes, 12:00-22:59 Warsaw (winter): ESPN posts starters about an hour before kick-off
+    - cron: "7,27,47 11-21 * * *"   # every 20 minutes, 12:00-22:59 Warsaw (winter): ESPN posts starters about an hour before kick-off. Off the hour: GitHub delays or drops busy :00 schedules (it ran about once a day on */20)
 permissions:
   contents: write
 concurrency: { group: lineups, cancel-in-progress: false }
