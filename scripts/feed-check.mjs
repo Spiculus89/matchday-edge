@@ -7,7 +7,7 @@ const date = process.argv[2] || new Date().toLocaleDateString("en-CA", { timeZon
 const day = JSON.parse(fs.readFileSync(`public/data/${date}.json`, "utf8"));
 const html = fs.readFileSync("public/index.html", "utf8");
 const code = html.slice(html.indexOf("  var SLUGS = ["), html.indexOf("  function stat(comp, names)"));
-const ctx = {}; vm.runInNewContext(code + "\nthis.slugFor = slugFor; this.sameSide = sameSide;", ctx);
+const ctx = {}; vm.runInNewContext(code + "\nthis.slugFor = slugFor; this.sameGame = sameGame;", ctx);
 const boards = {};
 const get = async (u) => { try { const r = await fetch(u, { signal: AbortSignal.timeout(20000) }); return r.ok ? r.json() : null; } catch (e) { return null; } };
 let found = 0;
@@ -19,7 +19,7 @@ for (const m of day.matches) {
   if (!(k in boards)) boards[k] = ((await get(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${ymd}`)) || {}).events || null;
   const evs = boards[k];
   if (!evs) { console.log(`--  ${m.id}: ${slug} scoreboard unavailable`); continue; }
-  const ev = evs.find((e) => { const t = ((e.competitions || [])[0] || {}).competitors || [], h = t.find((x) => x.homeAway === "home"), a = t.find((x) => x.homeAway === "away"); return h && a && ctx.sameSide(h.team.displayName, m.home) && ctx.sameSide(a.team.displayName, m.away); });
+  const ev = evs.find((e) => { const t = ((e.competitions || [])[0] || {}).competitors || [], h = t.find((x) => x.homeAway === "home"), a = t.find((x) => x.homeAway === "away"); return h && a && ctx.sameGame(h.team.displayName, a.team.displayName, m); });
   if (ev) { found++; console.log(`ok  ${m.id}: ${slug} ${ev.name}`); continue; }
   console.log(`--  ${m.id}: not matched on ${slug} (${m.home.name} v ${m.away.name}); ESPN has: ${evs.map((e) => e.shortName || e.name).join(" | ") || "no games"}`);
 }

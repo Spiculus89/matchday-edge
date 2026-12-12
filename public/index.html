@@ -343,6 +343,17 @@
   function key(s) { var k = norm(s); return ALIAS[k] || k; }
   function sameTeam(a, b) { a = key(a); b = key(b); return !!a && !!b && (a === b || a.indexOf(b) >= 0 || b.indexOf(a) >= 0); }
   function sameSide(espnName, t) { return sameTeam(espnName, t.name) || (t.short && sameTeam(espnName, t.short)); }
+  // looser: a shared 5-letter word start ("Erzurum BB" v "Erzurumspor"); only used when the other side matches exactly
+  var COMMON = /^(united|athletic|atletico|sporting|club|city|real|calcio|stade|olympique|borussia|deportivo|racing|dinamo|dynamo|spartak|lokomotiv|union)$/;
+  function words(s) { return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().split(/[^a-z]+/).filter(function (w) { return w.length >= 5 && !COMMON.test(w); }); }
+  function looseSide(espnName, t) {
+    var a = words(espnName), b = words(t.name).concat(words(t.short));
+    return a.some(function (x) { return b.some(function (y) { return x.slice(0, 5) === y.slice(0, 5); }); });
+  }
+  function sameGame(hName, aName, m) {
+    var h = sameSide(hName, m.home), a = sameSide(aName, m.away);
+    return (h && a) || (h && looseSide(aName, m.away)) || (a && looseSide(hName, m.home));
+  }
   function stat(comp, names) {
     var list = comp.statistics || [];
     for (var i = 0; i < list.length; i++) if (names.indexOf(list[i].name) >= 0) { var v = parseFloat(list[i].displayValue != null ? list[i].displayValue : list[i].value); if (!isNaN(v)) return v; }
@@ -357,7 +368,7 @@
         var ev = (j.events || []).filter(function (e) {
           var c = (e.competitions || [])[0] || {}, t = c.competitors || [];
           var h = t.filter(function (x) { return x.homeAway === "home"; })[0], a = t.filter(function (x) { return x.homeAway === "away"; })[0];
-          return h && a && sameSide(h.team.displayName, m.home) && sameSide(a.team.displayName, m.away);
+          return h && a && sameGame(h.team.displayName, a.team.displayName, m);
         })[0];
         if (!ev) throw new Error("match not in feed");
         var c = ev.competitions[0], h = c.competitors.filter(function (x) { return x.homeAway === "home"; })[0], a = c.competitors.filter(function (x) { return x.homeAway === "away"; })[0];
