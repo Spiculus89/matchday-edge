@@ -14,3 +14,5 @@ jobs:
         with: { node-version: 20 }
       - name: Live snapshot from ESPN through the live model
         run: node scripts/live-espn.mjs ${{ github.event.inputs.date }}
+      - name: Which games the page's live feed finds on ESPN
+        run: node scripts/feed-check.mjs ${{ github.event.inputs.date }}

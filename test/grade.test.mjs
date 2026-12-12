@@ -102,6 +102,10 @@ test("league slugs for the site's competitions", () => {
   assert.equal(leagueSlug("LaLiga (Spain)"), "esp.1");
   assert.equal(leagueSlug("UAE Pro League (United Arab Emirates)"), "uae.1");
   assert.equal(leagueSlug("Belgian Pro League (Belgium)"), "bel.1");
+  assert.equal(leagueSlug("Superliga (Romania)"), "rou.1");
+  assert.equal(leagueSlug("1st Division (Cyprus)"), "cyp.1");
+  assert.equal(leagueSlug("Superliga (Denmark)"), "den.1");
+  assert.equal(leagueSlug("Super League (Switzerland)"), "sui.1");
 });
 
 test("the picks the page showed come out in the track-record format", () => {

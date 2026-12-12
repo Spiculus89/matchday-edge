@@ -53,7 +53,7 @@ const SLUGS = [
   [/coupe de france/i, "fra.coupe_de_france"], [/ligue 2/i, "fra.2"], [/ligue 1|france/i, "fra.1"],
   [/eredivisie|netherlands/i, "ned.1"], [/portugal|primeira/i, "por.1"], [/belgi|pro league/i, "bel.1"], [/s[uü]per lig|turk/i, "tur.1"],
   [/ekstraklasa|poland/i, "pol.1"], [/greece|greek/i, "gre.1"], [/austria/i, "aut.1"], [/swiss|switzerland/i, "sui.1"], [/denmark|danish/i, "den.1"],
-  [/norway|eliteserien/i, "nor.1"], [/sweden|allsvenskan/i, "swe.1"]
+  [/norway|eliteserien/i, "nor.1"], [/sweden|allsvenskan/i, "swe.1"], [/romania/i, "rou.1"], [/cyprus/i, "cyp.1"]
 ];
 export function leagueSlug(competition) { for (const [re, s] of SLUGS) if (re.test(competition || "")) return s; return null; }
 
