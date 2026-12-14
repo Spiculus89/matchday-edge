@@ -1,8 +1,7 @@
 {
   "date": "2026-12-14",
-  "updated": "2026-12-13T23:04:18.843Z",
-  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
-  "skeleton": true,
+  "updated": "2026-12-14T08:55:10.879Z",
+  "updateNote": "Morning update: 10 games (Serie A, LaLiga, Premier League, Super Lig, Ekstraklasa, NB I, Romania, Cyprus) with form, team news, Hull v Spurs predicted XIs from Rotowire and in-depth previews. No value bets. Leans: Pafos v Karmiotissa: Pafos (68%); Juventus v Monza: Juventus (65%).",
   "matches": [
     {
       "id": "gaz-bes",
@@ -10,13 +9,13 @@
       "kickoff": "2026-12-14T17:00:00.000Z",
       "home": {
         "name": "Gaziantep FK",
-        "short": "Gaziantep FK"
+        "short": "Gaziantep"
       },
       "away": {
         "name": "Besiktas Istanbul",
-        "short": "Besiktas Istanbul"
+        "short": "Besiktas"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Gaziantep 17th (8 pts, 2-2-10 in 14) v Besiktas 4th (29 pts, 9-2-3); Gaziantep have lost six in a row. No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 5.89,
         "d": 4.82,
@@ -165,7 +164,26 @@
           "text": "1X2 5.1/4.65/1.57, O/U 2.5 1.52/2.48"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Gaziantep 17th (8 pts, GD -14), Besiktas 4th (29 pts, GD +17) after 14 games.",
+          "src": "KickOff Super Lig preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Form: six straight defeats (0-2 Konyaspor, 1-2 Amed, 0-1 Genclerbirligi, 0-2 Kasimpasa, 0-2 Trabzonspor, 1-3 Erzurumspor).",
+          "src": "KickOff Super Lig preview (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Form: unbeaten in six (6-2 Samsunspor, 1-1 Galatasaray, 4-2 Konyaspor, 3-0 Genclerbirligi, 2-2 Kasimpasa, 2-0 Istanbulspor).",
+          "src": "KickOff Super Lig preview (14 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -177,7 +195,7 @@
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
         },
         {
@@ -187,6 +205,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "KickOff: Gaziantep FK vs Besiktas stats and form",
+          "url": "https://www.kickoff.co.uk/turkish-super-lig-predictions-stats-odds/gaziantep-fk-vs-besiktas/"
         }
       ],
       "form20": {
@@ -716,7 +738,12 @@
           "goals": 33,
           "assists": 23
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Gaziantep are 17th on 8 points (2-2-10, goal difference -14) and have lost six in a row, scoring two goals in that run. Besiktas are 4th on 29 (9-2-3, +17) and unbeaten in six, including a 6-2 win over Samsunspor and a 1-1 draw with Galatasaray. No team news or referee was published in the sources found. Gaziantep have averaged 0.7 goals a game over their last 20 league games against Besiktas' 2.4.",
+        "expect": "Besiktas should win; the price and the model agree on about two in three. Gaziantep's attack is the weakest part of the game, so a two-goal Besiktas win (0-2 or 1-2) is the likeliest shape."
+      },
+      "preview": "Gaziantep are 17th on 8 points (2-2-10, goal difference -14) and have lost six in a row, scoring two goals in that run. Besiktas are 4th on 29 (9-2-3, +17) and unbeaten in six, including a 6-2 win over Samsunspor and a 1-1 draw with Galatasaray. No team news or referee was published in the sources found. Gaziantep have averaged 0.7 goals a game over their last 20 league games against Besiktas' 2.4.\nThe numbers: Pinnacle has Gaziantep 16%, draw 20%, Besiktas 64% (5.89/4.82/1.52). The model's own view (the bar above) is 15%/20%/65%; anchored to the price, which is what the picks use, 16%/20%/64%. Expected goals 1.00 to 2.24; likeliest scores 1-2 (10%), 0-2 (10%), 1-1 (9%).\nGoals: over 2.5 62% (price 1.531, fair 1.62), under 3.5 58%, both teams to score 58% (price 1.653). Corners: about 9.8 expected (Gaziantep 4.8, Besiktas 4.9), over 9.5 48%. Cards: about 4.1 expected, over 4.5 38%.\nWhat to expect: Besiktas should win; the price and the model agree on about two in three. Gaziantep's attack is the weakest part of the game, so a two-goal Besiktas win (0-2 or 1-2) is the likeliest shape.\nWhat to aim for: likeliest single pick for accumulators Besiktas to win 64% (price 1.52; worth backing from 1.58); bet builder Besiktas to win + Over 2.5 goals 47% (fair 2.13).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "paf-kar",
@@ -724,13 +751,13 @@
       "kickoff": "2026-12-14T17:00:00.000Z",
       "home": {
         "name": "Pafos FC",
-        "short": "Pafos FC"
+        "short": "Pafos"
       },
       "away": {
         "name": "Karmiotissa FC",
-        "short": "Karmiotissa FC"
+        "short": "Karmiotissa"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Pafos 6th (23 pts, 17-9 in 13) v bottom side Karmiotissa (6 pts, 8-29), who have lost five in a row. No team news found; lineups pending. Form is season goals per game from the league table (no football-data.co.uk data for this league).",
       "odds": {
         "h": 1.198,
         "d": 6.59,
@@ -853,7 +880,20 @@
           "text": "1X2 1.2/6.45/12.3, O/U 2.5 1.48/2.53"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Pafos 6th (23 pts, 6-5-2, 17-9), Karmiotissa 14th and last (6 pts, 1-3-9, 8-29) after 13 games.",
+          "src": "footballpredictions.ai Cyprus table (14 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Form: Pafos WDLWW, Karmiotissa LLLLL; Pafos have won 7 of the last 8 meetings.",
+          "src": "footballpredictions.ai Cyprus table (14 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -865,10 +905,31 @@
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "footballpredictions.ai: Pafos vs Karmiotissa (table and form)",
+          "url": "https://footballpredictions.ai/football-predictions/pafos-vs-karmiotissa-predictions-tips-14-dec-2026/"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.31,
+          "ga": 0.69,
+          "games": 13
+        },
+        "away": {
+          "gf": 0.62,
+          "ga": 2.23,
+          "games": 13
+        }
+      },
+      "previewNotes": {
+        "stakes": "Pafos are 6th on 23 points (6-5-2) and have conceded only 9 in 13, against bottom side Karmiotissa (6 points, 1-3-9, 8-29), who have lost five in a row. Pafos have won 7 of the last 8 meetings. No team news or referee was found.",
+        "expect": "A one-sided game: Pafos are about 78% to win and Karmiotissa score 0.6 a game, so a home win to nil such as 2-0 or 1-0 is the likeliest result."
+      },
+      "preview": "Pafos are 6th on 23 points (6-5-2) and have conceded only 9 in 13, against bottom side Karmiotissa (6 points, 1-3-9, 8-29), who have lost five in a row. Pafos have won 7 of the last 8 meetings. No team news or referee was found.\nThe numbers: Pinnacle has Pafos 78%, draw 14%, Karmiotissa 8% (1.198/6.59/11.54). The model's own view (the bar above) is 78%/15%/6%; anchored to the price, which is what the picks use, 78%/15%/8%. Expected goals 2.44 to 0.58; likeliest scores 2-0 (15%), 1-0 (12%), 3-0 (12%).\nGoals: over 2.5 60% (price 1.495, fair 1.66), under 3.5 60%, both teams to score 41% (price 2.2). Corners: about 9.6 expected (Pafos 6.0, Karmiotissa 3.6), over 9.5 46%. Cards: about 3.8 expected, over 4.5 33%.\nWhat to expect: A one-sided game: Pafos are about 78% to win and Karmiotissa score 0.6 a game, so a home win to nil such as 2-0 or 1-0 is the likeliest result.\nWhat to aim for: lean Pafos 68% (no price yet, fair 1.47); likeliest single pick for accumulators Both teams to score: No 59% (price 1.636; worth backing from 1.73); bet builder Pafos to win + Over 2.5 goals 52% (fair 1.92).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "ata-gen",
@@ -876,13 +937,13 @@
       "kickoff": "2026-12-14T17:30:00.000Z",
       "home": {
         "name": "Atalanta BC",
-        "short": "Atalanta BC"
+        "short": "Atalanta"
       },
       "away": {
         "name": "Genoa CFC",
-        "short": "Genoa CFC"
+        "short": "Genoa"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Atalanta 10th (19 pts) v Genoa 11th (17 pts); Atalanta without Raspadori and Hien, Genoa without Ostigard, Nuredini and Colombo. Rotowire's Serie A page still shows October, so team news is from Squawka; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 1.847,
         "d": 3.91,
@@ -945,7 +1006,38 @@
         },
         "book": "Pinnacle via OddsPapi, 2026-12-14 07:02 UTC"
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Atalanta 10th (19 pts, 5-4-5), Genoa 11th (17 pts, 5-2-7) after 14 games.",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Unbeaten in four (1-0 Monza, 4-4 Inter, 2-1 at Lecce, 2-2 at Lazio); conceded in 12 of 14 league games; Krstovic has 9 of their 25 goals.",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Raspadori (thigh), Hien (hamstring).",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Doubt: Carnesecchi (knee).",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Ostigard (illness), Nuredini (ACL), Colombo (ACL).",
+          "src": "Squawka preview (14 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -957,7 +1049,7 @@
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
         },
         {
@@ -967,6 +1059,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Squawka: Atalanta vs Genoa preview (14 Dec 2026)",
+          "url": "https://www.squawka.com/en/news/previews/atalanta-vs-genoa-predictions-betting-tips-14-12-26/"
         }
       ],
       "form20": {
@@ -1499,7 +1595,12 @@
           "goals": 15,
           "assists": 12
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Atalanta are 10th on 19 points (5-4-5) and unbeaten in four, but have conceded in 12 of 14 league games; Krstovic has nine of their 25 goals. Genoa are 11th on 17 (5-2-7) after a 2-2 draw with Torino. Atalanta are without Raspadori and Hien with Carnesecchi a doubt; Genoa miss Ostigard, Nuredini and Colombo. No referee was named.",
+        "expect": "Atalanta are about 52% favourites at home; with their leaky defence and Genoa scoring about once a game, a 2-1 or 1-1 is the likeliest shape and under 3.5 goals the safer side of the total."
+      },
+      "preview": "Atalanta are 10th on 19 points (5-4-5) and unbeaten in four, but have conceded in 12 of 14 league games; Krstovic has nine of their 25 goals. Genoa are 11th on 17 (5-2-7) after a 2-2 draw with Torino. Atalanta are without Raspadori and Hien with Carnesecchi a doubt; Genoa miss Ostigard, Nuredini and Colombo. No referee was named.\nThe numbers: Pinnacle has Atalanta 52%, draw 25%, Genoa 23% (1.847/3.91/4.24). The model's own view (the bar above) is 52%/24%/23%; anchored to the price, which is what the picks use, 52%/25%/23%. Expected goals 1.80 to 1.14; likeliest scores 1-1 (11%), 2-1 (10%), 1-0 (9%).\nGoals: over 2.5 56% (price 1.704, fair 1.79), under 3.5 63%, both teams to score 57%. Corners: about 10.3 expected (Atalanta 5.6, Genoa 4.7), over 10.5 43%. Cards: about 3.6 expected, over 2.5 67% (price 1.395).\nWhat to expect: Atalanta are about 52% favourites at home; with their leaky defence and Genoa scoring about once a game, a 2-1 or 1-1 is the likeliest shape and under 3.5 goals the safer side of the total.\nWhat to aim for: likeliest single pick for accumulators Under 4.5 cards 69% (price 1.357; worth backing from 1.46); bet builder Atalanta or draw + Under 3.5 goals 50% (fair 2.01).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "asc-pet",
@@ -1507,13 +1608,13 @@
       "kickoff": "2026-12-14T17:30:00.000Z",
       "home": {
         "name": "ASC Otelul Galati",
-        "short": "ASC Otelul"
+        "short": "Otelul Galati"
       },
       "away": {
         "name": "FC Petrolul Ploiesti",
-        "short": "Petrolul Ploiesti"
+        "short": "Petrolul"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Otelul 13th (16 pts, 20-29 in 18) v Petrolul 7th (30 pts, 21-20). No absences reported; lineups pending. Form is season goals per game from the league table (no football-data.co.uk data for this league).",
       "odds": {
         "h": 2.17,
         "d": 3.47,
@@ -1657,7 +1758,26 @@
           "text": "1X2 2.2/3.3/3.4, O/U 2.5 1.86/1.87"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Otelul 13th (16 pts, 3-7-8, 20-29), Petrolul 7th (30 pts, 9-3-6, 21-20) after 18 games.",
+          "src": "Futbol24 Liga I table and Mediapronos preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Form: lost 0-3 at Dinamo last time; one win in five (1-0 UTA) with two 1-1 draws.",
+          "src": "Futbol24 Liga I table and Mediapronos preview (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Form: three wins in five (1-0 UTA, 1-0 Dinamo, 2-1 Sepsi), lost 0-1 to Craiova last time; scored in six straight away games.",
+          "src": "Futbol24 Liga I table and Mediapronos preview (14 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -1669,10 +1789,35 @@
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "Futbol24: Liga I 2026-27 scores and table",
+          "url": "https://www.futbol24.com/national/Romania/Liga-I/2026-2027"
+        },
+        {
+          "title": "Mediapronos: Otelul Galati vs Petrolul Ploiesti preview",
+          "url": "https://mediapronos.com/pronostic-sc-otelul-galati-fc-petrolul-ploiesti-compo-probable-14-12/"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.11,
+          "ga": 1.61,
+          "games": 18
+        },
+        "away": {
+          "gf": 1.17,
+          "ga": 1.11,
+          "games": 18
+        }
+      },
+      "previewNotes": {
+        "stakes": "Otelul are 13th on 16 points (3-7-8, 20-29 in 18) and lost 0-3 at Dinamo last time; Petrolul are 7th on 30 (9-3-6, 21-20), have won three of five and scored in six straight away games. No absences or referee were reported. Otelul have drawn seven of their 18 games.",
+        "expect": "The price makes Otelul slight home favourites despite the table, but the model sees a tight, low-scoring game: 1-1 is the likeliest score and under 3.5 goals the likeliest outcome."
+      },
+      "preview": "Otelul are 13th on 16 points (3-7-8, 20-29 in 18) and lost 0-3 at Dinamo last time; Petrolul are 7th on 30 (9-3-6, 21-20), have won three of five and scored in six straight away games. No absences or referee were reported. Otelul have drawn seven of their 18 games.\nThe numbers: Pinnacle has Otelul Galati 44%, draw 28%, Petrolul 28% (2.17/3.47/3.41). The model's own view (the bar above) is 41%/28%/31%; anchored to the price, which is what the picks use, 43%/28%/29%. Expected goals 1.40 to 1.20; likeliest scores 1-1 (12%), 1-0 (10%), 0-1 (9%).\nGoals: over 2.5 50% (price 1.925, fair 2.02), under 3.5 70%, both teams to score 55% (price 1.714). Corners: about 9.8 expected (Otelul Galati 5.2, Petrolul 4.5), over 9.5 48%. Cards: about 4.2 expected, over 4.5 40%.\nWhat to expect: The price makes Otelul slight home favourites despite the table, but the model sees a tight, low-scoring game: 1-1 is the likeliest score and under 3.5 goals the likeliest outcome.\nWhat to aim for: likeliest single pick for accumulators Under 3.5 goals 70% (price 1.337; worth backing from 1.45); bet builder Under 3.5 goals + BTTS: No 44% (fair 2.26).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "gks-zag",
@@ -1680,13 +1825,13 @@
       "kickoff": "2026-12-14T18:00:00.000Z",
       "home": {
         "name": "GKS Piast Gliwice",
-        "short": "GKS Piast"
+        "short": "Piast Gliwice"
       },
       "away": {
         "name": "Zaglebie Lubin",
         "short": "Zaglebie Lubin"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Piast 6th (28 pts) v Zaglebie 4th (29 pts), both after 17 games. No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 2.1,
         "d": 3.65,
@@ -1822,7 +1967,20 @@
           "text": "1X2 2.14/3.4/3.36, O/U 2.5 1.79/2"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Piast Gliwice 6th (28 pts, GD +6), Zaglebie Lubin 4th (29 pts, GD +2) after 17 games.",
+          "src": "KickOff Ekstraklasa preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Piast have not beaten any of the five teams above them this season and conceded in all five of those games.",
+          "src": "KickOff Ekstraklasa preview (14 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -1834,12 +1992,16 @@
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
         },
         {
           "title": "football-data.co.uk results and match stats (Piast Gliwice, Zaglebie: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "KickOff: Piast Gliwice vs Zaglebie Lubin stats",
+          "url": "https://www.kickoff.co.uk/polish-ekstraklasa-predictions-stats-odds/gks-piast-gliwice-vs-kghm-zaglebie-lubin/"
         }
       ],
       "form20": {
@@ -1863,7 +2025,12 @@
           "gf": 1.24,
           "ga": 1.12
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Piast are 6th on 28 points and Zaglebie 4th on 29 after 17 games, so the winner moves into the top four. Piast have not beaten any of the five sides above them this season and conceded in all of those games. No team news or referee was found.",
+        "expect": "An even game between two mid-table sides with modest attacks; Piast are slight home favourites, and a 1-1 or a one-goal home win with under 3.5 goals is the likeliest shape."
+      },
+      "preview": "Piast are 6th on 28 points and Zaglebie 4th on 29 after 17 games, so the winner moves into the top four. Piast have not beaten any of the five sides above them this season and conceded in all of those games. No team news or referee was found.\nThe numbers: Pinnacle has Piast Gliwice 46%, draw 26%, Zaglebie Lubin 28% (2.1/3.65/3.5). The model's own view (the bar above) is 45%/27%/28%; anchored to the price, which is what the picks use, 46%/26%/28%. Expected goals 1.56 to 1.19; likeliest scores 1-1 (12%), 1-0 (10%), 2-1 (9%).\nGoals: over 2.5 54% (price 1.757, fair 1.86), under 3.5 66%, both teams to score 56% (price 1.69). Corners: about 10.9 expected (Piast Gliwice 5.9, Zaglebie Lubin 5.0), over 10.5 49%. Cards: about 4.1 expected, over 4.5 39%.\nWhat to expect: An even game between two mid-table sides with modest attacks; Piast are slight home favourites, and a 1-1 or a one-goal home win with under 3.5 goals is the likeliest shape.\nWhat to aim for: likeliest single pick for accumulators Under 3.5 goals 66% (price 1.436; worth backing from 1.54); bet builder Over 2.5 goals + Both teams to score 43% (fair 2.32).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "acs-csu",
@@ -1871,13 +2038,13 @@
       "kickoff": "2026-12-14T18:00:00.000Z",
       "home": {
         "name": "ACS Champions FC Arges",
-        "short": "ACS Champions"
+        "short": "FC Arges"
       },
       "away": {
         "name": "CS Universitatea Craiova",
-        "short": "CS Universitatea"
+        "short": "U Craiova"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Arges 12th (20 pts, 11-17 in 18) v leaders U Craiova (42 pts, 44-13), a point clear of Rapid. No absences reported; lineups pending. Form is season goals per game from the league table (no football-data.co.uk data for this league).",
       "odds": {
         "h": 5.55,
         "d": 3.45,
@@ -2013,7 +2180,20 @@
           "text": "1X2 5.55/3.45/1.72, O/U 2.5 2.08/1.69"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Arges 12th (20 pts, 5-5-8, 11-17), Craiova 1st (42 pts, 13-3-2, 44-13); Rapid 2nd on 41 and Dinamo 3rd on 39 after 19 games.",
+          "src": "Futbol24 Liga I table and Mediapronos preview (14 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Form (latest first): Arges DWDWL, Craiova WWWLW; Craiova scored 3+ in three of their last five away games.",
+          "src": "Futbol24 Liga I table and Mediapronos preview (14 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -2025,10 +2205,35 @@
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "Futbol24: Liga I 2026-27 scores and table",
+          "url": "https://www.futbol24.com/national/Romania/Liga-I/2026-2027"
+        },
+        {
+          "title": "Mediapronos: FC Arges vs Universitatea Craiova preview",
+          "url": "https://mediapronos.com/pronostic-fc-arges-pitesti-universitatea-craiova-compo-probable-14-12/"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 0.61,
+          "ga": 0.94,
+          "games": 18
+        },
+        "away": {
+          "gf": 2.44,
+          "ga": 0.72,
+          "games": 18
+        }
+      },
+      "previewNotes": {
+        "stakes": "Leaders U Craiova (42 points, 13-3-2, 44-13 in 18) can go four clear of Rapid, who drew 2-2 with UTA on Sunday. Arges are 12th on 20 (5-5-8) with one of the league's weakest attacks (11 goals in 18) but a tight defence (17 conceded). Craiova have won four of their last five and scored three or more in three of their last five away games. No absences or referee were reported.",
+        "expect": "Craiova should win, but Arges' low-scoring games keep the total down: 0-1 and 0-2 are the likeliest scores and under 3.5 goals is about 74%."
+      },
+      "preview": "Leaders U Craiova (42 points, 13-3-2, 44-13 in 18) can go four clear of Rapid, who drew 2-2 with UTA on Sunday. Arges are 12th on 20 (5-5-8) with one of the league's weakest attacks (11 goals in 18) but a tight defence (17 conceded). Craiova have won four of their last five and scored three or more in three of their last five away games. No absences or referee were reported.\nThe numbers: Pinnacle has FC Arges 17%, draw 28%, U Craiova 55% (5.55/3.45/1.72). The model's own view (the bar above) is 16%/26%/57%; anchored to the price, which is what the picks use, 17%/27%/56%. Expected goals 0.73 to 1.59; likeliest scores 0-1 (16%), 0-2 (12%), 1-1 (11%).\nGoals: over 2.5 45% (price 2.08, fair 2.24), under 3.5 74%, both teams to score 44% (price 2.07). Corners: about 9.8 expected (FC Arges 4.6, U Craiova 5.2), over 9.5 48%. Cards: about 4.0 expected, over 4.5 37%.\nWhat to expect: Craiova should win, but Arges' low-scoring games keep the total down: 0-1 and 0-2 are the likeliest scores and under 3.5 goals is about 74%.\nWhat to aim for: likeliest single pick for accumulators U Craiova to win 56% (price 1.72; worth backing from 1.81); bet builder U Craiova to win + Under 3.5 goals 43% (fair 2.33).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "fer-pus",
@@ -2036,13 +2241,13 @@
       "kickoff": "2026-12-14T18:30:00.000Z",
       "home": {
         "name": "Ferencvarosi Budapest",
-        "short": "Ferencvarosi Budapest"
+        "short": "Ferencvaros"
       },
       "away": {
         "name": "Puskas Akademia FC Felcsut",
         "short": "Puskas Akademia"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Leaders Ferencvaros (32 pts, 28-13 in 16) v Puskas Akademia 5th (25 pts, 24-24); Debrecen drew level on 32 with Sunday's 2-1 win at MTK. No team news found; lineups pending. Form is season goals per game from the league table (no football-data.co.uk data for this league).",
       "odds": {
         "h": 1.456,
         "d": 5.14,
@@ -2187,7 +2392,20 @@
           "text": "1X2 1.44/4.65/6.25, O/U 2.5 1.46/2.55"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Ferencvaros 1st (32 pts, 9-5-2, 28-13), Puskas Akademia 5th (25 pts, 8-1-7, 24-24) after 16 games; Debrecen level with Ferencvaros on 32 after one more game.",
+          "src": "footballpredictions.ai NB I table (13 Dec) plus 13 Dec results"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Form: Ferencvaros WWWLW, Puskas LDLWL; Puskas have scored in each of their last five but conceded 12.",
+          "src": "footballpredictions.ai NB I table (13 Dec) plus 13 Dec results"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -2199,10 +2417,31 @@
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "footballpredictions.ai: Ferencvaros vs Puskas Akademia (table and form)",
+          "url": "https://footballpredictions.ai/football-predictions/ferencvarosi-tc-vs-puskas-academy-predictions-tips-14-dec-2026/"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.75,
+          "ga": 0.81,
+          "games": 16
+        },
+        "away": {
+          "gf": 1.5,
+          "ga": 1.5,
+          "games": 16
+        }
+      },
+      "previewNotes": {
+        "stakes": "Ferencvaros lead on 32 points (9-5-2, 28-13 in 16) but Debrecen drew level by winning 2-1 at MTK on Sunday. Puskas Akademia are 5th on 25 (8-1-7, 24-24) and have scored in each of their last five while conceding 12. No team news or referee was found.",
+        "expect": "Ferencvaros are about 65% to win at home; Puskas' habit of scoring keeps both teams to score near even, and a 2-0 or 2-1 home win is the likeliest result."
+      },
+      "preview": "Ferencvaros lead on 32 points (9-5-2, 28-13 in 16) but Debrecen drew level by winning 2-1 at MTK on Sunday. Puskas Akademia are 5th on 25 (8-1-7, 24-24) and have scored in each of their last five while conceding 12. No team news or referee was found.\nThe numbers: Pinnacle has Ferencvaros 65%, draw 19%, Puskas Akademia 16% (1.456/5.14/5.88). The model's own view (the bar above) is 64%/21%/15%; anchored to the price, which is what the picks use, 65%/19%/16%. Expected goals 2.18 to 0.97; likeliest scores 2-0 (10%), 2-1 (10%), 1-0 (9%).\nGoals: over 2.5 61% (price 1.507, fair 1.63), under 3.5 58%, both teams to score 55% (price 1.729). Corners: about 10.9 expected (Ferencvaros 6.4, Puskas Akademia 4.5), over 10.5 48%. Cards: about 3.9 expected, over 4.5 36%.\nWhat to expect: Ferencvaros are about 65% to win at home; Puskas' habit of scoring keeps both teams to score near even, and a 2-0 or 2-1 home win is the likeliest result.\nWhat to aim for: likeliest single pick for accumulators Ferencvaros to win 65% (price 1.456; worth backing from 1.55); bet builder Ferencvaros to win + Over 2.5 goals 45% (fair 2.21).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "juv-mon",
@@ -2210,13 +2449,13 @@
       "kickoff": "2026-12-14T19:45:00.000Z",
       "home": {
         "name": "Juventus Turin",
-        "short": "Juventus Turin"
+        "short": "Juventus"
       },
       "away": {
         "name": "AC Monza",
         "short": "Monza"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Juventus 7th (24 pts) v Monza 14th (13 pts); Juve without Yildiz, Locatelli, Thuram, Cabal and the suspended Kolo Muani. Rotowire's Serie A page still shows October, so team news is from Squawka; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 1.39,
         "d": 5.1,
@@ -2292,7 +2531,44 @@
         },
         "book": "Pinnacle via OddsPapi, 2026-12-14 07:02 UTC"
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Juventus 7th (24 pts, 7-3-4), Monza 14th (13 pts, 4-1-9) after 14 games.",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Beat Udinese 4-0 after a 3-0 loss at Como; all five home league wins came by two or more goals.",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Yildiz (broken foot), Locatelli and K. Thuram (knee), Cabal (groin), Grabara (ACL); Kolo Muani suspended (two games).",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Beat Como 2-0 after a 4-0 loss at Roma; lost six of the last seven away games and conceded 20 in seven away.",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Ngonge (muscle), Ciurria.",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Doubt: Lucchesi (knee, 50%), Birindelli (toe).",
+          "src": "Squawka preview (14 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -2304,7 +2580,7 @@
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
         },
         {
@@ -2314,6 +2590,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Squawka: Juventus vs Monza preview (14 Dec 2026)",
+          "url": "https://www.squawka.com/en/news/previews/juventus-vs-monza-predictions-betting-tips-14-12-26/"
         }
       ],
       "form20": {
@@ -2845,7 +3125,12 @@
           "goals": 21,
           "assists": 14
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Juventus are 7th on 24 points (7-3-4) after beating Udinese 4-0, and all five of their home league wins have come by two goals or more. Monza are 14th on 13 (4-1-9) and have lost six of their last seven away games, conceding 20 in seven away. Juventus are without Yildiz, Locatelli, K. Thuram, Cabal and the suspended Kolo Muani; Monza miss Ngonge, with Lucchesi and Birindelli doubts. No referee was named.",
+        "expect": "Juventus should win, about 69% after anchoring; the absences thin their attack, which is why the price is no shorter, and 2-0 or 1-0 are the likeliest scores."
+      },
+      "preview": "Juventus are 7th on 24 points (7-3-4) after beating Udinese 4-0, and all five of their home league wins have come by two goals or more. Monza are 14th on 13 (4-1-9) and have lost six of their last seven away games, conceding 20 in seven away. Juventus are without Yildiz, Locatelli, K. Thuram, Cabal and the suspended Kolo Muani; Monza miss Ngonge, with Lucchesi and Birindelli doubts. No referee was named.\nThe numbers: Pinnacle has Juventus 70%, draw 19%, Monza 12% (1.39/5.1/8.36). The model's own view (the bar above) is 66%/20%/13%; anchored to the price, which is what the picks use, 69%/19%/12%. Expected goals 2.13 to 0.85; likeliest scores 2-0 (12%), 1-0 (11%), 2-1 (10%).\nGoals: over 2.5 55% (price 1.735, fair 1.81), under 3.5 64%, both teams to score 48% (price 2.08). Corners: about 10.3 expected (Juventus 6.3, Monza 4.0), over 10.5 43%. Cards: about 3.1 expected, over 2.5 58% (price 1.662).\nWhat to expect: Juventus should win, about 69% after anchoring; the absences thin their attack, which is why the price is no shorter, and 2-0 or 1-0 are the likeliest scores.\nWhat to aim for: lean Juventus 65% (no price yet, fair 1.54); likeliest single pick for accumulators Juventus to win 69% (price 1.39; worth backing from 1.47); bet builder Juventus to win + Over 2.5 goals 44% (fair 2.25).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "hul-tot",
@@ -2857,9 +3142,9 @@
       },
       "away": {
         "name": "Tottenham Hotspur",
-        "short": "Tottenham Hotspur"
+        "short": "Tottenham"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Hull 11th (21 pts, 19-14 in 14) v Tottenham 12th (20 pts, 16-13); Spurs without Savio, Mudryk, Odobert and Xavi Simons, Hull without Morita, Stroud and Iroegbunam. Referee Tony Harrington. Team news and predicted XIs from Rotowire. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 4.21,
         "d": 3.66,
@@ -2935,19 +3220,75 @@
         },
         "book": "Pinnacle via OddsPapi, 2026-12-14 07:02 UTC"
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Hull 11th (21 pts, 5-6-3, 19-14), Tottenham 12th (20 pts, 5-5-4, 16-13) after 14 games.",
+          "src": "t-online match centre (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Iroegbunam, Matazo, Morita, Stroud, Targett.",
+          "src": "Rotowire predicted XIs (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Questionable: Gelhardt, Vaz.",
+          "src": "Rotowire predicted XIs (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Savio, Mudryk, Odobert, Xavi Simons.",
+          "src": "Rotowire predicted XIs (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Questionable: Tel.",
+          "src": "Rotowire predicted XIs (14 Dec)"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "Rotowire predicted XIs (14 Dec)",
         "home": {
-          "xi": []
+          "xi": [
+            "Konstantinos Tzolakis",
+            "Ryan Giles",
+            "Semi Ajayi",
+            "John Egan",
+            "Nobel Mendy",
+            "Brooke Norton-Cuffy",
+            "Sorba Thomas",
+            "Regan Slater",
+            "Lucas Gourna-Douath",
+            "Mohamed Belloumi",
+            "Oliver McBurnie"
+          ]
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Antonín Kinsky",
+            "Andy Robertson",
+            "Jan Paul van Hecke",
+            "Micky van de Ven",
+            "Pedro Porro",
+            "Rodrigo Bentancur",
+            "Sandro Tonali",
+            "Luca Williams-Barnett",
+            "James Maddison",
+            "Mohammed Kudus",
+            "Dominic Solanke"
+          ]
         }
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
         },
         {
@@ -2957,6 +3298,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Rotowire: Premier League predicted lineups (14 Dec 2026)",
+          "url": "https://www.rotowire.com/soccer/lineups.php"
+        },
+        {
+          "title": "t-online: Hull v Tottenham match centre (table, referee)",
+          "url": "https://www.t-online.de/sport/live-ticker/fussball/premier-league/sdc_fm-58667/hull-tottenham-premier-league-im-liveticker.html"
         }
       ],
       "form20": {
@@ -3005,7 +3354,7 @@
           {
             "name": "Konstantinos Tzolakis",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -3018,7 +3367,7 @@
           {
             "name": "John Egan",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 7,
             "goals": 0,
             "assists": 0,
@@ -3031,7 +3380,7 @@
           {
             "name": "Semi Ajayi",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 9,
             "goals": 1,
             "assists": 0,
@@ -3042,22 +3391,48 @@
             "mins": 1213
           },
           {
-            "name": "Lewie Coyle",
+            "name": "Ryan Giles",
             "pos": "DF",
-            "start": 0.9,
-            "shots": 6,
+            "start": 0.85,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.1,
+            "sot90": 0,
+            "fouls90": 0.21,
+            "tackles90": 1.55,
+            "mins": 871
+          },
+          {
+            "name": "Brooke Norton-Cuffy",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 3,
             "goals": 0,
             "assists": 0,
-            "shots90": 0.59,
-            "sot90": 0.2,
-            "fouls90": 0.59,
-            "tackles90": 1.08,
-            "mins": 913
+            "shots90": 0.77,
+            "sot90": 0.26,
+            "fouls90": 1.8,
+            "tackles90": 2.57,
+            "mins": 350
+          },
+          {
+            "name": "Nobel Mendy",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 8,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.82,
+            "sot90": 0.41,
+            "fouls90": 1.33,
+            "tackles90": 1.83,
+            "mins": 883
           },
           {
             "name": "Regan Slater",
             "pos": "MF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 11,
             "goals": 1,
             "assists": 2,
@@ -3068,9 +3443,22 @@
             "mins": 1214
           },
           {
+            "name": "Lucas Gourna-Douath",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 3,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.62,
+            "sot90": 0.21,
+            "fouls90": 1.65,
+            "tackles90": 3.3,
+            "mins": 436
+          },
+          {
             "name": "Oliver McBurnie",
             "pos": "FW",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 16,
             "goals": 6,
             "assists": 3,
@@ -3082,74 +3470,9 @@
             "mins": 1152
           },
           {
-            "name": "Nobel Mendy",
-            "pos": "DF",
-            "start": 0.84,
-            "shots": 8,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.82,
-            "sot90": 0.41,
-            "fouls90": 1.33,
-            "tackles90": 1.83,
-            "mins": 883
-          },
-          {
-            "name": "Mohamed Belloumi",
-            "pos": "FW",
-            "start": 0.84,
-            "shots": 32,
-            "goals": 4,
-            "assists": 3,
-            "shots90": 2.98,
-            "sot90": 0.84,
-            "fouls90": 1.21,
-            "tackles90": 2.61,
-            "mins": 966
-          },
-          {
-            "name": "Elliot Stroud",
-            "pos": "MF",
-            "start": 0.76,
-            "shots": 6,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.76,
-            "sot90": 0.25,
-            "fouls90": 1.27,
-            "tackles90": 2.04,
-            "mins": 706
-          },
-          {
-            "name": "Ryan Giles",
-            "pos": "DF",
-            "start": 0.69,
-            "shots": 1,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.1,
-            "sot90": 0,
-            "fouls90": 0.21,
-            "tackles90": 1.55,
-            "mins": 871
-          },
-          {
-            "name": "Matt Crooks",
-            "pos": "MF",
-            "start": 0.62,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.43,
-            "sot90": 0.14,
-            "fouls90": 2.46,
-            "tackles90": 2.74,
-            "mins": 623
-          },
-          {
             "name": "Sorba Thomas",
             "pos": "FW",
-            "start": 0.48,
+            "start": 0.85,
             "shots": 11,
             "goals": 1,
             "assists": 1,
@@ -3160,35 +3483,22 @@
             "mins": 557
           },
           {
-            "name": "Lucas Herrington",
-            "pos": "DF",
-            "start": 0.34,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.2,
-            "sot90": 0,
-            "fouls90": 0.81,
-            "tackles90": 1.63,
-            "mins": 443
-          },
-          {
-            "name": "Lucas Gourna-Douath",
-            "pos": "MF",
-            "start": 0.34,
-            "shots": 3,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 0.62,
-            "sot90": 0.21,
-            "fouls90": 1.65,
-            "tackles90": 3.3,
-            "mins": 436
+            "name": "Mohamed Belloumi",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 32,
+            "goals": 4,
+            "assists": 3,
+            "shots90": 2.98,
+            "sot90": 0.84,
+            "fouls90": 1.21,
+            "tackles90": 2.61,
+            "mins": 966
           },
           {
             "name": "Tim Iroegbunam",
             "pos": "MF",
-            "start": 0.34,
+            "start": 0.15,
             "shots": 6,
             "goals": 1,
             "assists": 0,
@@ -3199,22 +3509,31 @@
             "mins": 404
           },
           {
-            "name": "Brooke Norton-Cuffy",
-            "pos": "DF",
-            "start": 0.26,
-            "shots": 3,
+            "name": "Elliot Stroud",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 6,
             "goals": 0,
+            "assists": 1,
+            "shots90": 0.76,
+            "sot90": 0.25,
+            "fouls90": 1.27,
+            "tackles90": 2.04,
+            "mins": 706
+          },
+          {
+            "name": "Joe Gelhardt",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 9,
+            "goals": 1,
             "assists": 0,
-            "shots90": 0.77,
-            "sot90": 0.26,
-            "fouls90": 1.8,
-            "tackles90": 2.57,
-            "mins": 350
+            "mins": 128
           },
           {
             "name": "Mohamed-Ali Cho",
             "pos": "FW",
-            "start": 0.26,
+            "start": 0.15,
             "shots": 9,
             "goals": 1,
             "assists": 0,
@@ -3223,22 +3542,13 @@
             "fouls90": 0.85,
             "tackles90": 0.57,
             "mins": 316
-          },
-          {
-            "name": "Joe Gelhardt",
-            "pos": "FW",
-            "start": 0.12,
-            "shots": 9,
-            "goals": 1,
-            "assists": 0,
-            "mins": 128
           }
         ],
         "away": [
           {
             "name": "Antonín Kinsky",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -3249,48 +3559,9 @@
             "mins": 1260
           },
           {
-            "name": "Jan Paul van Hecke",
-            "pos": "DF",
-            "start": 0.9,
-            "shots": 14,
-            "goals": 2,
-            "assists": 0,
-            "shots90": 1.04,
-            "sot90": 0.37,
-            "fouls90": 1.11,
-            "tackles90": 1.19,
-            "mins": 1215
-          },
-          {
-            "name": "Sandro Tonali",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 19,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 1.49,
-            "sot90": 0.24,
-            "fouls90": 1.1,
-            "tackles90": 2.43,
-            "mins": 1147
-          },
-          {
-            "name": "Micky van de Ven",
-            "pos": "DF",
-            "start": 0.84,
-            "shots": 6,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.54,
-            "sot90": 0,
-            "fouls90": 0.63,
-            "tackles90": 0.89,
-            "mins": 1006
-          },
-          {
             "name": "Andy Robertson",
             "pos": "DF",
-            "start": 0.76,
+            "start": 0.85,
             "shots": 5,
             "goals": 0,
             "assists": 4,
@@ -3301,74 +3572,9 @@
             "mins": 875
           },
           {
-            "name": "Archie Gray",
-            "pos": "MF",
-            "start": 0.76,
-            "shots": 7,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.7,
-            "sot90": 0.2,
-            "fouls90": 1.3,
-            "tackles90": 1.81,
-            "mins": 897
-          },
-          {
-            "name": "Omar Marmoush",
-            "pos": "FW",
-            "start": 0.76,
-            "shots": 24,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 2.57,
-            "sot90": 0.64,
-            "fouls90": 1.71,
-            "tackles90": 0.96,
-            "mins": 841
-          },
-          {
-            "name": "Mohammed Kudus",
-            "pos": "MF",
-            "start": 0.62,
-            "shots": 17,
-            "goals": 1,
-            "assists": 3,
-            "shots90": 1.83,
-            "sot90": 0.32,
-            "fouls90": 1.18,
-            "tackles90": 1.4,
-            "mins": 838
-          },
-          {
-            "name": "Mateus Fernandes",
-            "pos": "MF",
-            "start": 0.62,
-            "shots": 12,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.55,
-            "sot90": 0.26,
-            "fouls90": 2.59,
-            "tackles90": 4.01,
-            "mins": 696
-          },
-          {
-            "name": "Dominic Solanke",
-            "pos": "FW",
-            "start": 0.62,
-            "shots": 23,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 2.82,
-            "sot90": 0.98,
-            "fouls90": 1.84,
-            "tackles90": 0.86,
-            "mins": 734
-          },
-          {
             "name": "Pedro Porro",
             "pos": "DF",
-            "start": 0.55,
+            "start": 0.85,
             "shots": 16,
             "goals": 0,
             "assists": 1,
@@ -3379,35 +3585,35 @@
             "mins": 559
           },
           {
-            "name": "Rodrigo Bentancur",
-            "pos": "MF",
-            "start": 0.48,
-            "shots": 4,
-            "goals": 0,
+            "name": "Jan Paul van Hecke",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 14,
+            "goals": 2,
             "assists": 0,
-            "shots90": 0.61,
-            "sot90": 0.31,
-            "fouls90": 2.29,
-            "tackles90": 3.06,
-            "mins": 589
+            "shots90": 1.04,
+            "sot90": 0.37,
+            "fouls90": 1.11,
+            "tackles90": 1.19,
+            "mins": 1215
           },
           {
-            "name": "Mathys Tel",
-            "pos": "FW",
-            "start": 0.48,
-            "shots": 13,
-            "goals": 1,
+            "name": "Micky van de Ven",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 6,
+            "goals": 0,
             "assists": 0,
-            "shots90": 2.43,
-            "sot90": 0.37,
-            "fouls90": 1.68,
-            "tackles90": 0.37,
-            "mins": 482
+            "shots90": 0.54,
+            "sot90": 0,
+            "fouls90": 0.63,
+            "tackles90": 0.89,
+            "mins": 1006
           },
           {
             "name": "James Maddison",
             "pos": "MF",
-            "start": 0.41,
+            "start": 0.85,
             "shots": 13,
             "goals": 3,
             "assists": 0,
@@ -3418,9 +3624,83 @@
             "mins": 401
           },
           {
+            "name": "Rodrigo Bentancur",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.61,
+            "sot90": 0.31,
+            "fouls90": 2.29,
+            "tackles90": 3.06,
+            "mins": 589
+          },
+          {
+            "name": "Sandro Tonali",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 19,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.49,
+            "sot90": 0.24,
+            "fouls90": 1.1,
+            "tackles90": 2.43,
+            "mins": 1147
+          },
+          {
+            "name": "Mohammed Kudus",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 17,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 1.83,
+            "sot90": 0.32,
+            "fouls90": 1.18,
+            "tackles90": 1.4,
+            "mins": 838
+          },
+          {
+            "name": "Luca Williams-Barnett",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.32,
+            "sot90": 1.33,
+            "fouls90": 0.66,
+            "tackles90": 1.66,
+            "mins": 271
+          },
+          {
+            "name": "Dominic Solanke",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 23,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 2.82,
+            "sot90": 0.98,
+            "fouls90": 1.84,
+            "tackles90": 0.86,
+            "mins": 734
+          },
+          {
+            "name": "Ben Davies",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "mins": 22
+          },
+          {
             "name": "Conor Gallagher",
             "pos": "MF",
-            "start": 0.41,
+            "start": 0.15,
             "shots": 10,
             "goals": 1,
             "assists": 0,
@@ -3431,43 +3711,56 @@
             "mins": 471
           },
           {
-            "name": "Destiny Udogie",
-            "pos": "DF",
-            "start": 0.34,
-            "shots": 0,
-            "goals": 0,
+            "name": "Archie Gray",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 7,
+            "goals": 1,
             "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 1.38,
-            "tackles90": 1.65,
-            "mins": 327
+            "shots90": 0.7,
+            "sot90": 0.2,
+            "fouls90": 1.3,
+            "tackles90": 1.81,
+            "mins": 897
           },
           {
-            "name": "Sávio",
+            "name": "Lucas Bergvall",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 3,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.15,
+            "sot90": 0.77,
+            "fouls90": 1.92,
+            "tackles90": 2.69,
+            "mins": 234
+          },
+          {
+            "name": "Omar Marmoush",
             "pos": "FW",
-            "start": 0.34,
-            "shots": 9,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 2.28,
-            "sot90": 0.76,
-            "fouls90": 1.26,
-            "tackles90": 0,
-            "mins": 356
+            "start": 0.15,
+            "shots": 24,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 2.57,
+            "sot90": 0.64,
+            "fouls90": 1.71,
+            "tackles90": 0.96,
+            "mins": 841
           },
           {
-            "name": "Marcos Senesi",
-            "pos": "DF",
-            "start": 0.26,
-            "shots": 0,
-            "goals": 0,
+            "name": "Mathys Tel",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 13,
+            "goals": 1,
             "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 1.43,
-            "tackles90": 3.44,
-            "mins": 314
+            "shots90": 2.43,
+            "sot90": 0.37,
+            "fouls90": 1.68,
+            "tackles90": 0.37,
+            "mins": 482
           }
         ]
       },
@@ -3483,7 +3776,21 @@
           "goals": 15,
           "assists": 11
         }
-      }
+      },
+      "referee": {
+        "name": "Tony Harrington",
+        "country": "ENG",
+        "note": "football-data.co.uk: 23 league games as T Harrington, last two seasons",
+        "games": 23,
+        "yellowsPg": 3.57,
+        "redsPg": 0.17,
+        "foulsPg": 21.91
+      },
+      "previewNotes": {
+        "stakes": "Hull are 11th on 21 points (5-6-3, 19-14) and Tottenham a point behind in 12th (5-5-4, 16-13) after 14 games. Spurs are without Savio, Mudryk, Odobert and Xavi Simons, with Tel questionable; Hull miss Morita, Stroud, Iroegbunam, Matazo and Targett. Referee Tony Harrington has averaged 3.6 yellows and 22 fouls a game over his last 23 league games, and both sides average more than two yellows a game.",
+        "expect": "Spurs are about 49% favourites; both sides concede only about a goal a game, so a tight game (1-1 or 0-1) with under 3.5 goals is the likeliest shape, and cards should run above the usual rate."
+      },
+      "preview": "Hull are 11th on 21 points (5-6-3, 19-14) and Tottenham a point behind in 12th (5-5-4, 16-13) after 14 games. Spurs are without Savio, Mudryk, Odobert and Xavi Simons, with Tel questionable; Hull miss Morita, Stroud, Iroegbunam, Matazo and Targett. Referee Tony Harrington has averaged 3.6 yellows and 22 fouls a game over his last 23 league games, and both sides average more than two yellows a game.\nThe numbers: Pinnacle has Hull City 23%, draw 26%, Tottenham 51% (4.21/3.66/1.917). The model's own view (the bar above) is 26%/28%/46%; anchored to the price, which is what the picks use, 24%/27%/49%. Expected goals 1.03 to 1.45; likeliest scores 1-1 (12%), 0-1 (12%), 1-2 (9%).\nGoals: over 2.5 48% (price 1.98, fair 2.07), under 3.5 70%, both teams to score 52% (price 1.833). Corners: about 10.5 expected (Hull City 5.0, Tottenham 5.5), over 10.5 45%. Cards: about 4.3 expected, over 3.5 58% (price 1.578).\nWhat to expect: Spurs are about 49% favourites; both sides concede only about a goal a game, so a tight game (1-1 or 0-1) with under 3.5 goals is the likeliest shape, and cards should run above the usual rate.\nWhat to aim for: likeliest single pick for accumulators Under 3.5 goals 70% (price 1.341; worth backing from 1.43); bet builder Over 1.5 goals + Both teams to score 50% (fair 2.00).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "esp-cel",
@@ -3491,13 +3798,13 @@
       "kickoff": "2026-12-14T20:00:00.000Z",
       "home": {
         "name": "Espanyol Barcelona",
-        "short": "Espanyol Barcelona"
+        "short": "Espanyol"
       },
       "away": {
         "name": "RC Celta de Vigo",
-        "short": "Celta de"
+        "short": "Celta Vigo"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Espanyol 14th (17 pts, 16-16 in 15) v Celta 16th (13 pts, 13-18); Celta without Aspas, Espanyol without the suspended El Hilali. Rotowire's La Liga page still shows October, so team news is from Squawka; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 2.65,
         "d": 3.15,
@@ -3573,7 +3880,38 @@
         },
         "book": "Pinnacle via OddsPapi, 2026-12-14 07:02 UTC"
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Espanyol 14th (17 pts, 4-5-6, 16-16), Celta 16th (13 pts, 2-7-6, 13-18) after 15 games.",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Unbeaten in five (wins at Villarreal and Athletic, draws with Deportivo, Getafe and 2-2 at Alaves).",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Moscardo, Cala (both ACL); El Hilali suspended (red card).",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Winless in six, last a 4-1 loss at Barcelona; no away win this season and scored in only three of seven away games.",
+          "src": "Squawka preview (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Aspas (hamstring), Alvaro Nunez (appendicitis), Hugo Gonzalez (thigh).",
+          "src": "Squawka preview (14 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -3585,12 +3923,20 @@
       },
       "sources": [
         {
-          "title": "OddsPapi odds snapshot 2026-12-13 23:04 UTC",
+          "title": "OddsPapi odds snapshot 2026-12-14 07:02 UTC",
           "url": "https://oddspapi.io/"
         },
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Espanol, Celta: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Squawka: Espanyol vs Celta Vigo preview (14 Dec 2026)",
+          "url": "https://www.squawka.com/en/news/previews/espanyol-vs-celta-vigo-predictions-betting-tips-14-12-26/"
         }
       ],
       "players": {
@@ -4081,7 +4427,52 @@
           "goals": 13,
           "assists": 10
         }
-      }
+      },
+      "form20": {
+        "home": {
+          "gf": 1.1,
+          "ga": 1.1,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.05,
+          "ga": 1.15,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.07,
+          "ga": 1.07,
+          "corners": 4.52,
+          "fouls": 14.9,
+          "shots": 11.85,
+          "sot": 3.8
+        },
+        "away": {
+          "gf": 0.87,
+          "ga": 1.2,
+          "corners": 3.97,
+          "fouls": 12,
+          "shots": 9.65,
+          "sot": 3.45
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.75,
+          "redsPg": 0.1
+        },
+        "away": {
+          "yellowsPg": 1.7,
+          "redsPg": 0.05
+        }
+      },
+      "previewNotes": {
+        "stakes": "Espanyol are 14th on 17 points (4-5-6, 16-16 in 15) and unbeaten in five, while Celta are 16th on 13 (2-7-6, 13-18), winless in six and without an away win this season. Celta are without Aspas, Alvaro Nunez and Hugo Gonzalez; Espanyol miss Moscardo, Cala and the suspended El Hilali. Espanyol have averaged 2.75 yellows a game over their last 20 league games.",
+        "expect": "A close, low-scoring game: the price makes it nearly even and 1-1, 1-0 and 0-1 are the likeliest scores, with under 3.5 goals around 80% and plenty of cards."
+      },
+      "preview": "Espanyol are 14th on 17 points (4-5-6, 16-16 in 15) and unbeaten in five, while Celta are 16th on 13 (2-7-6, 13-18), winless in six and without an away win this season. Celta are without Aspas, Alvaro Nunez and Hugo Gonzalez; Espanyol miss Moscardo, Cala and the suspended El Hilali. Espanyol have averaged 2.75 yellows a game over their last 20 league games.\nThe numbers: Pinnacle has Espanyol 37%, draw 31%, Celta Vigo 33% (2.65/3.15/2.98). The model's own view (the bar above) is 38%/30%/32%; anchored to the price, which is what the picks use, 37%/31%/32%. Expected goals 1.22 to 1.10; likeliest scores 1-1 (13%), 1-0 (12%), 0-1 (11%).\nGoals: over 2.5 44% (price 2.2, fair 2.28), under 3.5 80%, both teams to score 51% (price 1.854). Corners: about 9.2 expected (Espanyol 4.9, Celta Vigo 4.3), over 9.5 43%. Cards: about 4.9 expected, over 3.5 67% (price 1.364).\nWhat to expect: A close, low-scoring game: the price makes it nearly even and 1-1, 1-0 and 0-1 are the likeliest scores, with under 3.5 goals around 80% and plenty of cards.\nWhat to aim for: likeliest single pick for accumulators Over 3.5 cards 68% (price 1.364; worth backing from 1.48); bet builder Under 3.5 goals + BTTS: No 50% (fair 1.98).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     }
   ]
 }
