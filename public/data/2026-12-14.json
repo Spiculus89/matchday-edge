@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated": "2026-12-14T19:29:11.008Z",
+  "updated": "2026-12-14T19:29:42.814Z",
   "updateNote": "Morning update: 10 games (Serie A, LaLiga, Premier League, Super Lig, Ekstraklasa, NB I, Romania, Cyprus) with form, team news, Hull v Spurs predicted XIs from Rotowire and in-depth previews. No value bets. Leans: Pafos v Karmiotissa: Pafos (68%); Juventus v Monza: Juventus (65%).",
   "matches": [
     {
@@ -4569,36 +4569,38 @@
         }
       ],
       "lineups": {
-        "status": "predicted",
-        "source": "Sports Mole predicted XIs (14 Dec)",
+        "status": "confirmed",
+        "source": "ESPN confirmed lineups, read 19:29 UTC",
         "home": {
+          "formation": "4-2-3-1",
           "xi": [
-            "Samuel Soares",
-            "Banjaqui",
-            "Circati",
-            "Lenglet",
-            "Dahl",
-            "Palhinha",
-            "Aursnes",
-            "Prestianni",
-            "Echeverri",
-            "Schjelderup",
-            "Pavlidis"
+            "Anatoliy Trubin",
+            "Alexander Bah",
+            "Samuel Dahl",
+            "João Palhinha",
+            "Alessandro Circati",
+            "Clément Lenglet",
+            "Andreas Schjelderup",
+            "Fredrik Aursnes",
+            "Vangelis Pavlidis",
+            "Claudio Echeverri",
+            "Gianluca Prestianni"
           ]
         },
         "away": {
+          "formation": "4-2-3-1",
           "xi": [
-            "Fontes",
-            "Arrey-Mbi",
-            "Barisic",
-            "Barcia",
-            "Travassos",
-            "Moutinho",
+            "Bernardo",
+            "Víctor Gómez",
+            "Diogo Travassos",
             "Gorby",
-            "Dorgeles",
-            "Horta",
-            "Victor",
-            "Navarro"
+            "Adrian Leon Barisic",
+            "Sergio Barcia",
+            "Pau Víctor",
+            "João Moutinho",
+            "Jovan Milosevic",
+            "Ricardo Horta",
+            "Gabriel Silva"
           ]
         }
       },
@@ -4614,6 +4616,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401885368"
         }
       ],
       "form20": {
@@ -4660,22 +4666,22 @@
         "source": "ESPN season stats",
         "home": [
           {
-            "name": "Samuel Soares",
+            "name": "Anatoliy Trubin",
             "pos": "GK",
-            "start": 0.85,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
             "shots90": 0,
             "sot90": 0,
             "fouls90": 0,
-            "tackles90": 0.09,
-            "mins": 990
+            "tackles90": 0,
+            "mins": 180
           },
           {
             "name": "Clément Lenglet",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 8,
             "goals": 1,
             "assists": 1,
@@ -4686,9 +4692,22 @@
             "mins": 980
           },
           {
+            "name": "Alexander Bah",
+            "pos": "DF",
+            "start": 1,
+            "shots": 13,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.32,
+            "sot90": 0.51,
+            "fouls90": 1.02,
+            "tackles90": 1.63,
+            "mins": 886
+          },
+          {
             "name": "Samuel Dahl",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 7,
             "goals": 1,
             "assists": 0,
@@ -4701,7 +4720,7 @@
           {
             "name": "Alessandro Circati",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 2,
             "goals": 0,
             "assists": 0,
@@ -4712,18 +4731,9 @@
             "mins": 248
           },
           {
-            "name": "Daniel Banjaqui",
-            "pos": "DF",
-            "start": 0.85,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "mins": 177
-          },
-          {
             "name": "Fredrik Aursnes",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 4,
             "goals": 1,
             "assists": 1,
@@ -4736,7 +4746,7 @@
           {
             "name": "João Palhinha",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 18,
             "goals": 0,
             "assists": 0,
@@ -4749,7 +4759,7 @@
           {
             "name": "Claudio Echeverri",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 11,
             "goals": 1,
             "assists": 3,
@@ -4762,7 +4772,7 @@
           {
             "name": "Vangelis Pavlidis",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 44,
             "goals": 16,
             "assists": 4,
@@ -4776,7 +4786,7 @@
           {
             "name": "Andreas Schjelderup",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 20,
             "goals": 1,
             "assists": 5,
@@ -4789,7 +4799,7 @@
           {
             "name": "Gianluca Prestianni",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 41,
             "goals": 8,
             "assists": 4,
@@ -4800,22 +4810,9 @@
             "mins": 1095
           },
           {
-            "name": "Alexander Bah",
-            "pos": "DF",
-            "start": 0.15,
-            "shots": 13,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 1.32,
-            "sot90": 0.51,
-            "fouls90": 1.02,
-            "tackles90": 1.63,
-            "mins": 886
-          },
-          {
             "name": "Tomás Araújo",
             "pos": "DF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 7,
             "goals": 0,
             "assists": 1,
@@ -4828,7 +4825,7 @@
           {
             "name": "Rafa Silva",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 18,
             "goals": 2,
             "assists": 0,
@@ -4841,7 +4838,7 @@
           {
             "name": "Leandro Barreiro",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 11,
             "goals": 2,
             "assists": 1,
@@ -4854,7 +4851,7 @@
           {
             "name": "Enzo Barrenechea",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 1,
             "goals": 0,
             "assists": 1,
@@ -4867,7 +4864,7 @@
           {
             "name": "Georgiy Sudakov",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 14,
             "goals": 1,
             "assists": 0,
@@ -4880,18 +4877,40 @@
           {
             "name": "Manu Silva",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 2,
             "goals": 0,
             "assists": 1,
             "mins": 53
+          },
+          {
+            "name": "Jhon Durán",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 10,
+            "goals": 1,
+            "assists": 0,
+            "mins": 121
           }
         ],
         "away": [
           {
+            "name": "Bernardo",
+            "pos": "GK",
+            "start": 1,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.09,
+            "mins": 990
+          },
+          {
             "name": "Víctor Gómez",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 11,
             "goals": 0,
             "assists": 1,
@@ -4904,7 +4923,7 @@
           {
             "name": "Sergio Barcia",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 3,
             "goals": 0,
             "assists": 0,
@@ -4917,7 +4936,7 @@
           {
             "name": "Adrian Leon Barisic",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 3,
             "goals": 0,
             "assists": 1,
@@ -4930,7 +4949,7 @@
           {
             "name": "Diogo Travassos",
             "pos": "DF",
-            "start": 0.85,
+            "start": 1,
             "shots": 7,
             "goals": 0,
             "assists": 0,
@@ -4943,7 +4962,7 @@
           {
             "name": "João Moutinho",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 6,
             "goals": 0,
             "assists": 0,
@@ -4956,7 +4975,7 @@
           {
             "name": "Gorby",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 5,
             "goals": 0,
             "assists": 1,
@@ -4967,22 +4986,9 @@
             "mins": 544
           },
           {
-            "name": "Mario Dorgeles",
-            "pos": "MF",
-            "start": 0.85,
-            "shots": 7,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.43,
-            "sot90": 0.2,
-            "fouls90": 1.02,
-            "tackles90": 1.83,
-            "mins": 442
-          },
-          {
             "name": "Ricardo Horta",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 16,
             "goals": 2,
             "assists": 0,
@@ -4994,22 +5000,22 @@
             "mins": 600
           },
           {
-            "name": "Fran Navarro",
+            "name": "Gabriel Silva",
             "pos": "FW",
-            "start": 0.85,
-            "shots": 10,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 2.14,
-            "sot90": 0.64,
-            "fouls90": 3.21,
-            "tackles90": 1.29,
-            "mins": 420
+            "start": 1,
+            "shots": 11,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 2.34,
+            "sot90": 0.85,
+            "fouls90": 1.49,
+            "tackles90": 1.91,
+            "mins": 423
           },
           {
             "name": "Pau Víctor",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 20,
             "goals": 5,
             "assists": 1,
@@ -5020,9 +5026,22 @@
             "mins": 794
           },
           {
+            "name": "Jovan Milosevic",
+            "pos": "FW",
+            "start": 1,
+            "shots": 13,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 4.88,
+            "sot90": 1.5,
+            "fouls90": 0.38,
+            "tackles90": 0.38,
+            "mins": 240
+          },
+          {
             "name": "Vítor Carvalho",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 3,
             "goals": 0,
             "assists": 1,
@@ -5035,7 +5054,7 @@
           {
             "name": "Demir Ege Tiknaz",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 3,
             "goals": 0,
             "assists": 2,
@@ -5048,7 +5067,7 @@
           {
             "name": "Diego Rodrigues",
             "pos": "MF",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 7,
             "goals": 1,
             "assists": 0,
@@ -5061,7 +5080,7 @@
           {
             "name": "Gabri Martínez",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 9,
             "goals": 1,
             "assists": 0,
@@ -5074,24 +5093,24 @@
           {
             "name": "Jonas Wind",
             "pos": "FW",
-            "start": 0.15,
+            "start": 0.12,
             "shots": 3,
             "goals": 1,
             "assists": 0,
             "mins": 84
           },
           {
-            "name": "Gabriel Silva",
+            "name": "Fran Navarro",
             "pos": "FW",
-            "start": 0.15,
-            "shots": 11,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 2.34,
-            "sot90": 0.85,
-            "fouls90": 1.49,
-            "tackles90": 1.91,
-            "mins": 423
+            "start": 0.12,
+            "shots": 10,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.14,
+            "sot90": 0.64,
+            "fouls90": 3.21,
+            "tackles90": 1.29,
+            "mins": 420
           }
         ]
       },
