@@ -1,8 +1,7 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-15T03:59:55.772Z",
-  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
-  "skeleton": true,
+  "updated": "2026-12-15T08:54:34.985Z",
+  "updateNote": "Morning update: no top-five league games today. 8 games: Aradippou v Omonia Nicosia (Cyprus) plus Man City v Bradford (EFL Cup quarter-final), Bologna v Palermo (Coppa Italia) and five Copa del Rey ties, unpriced until the 18:15 Warsaw odds run. No value bets and no leans.",
   "matches": [
     {
       "id": "omo-omo",
@@ -10,13 +9,13 @@
       "kickoff": "2026-12-15T17:00:00.000Z",
       "home": {
         "name": "Omonia Aradippou",
-        "short": "Omonia Aradippou"
+        "short": "Aradippou"
       },
       "away": {
         "name": "AC Omonia Nicosia",
         "short": "Omonia Nicosia"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Aradippou are 13th (7 pts, 9-22 in 13) v Omonia Nicosia 4th (26 pts, 26-8). Aradippou have lost four of their last five. No team news found; lineups pending. Form is season goals per game from the league table (no football-data.co.uk data for this league).",
       "odds": {
         "h": 8.82,
         "d": 5.03,
@@ -143,7 +142,20 @@
           "text": "1X2 8.3/4.95/1.34, O/U 2.5 1.63/2.19"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Aradippou 13th (7 pts, 1-4-8, 9-22), Omonia Nicosia 4th (26 pts, 7-5-1, 26-8) after 13 games.",
+          "src": "footballpredictions.ai Cyprus table (14 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Omonia Nicosia have won four of the last five meetings; the August game ended 0-0.",
+          "src": "footballpredictions.ai, Scores24 (14-15 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -161,6 +173,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "footballpredictions.ai: Aradippou v Omonia Nicosia (table and form)",
+          "url": "https://footballpredictions.ai/football-predictions/omonia-aradippou-vs-omonia-nicosia-predictions-tips-15-dec-2026/"
+        },
+        {
+          "title": "Scores24: Aradippou v Omonia Nicosia",
+          "url": "https://scores24.live/en/soccer/m-12-12-2026-omonia-aradippou-omonia-nicosia-prediction"
         }
       ],
       "players": {
@@ -504,7 +524,767 @@
           "goals": 87,
           "assists": 0
         }
-      }
+      },
+      "form20": {
+        "home": {
+          "gf": 0.69,
+          "ga": 1.69,
+          "games": 13
+        },
+        "away": {
+          "gf": 2,
+          "ga": 0.62,
+          "games": 13
+        }
+      },
+      "previewNotes": {
+        "stakes": "Aradippou are 13th of 14 on 7 points (1-4-8, 9-22), one above the bottom, and have lost four of their last five. Omonia Nicosia are 4th on 26 (7-5-1, 26-8) with a single league defeat. Nicosia have won four of the last five meetings, but the August game finished 0-0. No team news was found for either side.",
+        "expect": "Nicosia should have most of the ball against a side scoring 0.7 a game; an away win by two goals (0-2 or 1-3) is the likeliest shape, and the 1.32 price already reflects that."
+      },
+      "preview": "Aradippou are 13th of 14 on 7 points (1-4-8, 9-22), one above the bottom, and have lost four of their last five. Omonia Nicosia are 4th on 26 (7-5-1, 26-8) with a single league defeat. Nicosia have won four of the last five meetings, but the August game finished 0-0. No team news was found for either side.\nThe numbers: Pinnacle has Aradippou 11%, draw 19%, Omonia Nicosia 71% (8.82/5.03/1.32). The model's own view (the bar above) is 9%/19%/72%; anchored to the price, which is what the picks use, 10%/19%/71%. Expected goals 0.67 to 2.19; likeliest scores 0-2 (14%), 0-1 (13%), 0-3 (10%).\nGoals: over 2.5 56% (price 1.657, fair 1.80), under 3.5 64%, both teams to score 46% (price 2). Corners: about 9.4 expected (Aradippou 4.1, Omonia Nicosia 5.3), over 9.5 45%. Cards: about 3.8 expected, over 4.5 34%.\nWhat to expect: Nicosia should have most of the ball against a side scoring 0.7 a game; an away win by two goals (0-2 or 1-3) is the likeliest shape, and the 1.32 price already reflects that.\nWhat to aim for: likeliest single pick for accumulators Omonia Nicosia to win 71% (price 1.32; worth backing from 1.42); bet builder Omonia Nicosia to win + Over 2.5 goals 46% (fair 2.18).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "zam-bet",
+      "competition": "Copa del Rey (Spain), round of 32",
+      "kickoff": "2026-12-15T18:00:00.000Z",
+      "home": {
+        "name": "Zamora CF",
+        "short": "Zamora"
+      },
+      "away": {
+        "name": "Real Betis Seville",
+        "short": "Betis"
+      },
+      "context": "Not priced yet: cup games aren't in this morning's odds snapshot; the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are form only or a neutral placeholder, so don't bet from them. One-off tie, extra time and penalties if level (the site grades the 90 minutes). Zamora are 14th in Primera Federación group 1, the third tier (19 pts, 16-17 in 15); Betis are 4th in LaLiga (31 pts, 28-23) and play their fourth game in ten days. About 2°C with fog possible. No third-tier form data, so lean on the price once it lands. Predicted XIs from El Gol Digital.",
+      "news": [
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Antony, Lo Celso, Fornals, Ceballos, Valentin Gomez.",
+          "src": "El Gol Digital (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "in",
+          "text": "Natan is back in the squad; Isco, Abde and Cucho Hernandez travel but are not expected to start.",
+          "src": "El Gol Digital (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Jose Campana is doubtful.",
+          "src": "El Gol Digital (14 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "predicted",
+        "source": "El Gol Digital predicted XIs (14 Dec)",
+        "home": {
+          "formation": "4-3-3",
+          "xi": [
+            "Fran Árbol",
+            "Guillem Rodríguez",
+            "Luismi Luengo",
+            "Aleix Gorjón",
+            "Eudald Vergés",
+            "Iago Indias",
+            "Isaiah Jeronimo",
+            "Carlos Ramos",
+            "Eric Gómez",
+            "Pau Mascaró",
+            "Mauro Costa"
+          ]
+        },
+        "away": {
+          "formation": "4-2-3-1",
+          "xi": [
+            "Diego Conde",
+            "Ángel Ortiz",
+            "Marc Bartra",
+            "Diego Llorente",
+            "Junior Firpo",
+            "Facundo Bernal",
+            "Nelson Deossa",
+            "José Antonio Morante",
+            "Álvaro Fidalgo",
+            "Rodrigo Riquelme",
+            "Troy Parrott"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "title": "El Gol Digital: Zamora v Betis",
+          "url": "https://www.elgoldigital.com/futbol/copa-del-rey/zamora-betis-copa-del-rey-pellegrini-lopera-bajas"
+        },
+        {
+          "title": "Muchodeporte: possible Betis XI",
+          "url": "https://www.muchodeporte.com/real-betis/el-posible-once-del-betis-ante-el-zamora-2026-12-14/"
+        },
+        {
+          "title": "La Grada: LaLiga table after matchday 16",
+          "url": "https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-lunes/"
+        },
+        {
+          "title": "VAVEL: Primera Federación 2026/27 table (15 Dec)",
+          "url": "https://www.vavel.com/es/data/primera-rfef/clasificacion/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "referee": {
+        "name": "Mateo Busquets Ferrer",
+        "country": "ESP",
+        "note": "Named by El Gol Digital. No card stats found."
+      },
+      "previewNotes": {
+        "stakes": "Zamora are 14th in Primera Federación group 1 (19 points, 16-17 in 15) but have won three in a row without conceding, including 1-0 after extra time against Valladolid. Betis are 4th in LaLiga on 31 (28-23), in their fourth game in ten days, and without Antony, Lo Celso, Fornals, Ceballos and Valentin Gomez; they needed extra time at Navalcarnero earlier in this cup. Referee Mateo Busquets Ferrer, no VAR.",
+        "expect": "Betis' second string should still win two tiers up, but on a cold, possibly foggy night against a side that concedes about one a game it looks like a narrow away win rather than a rout."
+      },
+      "preview": "Zamora are 14th in Primera Federación group 1 (19 points, 16-17 in 15) but have won three in a row without conceding, including 1-0 after extra time against Valladolid. Betis are 4th in LaLiga on 31 (28-23), in their fourth game in ten days, and without Antony, Lo Celso, Fornals, Ceballos and Valentin Gomez; they needed extra time at Navalcarnero earlier in this cup. Referee Mateo Busquets Ferrer, no VAR.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Betis' second string should still win two tiers up, but on a cold, possibly foggy night against a side that concedes about one a game it looks like a narrow away win rather than a rout."
+    },
+    {
+      "id": "eur-mal",
+      "competition": "Copa del Rey (Spain), round of 32",
+      "kickoff": "2026-12-15T18:00:00.000Z",
+      "home": {
+        "name": "CE Europa",
+        "short": "Europa"
+      },
+      "away": {
+        "name": "Malaga CF",
+        "short": "Malaga"
+      },
+      "context": "Not priced yet: cup games aren't in this morning's odds snapshot; the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are form only or a neutral placeholder, so don't bet from them. One-off tie, extra time and penalties if level (the site grades the 90 minutes). Europa are 14th in Primera Federación group 2, the third tier (19 pts, 15-27 in 16), and knocked out Rayo on penalties after a 4-4; Malaga are bottom of LaLiga (5 pts, 13-40 in 16) under interim coach Francis Bravo. No third-tier form data, so lean on the price once it lands. Predicted XIs from Infobae/EFE.",
+      "news": [
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Murillo and Dotor are ruled out; Bravo has announced rotation.",
+          "src": "FútbolFantasy (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Malaga lost 6-1 at Sevilla and 0-6 to Barcelona in their last two league games.",
+          "src": "Infobae (14 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "predicted",
+        "source": "Infobae predicted XIs (14 Dec)",
+        "home": {
+          "formation": "5-2-3",
+          "xi": [
+            "Madrigal",
+            "Coto",
+            "Cano",
+            "Sgró",
+            "Campeny",
+            "Mascaró",
+            "Cardelus",
+            "Gori",
+            "Teto",
+            "Khalid",
+            "Zayzoun"
+          ]
+        },
+        "away": {
+          "formation": "4-4-2",
+          "xi": [
+            "Alfonso Herrero",
+            "Puga",
+            "Calero",
+            "Einar Galilea",
+            "Salinas",
+            "Larrubia",
+            "Izan Merino",
+            "Cajuste",
+            "Joaquín",
+            "Dani Lorenzo",
+            "Niño"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "title": "Infobae: Europa v Malaga preview",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/14/el-europa-a-prolongar-el-sueno-copero-ante-un-malaga-en-crisis/"
+        },
+        {
+          "title": "FútbolFantasy: Bravo on rotation and absences",
+          "url": "https://www.futbolfantasy.com/copa-del-rey/noticias/157420-francis-bravo-anuncia-rotaciones-descarta-a-murillo-y-dotor-y-habla-de-juan-cruz-carlos-lopez"
+        },
+        {
+          "title": "La Grada: LaLiga table after matchday 16",
+          "url": "https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-lunes/"
+        },
+        {
+          "title": "VAVEL: Primera Federación 2026/27 table (15 Dec)",
+          "url": "https://www.vavel.com/es/data/primera-rfef/clasificacion/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "referee": {
+        "name": "Ricardo de Burgos Bengoetxea",
+        "country": "ESP",
+        "note": "Named by Infobae. No card stats found."
+      },
+      "previewNotes": {
+        "stakes": "Europa are 14th in Primera Federación group 2 (19 points, 15-27 in 16) with back-to-back away league wins, and they knocked out Rayo on penalties after a 4-4 draw. Malaga are bottom of LaLiga on 5 points (13-40 in 16), lost their last two league games 6-1 and 6-0, and have an interim coach in Francis Bravo, who leaves out Murillo and Dotor and will rotate. Both of their wins this season came in this cup. Referee Ricardo de Burgos Bengoetxea.",
+        "expect": "Malaga are two divisions higher but in free fall, on the artificial pitch at the Nou Sardenya; this is the tie with the most upset potential, with goals at both ends likely."
+      },
+      "preview": "Europa are 14th in Primera Federación group 2 (19 points, 15-27 in 16) with back-to-back away league wins, and they knocked out Rayo on penalties after a 4-4 draw. Malaga are bottom of LaLiga on 5 points (13-40 in 16), lost their last two league games 6-1 and 6-0, and have an interim coach in Francis Bravo, who leaves out Murillo and Dotor and will rotate. Both of their wins this season came in this cup. Referee Ricardo de Burgos Bengoetxea.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Malaga are two divisions higher but in free fall, on the artificial pitch at the Nou Sardenya; this is the tie with the most upset potential, with goals at both ends likely."
+    },
+    {
+      "id": "man-bra",
+      "competition": "EFL Cup (England), quarter-final",
+      "kickoff": "2026-12-15T20:00:00.000Z",
+      "home": {
+        "name": "Manchester City",
+        "short": "Man City"
+      },
+      "away": {
+        "name": "Bradford City AFC",
+        "short": "Bradford"
+      },
+      "context": "Not priced yet: cup games aren't in this morning's odds snapshot; the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are form only or a neutral placeholder, so don't bet from them. One-off tie, extra time and penalties if level (the site grades the 90 minutes). Man City v Bradford, 5th in League One: Bradford's form is from the third tier. Maresca has said he will rotate. Predicted XIs from Khel Now.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Kovacic (muscle) is out or a major doubt.",
+          "src": "SoccerNews, Khel Now (14-15 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Maresca calls the tie a chance to rotate and names Foden, Cherki and Rico Lewis; Haaland and Semenyo are likely to be rested.",
+          "src": "mancity.com, Khel Now (14-15 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Sarcevic (suspended), Pointon (knee).",
+          "src": "SoccerNews (14 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "predicted",
+        "source": "Khel Now predicted XIs (15 Dec)",
+        "home": {
+          "formation": "4-2-3-1",
+          "xi": [
+            "Geronimo Rulli",
+            "Nunes",
+            "Reis",
+            "Gvardiol",
+            "Ait-Nouri",
+            "Bouaddi",
+            "Anderson",
+            "Phil Foden",
+            "Rayan Cherki",
+            "Allan",
+            "Samba"
+          ]
+        },
+        "away": {
+          "formation": "3-4-2-1",
+          "xi": [
+            "McCracken",
+            "Pennington",
+            "Baldwin",
+            "Macaulay Gillesphey",
+            "Neufville",
+            "Adam Phillips",
+            "Connolly",
+            "Touray",
+            "Swan",
+            "Stephen Humphrys",
+            "Nick Powell"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "title": "mancity.com: City v Bradford preview",
+          "url": "https://www.mancity.com/news/mens/city-v-bradford-match-preview-carabao-cup-15-dec-63932679"
+        },
+        {
+          "title": "Khel Now: Man City v Bradford preview",
+          "url": "https://khelnow.com/football/manchester-city-vs-bradford-city-preview-carabao-cup-202612"
+        },
+        {
+          "title": "SoccerNews: Man City v Bradford",
+          "url": "https://www.soccernews.com/prediction-manchester-city-vs-bradford-city/409999/"
+        },
+        {
+          "title": "SI: Carabao Cup quarter-finals (referee)",
+          "url": "https://www.si.com/soccer/carabao-cup-quarterfinals-predictions-2026-27"
+        },
+        {
+          "title": "football-data.co.uk results and match stats",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "referee": {
+        "name": "Adam Herczeg",
+        "country": "ENG",
+        "games": 37,
+        "yellowsPg": 3.65,
+        "redsPg": 0.14,
+        "foulsPg": 22.59,
+        "note": "football-data.co.uk: 37 league games as A Herczeg, last two seasons"
+      },
+      "form20": {
+        "home": {
+          "gf": 2.05,
+          "ga": 1.3,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.15,
+          "ga": 0.8,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "corners": 7.23,
+          "fouls": 10.3,
+          "shots": 15.7,
+          "sot": 5.2
+        },
+        "away": {
+          "corners": 5.39,
+          "fouls": 14.55,
+          "shots": 11.75,
+          "sot": 3.5
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.55,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 2.05,
+          "redsPg": 0.1
+        }
+      },
+      "previewNotes": {
+        "stakes": "City have won only one of their last eight in all competitions (3-3 with Chelsea, 2-1 defeat at Barcelona) and have one clean sheet in 15; Bradford are 5th in League One and unbeaten in nine, with Sarcevic suspended and Pointon injured. Maresca will rotate: Foden, Cherki and Rico Lewis are in line, Haaland is likely to be rested and Kovacic is out or a major doubt. Referee Adam Herczeg averages 3.7 yellows and 23 fouls a game over 37 league games.",
+        "expect": "A changed City side should still win comfortably at home, but their clean-sheet record gives Bradford a fair chance of a goal. Bradford's form figures are from the third tier, so trust the price over the model once it lands."
+      },
+      "preview": "City have won only one of their last eight in all competitions (3-3 with Chelsea, 2-1 defeat at Barcelona) and have one clean sheet in 15; Bradford are 5th in League One and unbeaten in nine, with Sarcevic suspended and Pointon injured. Maresca will rotate: Foden, Cherki and Rico Lewis are in line, Haaland is likely to be rested and Kovacic is out or a major doubt. Referee Adam Herczeg averages 3.7 yellows and 23 fouls a game over 37 league games.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: A changed City side should still win comfortably at home, but their clean-sheet record gives Bradford a fair chance of a goal. Bradford's form figures are from the third tier, so trust the price over the model once it lands."
+    },
+    {
+      "id": "bol-pal",
+      "competition": "Coppa Italia (Italy), round of 16",
+      "kickoff": "2026-12-15T20:00:00.000Z",
+      "home": {
+        "name": "Bologna FC",
+        "short": "Bologna"
+      },
+      "away": {
+        "name": "Palermo FC",
+        "short": "Palermo"
+      },
+      "context": "Not priced yet: cup games aren't in this morning's odds snapshot; the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are form only or a neutral placeholder, so don't bet from them. One-off tie, extra time and penalties if level (the site grades the 90 minutes). Bologna are 8th in Serie A (22 pts, 19-17 in 15), Palermo lead Serie B (38 pts, 38-21), so their form is from the second tier. The winner meets Inter. Predicted XIs from Sports Mole.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Ferguson (muscle), Enem, Holm, Vitik.",
+          "src": "Sports Mole (13 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Piccoli and Dovbyk are struggling; Odgaard could play as a false nine.",
+          "src": "Sports Mole (13 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Joronen, Pierozzi, Strefezza, Estevez, Bani.",
+          "src": "Sports Mole (13 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Inzaghi may rotate with the league as the priority.",
+          "src": "Sports Mole (13 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "predicted",
+        "source": "Sports Mole predicted XIs (13 Dec)",
+        "home": {
+          "formation": "3-4-2-1",
+          "xi": [
+            "Pessina",
+            "Helland",
+            "Heggem",
+            "Theate",
+            "Zortea",
+            "Nikola Moro",
+            "Pobega",
+            "Alhassane",
+            "Orsolini",
+            "Mbangula",
+            "Roberto Piccoli"
+          ]
+        },
+        "away": {
+          "formation": "4-2-3-1",
+          "xi": [
+            "Perin",
+            "Magnani",
+            "Barba",
+            "Ceccaroni",
+            "Bozzolan",
+            "Segre",
+            "Gomes",
+            "Gyasi",
+            "Palumbo",
+            "Johnsen",
+            "Joel Pohjanpalo"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Mole: Bologna v Palermo preview",
+          "url": "https://www.sportsmole.co.uk/football/bologna/coppa-italia/preview/bologna-vs-palermo-prediction-team-news-lineups_611114.html"
+        },
+        {
+          "title": "Football Whispers: Bologna v Palermo (tables, form)",
+          "url": "https://footballwhispers.com/blog/bologna-vs-palermo-prediction-15-12-2026/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.3,
+          "ga": 1.2,
+          "games": 20
+        },
+        "away": {
+          "gf": 2.1,
+          "ga": 1.3,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "corners": 4.69,
+          "fouls": 12.7,
+          "shots": 12.95,
+          "sot": 4.4
+        },
+        "away": {
+          "corners": 4.7,
+          "fouls": 11.75,
+          "shots": 16.75,
+          "sot": 5.9
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.9,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 1.6,
+          "redsPg": 0
+        }
+      },
+      "previewNotes": {
+        "stakes": "Bologna are 8th in Serie A on 22 points (19-17 in 15) and lost 2-1 at Como, which ended a seven-game unbeaten run; Palermo lead Serie B on 38 (38-21) and have lost one of nine away league games. Bologna miss Ferguson, Enem, Holm and Vitik, with Piccoli and Dovbyk struggling; Palermo miss Joronen, Pierozzi, Strefezza, Estevez and Bani. Five of Bologna's seven home league games had goals at both ends. The winner plays Inter.",
+        "expect": "Bologna are the better side at home, but short up front against a confident opponent; a close game with both teams scoring (1-1 or 2-1) fits best. Palermo's form figures are from Serie B."
+      },
+      "preview": "Bologna are 8th in Serie A on 22 points (19-17 in 15) and lost 2-1 at Como, which ended a seven-game unbeaten run; Palermo lead Serie B on 38 (38-21) and have lost one of nine away league games. Bologna miss Ferguson, Enem, Holm and Vitik, with Piccoli and Dovbyk struggling; Palermo miss Joronen, Pierozzi, Strefezza, Estevez and Bani. Five of Bologna's seven home league games had goals at both ends. The winner plays Inter.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Bologna are the better side at home, but short up front against a confident opponent; a close game with both teams scoring (1-1 or 2-1) fits best. Palermo's form figures are from Serie B."
+    },
+    {
+      "id": "zar-bar",
+      "competition": "Copa del Rey (Spain), round of 32",
+      "kickoff": "2026-12-15T20:00:00.000Z",
+      "home": {
+        "name": "Real Zaragoza",
+        "short": "Zaragoza"
+      },
+      "away": {
+        "name": "FC Barcelona",
+        "short": "Barcelona"
+      },
+      "context": "Not priced yet: cup games aren't in this morning's odds snapshot; the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are form only or a neutral placeholder, so don't bet from them. One-off tie, extra time and penalties if level (the site grades the 90 minutes). Zaragoza lead Primera Federación group 2, the third tier (37 pts, 31-13 in 16), v LaLiga leaders Barcelona (48 pts, 68-18 in 17). Zaragoza's form figures here are last season's Segunda games, so lean on the price once it lands. Barcelona should rotate.",
+      "news": [
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Yamal, De Jong, Christensen, Bardghji, Espart, Abdelkarim.",
+          "src": "Khel Now (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Pedri is back in training but not confirmed for the squad.",
+          "src": "Khel Now (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Centre-backs Barrachina and Tachi: Football Ground Guide has both out, Khel Now has no absences and starts Barrachina.",
+          "src": "Football Ground Guide, Khel Now (14 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Khel Now: Zaragoza v Barcelona preview",
+          "url": "https://khelnow.com/football/real-zaragoza-vs-barcelona-preview-copa-del-rey-202612"
+        },
+        {
+          "title": "Football Ground Guide: Zaragoza v Barcelona",
+          "url": "https://footballgroundguide.com/mrfixitstips/football/previews/real-zaragoza-vs-barcelona-prediction-betting-tips-15-12-26.html"
+        },
+        {
+          "title": "La Grada: LaLiga table after matchday 16",
+          "url": "https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-lunes/"
+        },
+        {
+          "title": "VAVEL: Primera Federación 2026/27 table (15 Dec)",
+          "url": "https://www.vavel.com/es/data/primera-rfef/clasificacion/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 0.7,
+          "ga": 1.2,
+          "games": 20
+        },
+        "away": {
+          "gf": 3.6,
+          "ga": 1.15,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "corners": 4.45,
+          "fouls": 12.85,
+          "shots": 11.9,
+          "sot": 3.6
+        },
+        "away": {
+          "corners": 5.1,
+          "fouls": 10.1,
+          "shots": 19.15,
+          "sot": 7.6
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 3.1,
+          "redsPg": 0.3
+        },
+        "away": {
+          "yellowsPg": 1.55,
+          "redsPg": 0.05
+        }
+      },
+      "previewNotes": {
+        "stakes": "Zaragoza lead Primera Federación group 2 with 37 points (31-13 in 16, one defeat) and won their cup ties 4-0 at Tudelano and 5-0 against Burgos. Barcelona lead LaLiga on 48 (68-18 in 17, 16 wins) and beat Malaga 6-0 on Saturday; Yamal, De Jong, Christensen, Bardghji, Espart and Abdelkarim are out and Pedri is a doubt. Barcelona have won the last ten meetings, the latest in 2013.",
+        "expect": "Even a rotated Barcelona should win by two or more and Zaragoza will have to defend deep. The model's Zaragoza form is last season's Segunda, so trust the price once it lands."
+      },
+      "preview": "Zaragoza lead Primera Federación group 2 with 37 points (31-13 in 16, one defeat) and won their cup ties 4-0 at Tudelano and 5-0 against Burgos. Barcelona lead LaLiga on 48 (68-18 in 17, 16 wins) and beat Malaga 6-0 on Saturday; Yamal, De Jong, Christensen, Bardghji, Espart and Abdelkarim are out and Pedri is a doubt. Barcelona have won the last ten meetings, the latest in 2013.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Even a rotated Barcelona should win by two or more and Zaragoza will have to defend deep. The model's Zaragoza form is last season's Segunda, so trust the price once it lands."
+    },
+    {
+      "id": "car-sev",
+      "competition": "Copa del Rey (Spain), round of 32",
+      "kickoff": "2026-12-15T20:00:00.000Z",
+      "home": {
+        "name": "FC Cartagena",
+        "short": "Cartagena"
+      },
+      "away": {
+        "name": "Sevilla FC",
+        "short": "Sevilla"
+      },
+      "context": "Not priced yet: cup games aren't in this morning's odds snapshot; the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are form only or a neutral placeholder, so don't bet from them. One-off tie, extra time and penalties if level (the site grades the 90 minutes). Cartagena are 2nd in Primera Federación group 2, the third tier (31 pts, 28-16 in 16), and beat Elche 4-3 in the last round; Sevilla are 5th in LaLiga (26 pts, 28-23). Garcia Plaza is expected to rotate. No third-tier form data, so lean on the price once it lands. Lineups pending.",
+      "news": [
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Carmona, Alfon Gonzalez, Miguel Sierra, Marcao.",
+          "src": "El Gol Digital (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Agoume's and Fofana's minutes are being managed; Ure (four cup goals) and Ejuke are expected to start.",
+          "src": "El Gol Digital (14 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "El Gol Digital: Cartagena v Sevilla",
+          "url": "https://www.elgoldigital.com/futbol/copa-del-rey/cartagena-sevilla-copa-del-rey-garcia-plaza-rotaciones-ure/"
+        },
+        {
+          "title": "La Grada: LaLiga table after matchday 16",
+          "url": "https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-lunes/"
+        },
+        {
+          "title": "VAVEL: Primera Federación 2026/27 table (15 Dec)",
+          "url": "https://www.vavel.com/es/data/primera-rfef/clasificacion/"
+        },
+        {
+          "title": "Sport Flash: Copa del Rey, 15 December",
+          "url": "https://www.sport-flash.com/sports/football/es/calendar/2026-12-15/copa-del-rey-2026-2027"
+        },
+        {
+          "title": "football-data.co.uk results and match stats",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "Cartagena are 2nd in Primera Federación group 2 (31 points, 28-16 in 16), have won five in a row and beat Elche 4-3 after extra time from 0-3 down in the last round. Sevilla are 5th in LaLiga on 26 (28-23), drew 0-0 at Elche in their last game and beat Atletico Paso 8-1 in the last round. Carmona, Alfon Gonzalez, Miguel Sierra and Marcao are out, and Garcia Plaza is expected to rotate, with Ure (four cup goals) up front.",
+        "expect": "Sevilla are favourites by two divisions, but Cartagena are among the strongest third-tier sides left and score freely at home; an away win with goals at both ends is the likeliest shape."
+      },
+      "preview": "Cartagena are 2nd in Primera Federación group 2 (31 points, 28-16 in 16), have won five in a row and beat Elche 4-3 after extra time from 0-3 down in the last round. Sevilla are 5th in LaLiga on 26 (28-23), drew 0-0 at Elche in their last game and beat Atletico Paso 8-1 in the last round. Carmona, Alfon Gonzalez, Miguel Sierra and Marcao are out, and Garcia Plaza is expected to rotate, with Ure (four cup goals) up front.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Sevilla are favourites by two divisions, but Cartagena are among the strongest third-tier sides left and score freely at home; an away win with goals at both ends is the likeliest shape."
+    },
+    {
+      "id": "ant-vil",
+      "competition": "Copa del Rey (Spain), round of 32",
+      "kickoff": "2026-12-15T20:00:00.000Z",
+      "home": {
+        "name": "Antequera CF",
+        "short": "Antequera"
+      },
+      "away": {
+        "name": "Villarreal CF",
+        "short": "Villarreal"
+      },
+      "context": "Not priced yet: cup games aren't in this morning's odds snapshot; the 18:15 Warsaw odds run adds Pinnacle prices because the game is now on the site. Until then the percentages are form only or a neutral placeholder, so don't bet from them. One-off tie, extra time and penalties if level (the site grades the 90 minutes). Antequera are 8th in Primera Federación group 2, the third tier (23 pts, 24-20 in 16), and knocked out Levante 2-0; Villarreal are 8th in LaLiga (24 pts, 26-20) on six straight wins. No third-tier form data, so lean on the price once it lands. Predicted XIs from El Gol Digital.",
+      "news": [
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Saliba, Buchanan.",
+          "src": "El Gol Digital (14 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "in",
+          "text": "Oluwaseyi, Akhomach and Foyth are available; Luiz Junior is due to start in goal.",
+          "src": "El Gol Digital (14 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Likely the same XI that won 2-0 at Gimnastic; Ilahude has nine goals this season.",
+          "src": "El Gol Digital (14 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "predicted",
+        "source": "El Gol Digital predicted XIs (14 Dec)",
+        "home": {
+          "formation": "4-3-3",
+          "xi": [
+            "Fer Pérez",
+            "Javi Antón",
+            "Quintana",
+            "Iván Pérez",
+            "David Cuenca",
+            "Rafa Diz",
+            "Juan Aspra",
+            "Luismi Gutiérrez",
+            "Agüero",
+            "Adrià Gené",
+            "Destiny Ilahude"
+          ]
+        },
+        "away": {
+          "formation": "4-2-3-1",
+          "xi": [
+            "Luiz Júnior",
+            "Freeman",
+            "Pau Navarro",
+            "Costa",
+            "Cardona",
+            "Thiam",
+            "Pape Gueye",
+            "Ilias Akhomach",
+            "Gerard Moreno",
+            "Alberto Moleiro",
+            "Ayoze Pérez"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "title": "El Gol Digital: Antequera v Villarreal",
+          "url": "https://www.elgoldigital.com/futbol/copa-del-rey/antequera-villarreal-copa-del-rey-inigo-perez-luiz-junior"
+        },
+        {
+          "title": "La Grada: LaLiga table after matchday 16",
+          "url": "https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-lunes/"
+        },
+        {
+          "title": "VAVEL: Primera Federación 2026/27 table (15 Dec)",
+          "url": "https://www.vavel.com/es/data/primera-rfef/clasificacion/"
+        },
+        {
+          "title": "Sport Flash: Copa del Rey, 15 December",
+          "url": "https://www.sport-flash.com/sports/football/es/calendar/2026-12-15/copa-del-rey-2026-2027"
+        },
+        {
+          "title": "football-data.co.uk results and match stats",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "referee": {
+        "name": "Álvaro Cánovas García-Villarrubia",
+        "country": "ESP",
+        "note": "Named by El Gol Digital. No card stats found."
+      },
+      "previewNotes": {
+        "stakes": "Antequera are 8th in Primera Federación group 2 (23 points, 24-20 in 16), knocked out Levante 2-0 and haven't conceded in this cup; Ilahude has nine goals. Villarreal are 8th in LaLiga on 24 (26-20) and have won six in a row, with only Saliba and Buchanan out. Villarreal haven't got past this round since 2022-23. Referee Álvaro Cánovas García-Villarrubia.",
+        "expect": "Villarreal are the steadiest of today's LaLiga visitors and close to full availability; a controlled away win by one or two goals is the likeliest outcome."
+      },
+      "preview": "Antequera are 8th in Primera Federación group 2 (23 points, 24-20 in 16), knocked out Levante 2-0 and haven't conceded in this cup; Ilahude has nine goals. Villarreal are 8th in LaLiga on 24 (26-20) and have won six in a row, with only Saliba and Buchanan out. Villarreal haven't got past this round since 2022-23. Referee Álvaro Cánovas García-Villarrubia.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Villarreal are the steadiest of today's LaLiga visitors and close to full availability; a controlled away win by one or two goals is the likeliest outcome."
     }
   ]
 }
