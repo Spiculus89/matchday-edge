@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-16T10:11:32.901Z",
-  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
+  "updated": "2026-12-17T00:53:03.502Z",
+  "updateNote": "Early team news for all 18 Conference League games (collected overnight). Prices, form and picks follow with the next odds and morning runs.",
   "skeleton": true,
   "matches": [
     {
@@ -1309,6 +1309,4737 @@
           "assists": 3
         }
       }
+    },
+    {
+      "id": "aja-get",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Ajax",
+        "short": "Ajax"
+      },
+      "away": {
+        "name": "Getafe",
+        "short": "Getafe"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Ajax 10th (9 pts), Getafe 25th (4); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Ajax: Out: Marcos Leonardo, Dolberg, Bounida (attack), ter Stegen, Mokio, Wijndal. Getafe: Out: Djene, Carvajal, Mangala, Femenia, Juanmi, Uche. Getafe: Doubt: Terrats (forced off at Real Sociedad). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Marcos Leonardo, Dolberg, Bounida (attack), ter Stegen, Mokio, Wijndal.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Djene, Carvajal, Mangala, Femenia, Juanmi, Uche.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Doubt: Terrats (forced off at Real Sociedad).",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Arokodare has 17 goals in 23 games and leads the attack.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Ajax 10th (9 pts), Getafe 25th (4) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Mole: Ajax vs Getafe preview",
+          "url": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Ajax, Getafe: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Marc-André ter Stegen",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 990
+          },
+          {
+            "name": "Youri Baas",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 11,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.85,
+            "sot90": 0.08,
+            "fouls90": 0.31,
+            "tackles90": 1.31,
+            "mins": 1165
+          },
+          {
+            "name": "Lucas Rosa",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 8,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.76,
+            "sot90": 0.1,
+            "fouls90": 1.9,
+            "tackles90": 3.05,
+            "mins": 945
+          },
+          {
+            "name": "Davy Klaassen",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 16,
+            "goals": 5,
+            "assists": 2,
+            "pens": true,
+            "shots90": 1.58,
+            "sot90": 0.79,
+            "fouls90": 0.69,
+            "tackles90": 1.68,
+            "mins": 909
+          },
+          {
+            "name": "Julian Brandt",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 24,
+            "goals": 8,
+            "assists": 3,
+            "shots90": 2.41,
+            "sot90": 1.21,
+            "fouls90": 0.2,
+            "tackles90": 0.6,
+            "mins": 895
+          },
+          {
+            "name": "Oscar Gloukh",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 37,
+            "goals": 1,
+            "assists": 8,
+            "shots90": 3.39,
+            "sot90": 1.38,
+            "fouls90": 0.46,
+            "tackles90": 0.73,
+            "mins": 981
+          },
+          {
+            "name": "Jorthy Mokio",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 20,
+            "goals": 4,
+            "assists": 1,
+            "shots90": 1.94,
+            "sot90": 0.68,
+            "fouls90": 1.55,
+            "tackles90": 1.94,
+            "mins": 928
+          },
+          {
+            "name": "Aaron Bouwman",
+            "pos": "DF",
+            "start": 0.82,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.69,
+            "sot90": 0.4,
+            "fouls90": 0.59,
+            "tackles90": 0.69,
+            "mins": 911
+          },
+          {
+            "name": "Tolu Arokodare",
+            "pos": "FW",
+            "start": 0.82,
+            "shots": 45,
+            "goals": 9,
+            "assists": 1,
+            "shots90": 4.86,
+            "sot90": 1.84,
+            "fouls90": 1.4,
+            "tackles90": 0.43,
+            "mins": 833
+          },
+          {
+            "name": "Steven Berghuis",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 22,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 3.49,
+            "sot90": 1.58,
+            "fouls90": 0.79,
+            "tackles90": 1.43,
+            "mins": 568
+          },
+          {
+            "name": "Owen Wijndal",
+            "pos": "DF",
+            "start": 0.59,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.4,
+            "sot90": 0,
+            "fouls90": 0.8,
+            "tackles90": 1.2,
+            "mins": 675
+          },
+          {
+            "name": "Caio Henrique",
+            "pos": "DF",
+            "start": 0.51,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.37,
+            "sot90": 0,
+            "fouls90": 0.55,
+            "tackles90": 1.29,
+            "mins": 488
+          },
+          {
+            "name": "Sofyan Amrabat",
+            "pos": "MF",
+            "start": 0.51,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.52,
+            "sot90": 0.13,
+            "fouls90": 1.31,
+            "tackles90": 2.1,
+            "mins": 687
+          },
+          {
+            "name": "Thilo Kehrer",
+            "pos": "DF",
+            "start": 0.43,
+            "shots": 5,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.02,
+            "sot90": 0.61,
+            "fouls90": 0.41,
+            "tackles90": 1.42,
+            "mins": 443
+          },
+          {
+            "name": "Dies Janse",
+            "pos": "DF",
+            "start": 0.43,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.37,
+            "sot90": 0,
+            "fouls90": 1.11,
+            "tackles90": 1.11,
+            "mins": 485
+          },
+          {
+            "name": "Maarten Paes",
+            "pos": "GK",
+            "start": 0.36,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 360
+          },
+          {
+            "name": "Anton Gaaei",
+            "pos": "DF",
+            "start": 0.36,
+            "shots": 10,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 2.32,
+            "sot90": 0.46,
+            "fouls90": 2.32,
+            "tackles90": 3.25,
+            "mins": 388
+          },
+          {
+            "name": "Abdellah Ouazane",
+            "pos": "MF",
+            "start": 0.36,
+            "shots": 30,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 5.86,
+            "sot90": 1.95,
+            "fouls90": 1.37,
+            "tackles90": 1.37,
+            "mins": 461
+          }
+        ],
+        "away": [
+          {
+            "name": "David Soria",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1350
+          },
+          {
+            "name": "Ramón Terrats",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 28,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.35,
+            "sot90": 0.59,
+            "fouls90": 1.18,
+            "tackles90": 1.01,
+            "mins": 1071
+          },
+          {
+            "name": "Martín Satriano",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 32,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 2.51,
+            "sot90": 0.55,
+            "fouls90": 1.57,
+            "tackles90": 0.86,
+            "mins": 1148
+          },
+          {
+            "name": "Johan Mojica",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.67,
+            "sot90": 0.08,
+            "fouls90": 0.59,
+            "tackles90": 1.42,
+            "mins": 1074
+          },
+          {
+            "name": "Djené",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 1.1,
+            "tackles90": 1.83,
+            "mins": 984
+          },
+          {
+            "name": "Andrés García",
+            "pos": "DF",
+            "start": 0.78,
+            "shots": 11,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.93,
+            "sot90": 0.25,
+            "fouls90": 0.93,
+            "tackles90": 2.37,
+            "mins": 1063
+          },
+          {
+            "name": "Nemanja Gudelj",
+            "pos": "MF",
+            "start": 0.78,
+            "shots": 13,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.17,
+            "sot90": 0.09,
+            "fouls90": 2.33,
+            "tackles90": 1.52,
+            "mins": 1004
+          },
+          {
+            "name": "Enes Ünal",
+            "pos": "FW",
+            "start": 0.78,
+            "shots": 18,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 1.53,
+            "sot90": 0.51,
+            "fouls90": 1.36,
+            "tackles90": 0.76,
+            "mins": 1059
+          },
+          {
+            "name": "Zaid Romero",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0.11,
+            "fouls90": 0.87,
+            "tackles90": 1.42,
+            "mins": 824
+          },
+          {
+            "name": "Orel Mangala",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 8,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.76,
+            "sot90": 0.19,
+            "fouls90": 1.99,
+            "tackles90": 0.85,
+            "mins": 950
+          },
+          {
+            "name": "Mario Martín",
+            "pos": "MF",
+            "start": 0.72,
+            "shots": 11,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.27,
+            "sot90": 0.35,
+            "fouls90": 2.42,
+            "tackles90": 1.61,
+            "mins": 782
+          },
+          {
+            "name": "Francho Serrano",
+            "pos": "MF",
+            "start": 0.58,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.66,
+            "sot90": 0.13,
+            "fouls90": 1.19,
+            "tackles90": 1.19,
+            "mins": 678
+          },
+          {
+            "name": "Kiko Femenía",
+            "pos": "DF",
+            "start": 0.45,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 1.19,
+            "tackles90": 0.95,
+            "mins": 377
+          },
+          {
+            "name": "Ivan Azón",
+            "pos": "FW",
+            "start": 0.45,
+            "shots": 15,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 2.61,
+            "sot90": 1.04,
+            "fouls90": 1.39,
+            "tackles90": 0.35,
+            "mins": 518
+          },
+          {
+            "name": "Sebastián Boselli",
+            "pos": "DF",
+            "start": 0.38,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.87,
+            "sot90": 0.17,
+            "fouls90": 2.97,
+            "tackles90": 3.32,
+            "mins": 515
+          },
+          {
+            "name": "Dani Carvajal",
+            "pos": "DF",
+            "start": 0.32,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.26,
+            "sot90": 0,
+            "fouls90": 1.54,
+            "tackles90": 1.29,
+            "mins": 350
+          },
+          {
+            "name": "Jean Ives Valou",
+            "pos": "DF",
+            "start": 0.32,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.63,
+            "sot90": 0,
+            "fouls90": 0.63,
+            "tackles90": 0.63,
+            "mins": 287
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 289,
+          "goals": 39,
+          "assists": 30
+        },
+        "away": {
+          "shots": 166,
+          "goals": 8,
+          "assists": 6
+        }
+      },
+      "form20": {
+        "home": {
+          "gf": 2.35,
+          "ga": 1.05,
+          "games": 20
+        },
+        "away": {
+          "gf": 0.6,
+          "ga": 1.4,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "corners": 5.54,
+          "fouls": 9.35,
+          "shots": 18.7,
+          "sot": 6.7
+        },
+        "away": {
+          "corners": 3.43,
+          "fouls": 14.9,
+          "shots": 10.8,
+          "sot": 2.65
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.95,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 2.8,
+          "redsPg": 0.4
+        }
+      },
+      "previewNotes": {
+        "stakes": "Ajax are 10th on nine points, one point off the top eight, and need a win to have a chance of skipping the play-offs. Getafe are 25th on four, one point below the line, so they need a result too. Getafe have one win in their last six (4-1 against Inter Escaldes), went out of the cup at Real Avila and sit 18th in La Liga. Ajax miss Marcos Leonardo, Dolberg and Bounida, but Arokodare (17 goals in 23 games) is fit; Getafe are without Djene, Carvajal and Mangala.",
+        "expect": "Ajax should have the ball and the better chances against a side that hasn't scored in its last four away games. Getafe can't sit on a draw for 90 minutes, so the game should open up late."
+      },
+      "preview": "Ajax are 10th on nine points, one point off the top eight, and need a win to have a chance of skipping the play-offs. Getafe are 25th on four, one point below the line, so they need a result too. Getafe have one win in their last six (4-1 against Inter Escaldes), went out of the cup at Real Avila and sit 18th in La Liga. Ajax miss Marcos Leonardo, Dolberg and Bounida, but Arokodare (17 goals in 23 games) is fit; Getafe are without Djene, Carvajal and Mangala.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Ajax should have the ball and the better chances against a side that hasn't scored in its last four away games. Getafe can't sit on a draw for 90 minutes, so the game should open up late."
+    },
+    {
+      "id": "ata-mja",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Atalanta",
+        "short": "Atalanta"
+      },
+      "away": {
+        "name": "Mjallby AIF",
+        "short": "Mjallby"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Atalanta 6th (10 pts), Mjallby 20th (7); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Atalanta: Out: Raspadori (thigh), goalkeeper Carnesecchi (knee). Kessie (thigh) is unlikely to start. Mjallby: Out: Stavitski (back), Dalsgaard. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Raspadori (thigh), goalkeeper Carnesecchi (knee). Kessie (thigh) is unlikely to start.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Stavitski (back), Dalsgaard.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Scamacca scored off the bench last time and could start.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Atalanta 6th (10 pts), Mjallby 20th (7) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Mole: Atalanta vs Mjallby preview",
+          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Atalanta, Mjallby: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Marco Carnesecchi",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.09,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 990
+          },
+          {
+            "name": "Giorgio Scalvini",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.09,
+            "sot90": 0,
+            "fouls90": 0.94,
+            "tackles90": 2.14,
+            "mins": 1053
+          },
+          {
+            "name": "Éderson",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 15,
+            "goals": 2,
+            "assists": 0,
+            "pens": true,
+            "shots90": 1.32,
+            "sot90": 0.79,
+            "fouls90": 1.76,
+            "tackles90": 1.32,
+            "mins": 1020
+          },
+          {
+            "name": "Charles De Ketelaere",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 23,
+            "goals": 3,
+            "assists": 3,
+            "shots90": 1.95,
+            "sot90": 0.85,
+            "fouls90": 0.93,
+            "tackles90": 1.19,
+            "mins": 1061
+          },
+          {
+            "name": "Davide Zappacosta",
+            "pos": "DF",
+            "start": 0.82,
+            "shots": 10,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.98,
+            "sot90": 0.39,
+            "fouls90": 0.88,
+            "tackles90": 2.45,
+            "mins": 918
+          },
+          {
+            "name": "Nikola Krstovic",
+            "pos": "FW",
+            "start": 0.82,
+            "shots": 42,
+            "goals": 9,
+            "assists": 2,
+            "shots90": 3.86,
+            "sot90": 1.93,
+            "fouls90": 1.47,
+            "tackles90": 0.64,
+            "mins": 979
+          },
+          {
+            "name": "Raoul Bellanova",
+            "pos": "DF",
+            "start": 0.74,
+            "shots": 1,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.13,
+            "sot90": 0,
+            "fouls90": 0.51,
+            "tackles90": 1.02,
+            "mins": 706
+          },
+          {
+            "name": "Eljif Elmas",
+            "pos": "MF",
+            "start": 0.67,
+            "shots": 10,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 1.29,
+            "sot90": 0.65,
+            "fouls90": 0.91,
+            "tackles90": 1.81,
+            "mins": 695
+          },
+          {
+            "name": "Thomas Kristensen",
+            "pos": "DF",
+            "start": 0.59,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.66,
+            "sot90": 0.17,
+            "fouls90": 0.99,
+            "tackles90": 0.83,
+            "mins": 544
+          },
+          {
+            "name": "Mario Pasalic",
+            "pos": "MF",
+            "start": 0.59,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.93,
+            "sot90": 0.53,
+            "fouls90": 0.26,
+            "tackles90": 1.19,
+            "mins": 680
+          },
+          {
+            "name": "Nicola Zalewski",
+            "pos": "MF",
+            "start": 0.59,
+            "shots": 13,
+            "goals": 1,
+            "assists": 7,
+            "shots90": 1.76,
+            "sot90": 0.95,
+            "fouls90": 1.08,
+            "tackles90": 2.3,
+            "mins": 665
+          },
+          {
+            "name": "Sead Kolasinac",
+            "pos": "DF",
+            "start": 0.51,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.19,
+            "sot90": 0,
+            "fouls90": 0.37,
+            "tackles90": 0.75,
+            "mins": 481
+          },
+          {
+            "name": "Lorenzo Bernasconi",
+            "pos": "DF",
+            "start": 0.51,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.44,
+            "sot90": 0.29,
+            "fouls90": 0,
+            "tackles90": 1.47,
+            "mins": 614
+          },
+          {
+            "name": "Franck Kessié",
+            "pos": "MF",
+            "start": 0.51,
+            "shots": 12,
+            "goals": 3,
+            "assists": 0,
+            "pens": true,
+            "shots90": 2.1,
+            "sot90": 1.05,
+            "fouls90": 1.58,
+            "tackles90": 2.63,
+            "mins": 514
+          },
+          {
+            "name": "Jon Rowe",
+            "pos": "FW",
+            "start": 0.51,
+            "shots": 18,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 2.85,
+            "sot90": 0.63,
+            "fouls90": 1.58,
+            "tackles90": 1.74,
+            "mins": 568
+          },
+          {
+            "name": "Gianluca Gaetano",
+            "pos": "MF",
+            "start": 0.43,
+            "shots": 4,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.77,
+            "sot90": 0.39,
+            "fouls90": 1.16,
+            "tackles90": 1.93,
+            "mins": 467
+          },
+          {
+            "name": "Odilon Kossounou",
+            "pos": "DF",
+            "start": 0.36,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.25,
+            "sot90": 0,
+            "fouls90": 0.25,
+            "tackles90": 1.25,
+            "mins": 360
+          },
+          {
+            "name": "Lazar Samardzic",
+            "pos": "MF",
+            "start": 0.36,
+            "shots": 14,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 3.24,
+            "sot90": 0.23,
+            "fouls90": 0.46,
+            "tackles90": 2.78,
+            "mins": 389
+          }
+        ],
+        "away": [
+          {
+            "name": "Axel Norén",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 17,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.73,
+            "sot90": 0.26,
+            "fouls90": 1.03,
+            "tackles90": 1.63,
+            "mins": 2102
+          },
+          {
+            "name": "Abdullah Iqbal",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 8,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.33,
+            "sot90": 0.08,
+            "fouls90": 0.91,
+            "tackles90": 0.83,
+            "mins": 2164
+          },
+          {
+            "name": "Jesper Gustavsson",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 9,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.33,
+            "sot90": 0.07,
+            "fouls90": 1.38,
+            "tackles90": 0.82,
+            "mins": 2419
+          },
+          {
+            "name": "Villiam Granath",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 26,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 1.11,
+            "sot90": 0.34,
+            "fouls90": 1.5,
+            "tackles90": 1.84,
+            "mins": 2105
+          },
+          {
+            "name": "Jacob Bergstrom",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 44,
+            "goals": 10,
+            "assists": 0,
+            "pens": true,
+            "shots90": 1.69,
+            "sot90": 0.92,
+            "fouls90": 1.35,
+            "tackles90": 0.27,
+            "mins": 2338
+          },
+          {
+            "name": "Tony Miettinen",
+            "pos": "DF",
+            "start": 0.83,
+            "shots": 16,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 0.78,
+            "sot90": 0.24,
+            "fouls90": 1.57,
+            "tackles90": 0.98,
+            "mins": 1838
+          },
+          {
+            "name": "Robin Wallinder",
+            "pos": "GK",
+            "start": 0.79,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.05,
+            "mins": 1800
+          },
+          {
+            "name": "Viktor Gustafson",
+            "pos": "MF",
+            "start": 0.75,
+            "shots": 12,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.65,
+            "sot90": 0.22,
+            "fouls90": 2.12,
+            "tackles90": 0.98,
+            "mins": 1658
+          },
+          {
+            "name": "Jeppe Kjaer Jensen",
+            "pos": "MF",
+            "start": 0.68,
+            "shots": 30,
+            "goals": 3,
+            "assists": 3,
+            "shots90": 1.84,
+            "sot90": 0.55,
+            "fouls90": 2.08,
+            "tackles90": 1.23,
+            "mins": 1469
+          },
+          {
+            "name": "Tom Pettersson",
+            "pos": "DF",
+            "start": 0.57,
+            "shots": 13,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 0.96,
+            "sot90": 0.37,
+            "fouls90": 1.11,
+            "tackles90": 0.67,
+            "mins": 1216
+          },
+          {
+            "name": "Max Nielsen",
+            "pos": "DF",
+            "start": 0.53,
+            "shots": 13,
+            "goals": 0,
+            "assists": 3,
+            "shots90": 1,
+            "sot90": 0.31,
+            "fouls90": 1.38,
+            "tackles90": 1.31,
+            "mins": 1171
+          },
+          {
+            "name": "Áki Debes Samuelsen",
+            "pos": "FW",
+            "start": 0.46,
+            "shots": 40,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 2.89,
+            "sot90": 1.15,
+            "fouls90": 1.08,
+            "tackles90": 0.65,
+            "mins": 1247
+          },
+          {
+            "name": "Ludvig Tidstrand",
+            "pos": "MF",
+            "start": 0.35,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.86,
+            "sot90": 0.22,
+            "fouls90": 1.94,
+            "tackles90": 1.18,
+            "mins": 836
+          },
+          {
+            "name": "Olle Lindberg",
+            "pos": "MF",
+            "start": 0.35,
+            "shots": 9,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 1.11,
+            "sot90": 0.49,
+            "fouls90": 1.6,
+            "tackles90": 0.74,
+            "mins": 729
+          },
+          {
+            "name": "Ali Youssef",
+            "pos": "FW",
+            "start": 0.35,
+            "shots": 28,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 3.35,
+            "sot90": 1.31,
+            "fouls90": 0.96,
+            "tackles90": 0.36,
+            "mins": 753
+          },
+          {
+            "name": "Ludvig Svanberg",
+            "pos": "DF",
+            "start": 0.31,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.37,
+            "sot90": 0.37,
+            "fouls90": 1.66,
+            "tackles90": 1.48,
+            "mins": 487
+          },
+          {
+            "name": "Alexander Lundin",
+            "pos": "GK",
+            "start": 0.27,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 540
+          },
+          {
+            "name": "Mads Enggård",
+            "pos": "MF",
+            "start": 0.27,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.08,
+            "sot90": 0.36,
+            "fouls90": 1.98,
+            "tackles90": 1.8,
+            "mins": 501
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 195,
+          "goals": 25,
+          "assists": 18
+        },
+        "away": {
+          "shots": 291,
+          "goals": 26,
+          "assists": 19
+        }
+      },
+      "form20": {
+        "home": {
+          "gf": 1.7,
+          "ga": 1.7,
+          "games": 20
+        },
+        "away": {
+          "gf": 0.9,
+          "ga": 1.75,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "fouls": 11.05,
+          "shots": 14,
+          "sot": 5.7
+        },
+        "away": {}
+      },
+      "previewNotes": {
+        "stakes": "Atalanta are sixth on ten points and a win guarantees the last 16. Mjallby are 20th on seven and not yet sure of a play-off place. Atalanta are unbeaten in eight and have 13 goals in the league phase, the last six of them at Riga; Mjallby are winless in five and lost their last two European games 1-0. Raspadori and Carnesecchi are out and Kessie is unlikely to start. Mjallby have conceded only three goals in five games here.",
+        "expect": "Atalanta should win at home with something still to play for. Mjallby defend well enough that a narrow lead for an hour is more likely than another rout."
+      },
+      "preview": "Atalanta are sixth on ten points and a win guarantees the last 16. Mjallby are 20th on seven and not yet sure of a play-off place. Atalanta are unbeaten in eight and have 13 goals in the league phase, the last six of them at Riga; Mjallby are winless in five and lost their last two European games 1-0. Raspadori and Carnesecchi are out and Kessie is unlikely to start. Mjallby have conceded only three goals in five games here.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Atalanta should win at home with something still to play for. Mjallby defend well enough that a narrow lead for an hour is more likely than another rout."
+    },
+    {
+      "id": "bor-rig",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Borac Banja Luka",
+        "short": "Borac"
+      },
+      "away": {
+        "name": "Riga FC",
+        "short": "Riga"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Borac 30th (3 pts), Riga 33rd (3); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Borac: Out: top scorer Luka Juricic (hurt after six minutes at Hearts, probably out for the season), Stefan Savic (Achilles). Borac: Suspended: Herrera and Majers. Pascual and Rogan return (some previews still list Pascual as banned). Riga: Suspended: goalkeeper Kenan Piric (red card). Riga: Out: Varslavans (ACL). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: top scorer Luka Juricic (hurt after six minutes at Hearts, probably out for the season), Stefan Savic (Achilles).",
+          "src": "SportSport.ba, 7M"
+        },
+        {
+          "team": "home",
+          "tag": "suspended",
+          "text": "Suspended: Herrera and Majers. Pascual and Rogan return (some previews still list Pascual as banned).",
+          "src": "Nezavisne"
+        },
+        {
+          "team": "away",
+          "tag": "suspended",
+          "text": "Suspended: goalkeeper Kenan Piric (red card).",
+          "src": "7M"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Varslavans (ACL).",
+          "src": "7M"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Borac 30th (3 pts), Riga 33rd (3) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Nezavisne: Marinovic before Riga (16 Dec 2026)",
+          "url": "https://www.nezavisne.com/sport/fudbal/Marinovic-Riga-najkvalitetniji-protivnik-poslije-Atalante-koji-dolazi-u-Banjaluku/997528"
+        },
+        {
+          "title": "SportSport.ba: Juricic out (16 Dec 2026)",
+          "url": "https://sportsport.ba/fudbal/luka-juricic-borac-zestok-udarac-banjalucani/536526"
+        },
+        {
+          "title": "7M: Borac vs Riga preview (16 Dec 2026)",
+          "url": "https://news.7msport.com/news/newsdata/20261216/277629.shtml"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "Both have three points and sit outside the top 24 (Borac 30th, Riga 33rd), so each needs a win and help elsewhere; a draw is no use to either. Borac lose top scorer Luka Juricic, hurt early at Hearts, and Herrera and Majers are suspended, though Pascual and Rogan are back. Riga's first-choice goalkeeper Piric is suspended and they lost 6-1 to Atalanta last time. Borac have won seven of eight home games this season but have lost their last three in Europe.",
+        "expect": "Home form points to Borac, but without Juricic the goals are harder to find. Two sides that must win should leave space in the last half hour."
+      },
+      "preview": "Both have three points and sit outside the top 24 (Borac 30th, Riga 33rd), so each needs a win and help elsewhere; a draw is no use to either. Borac lose top scorer Luka Juricic, hurt early at Hearts, and Herrera and Majers are suspended, though Pascual and Rogan are back. Riga's first-choice goalkeeper Piric is suspended and they lost 6-1 to Atalanta last time. Borac have won seven of eight home games this season but have lost their last three in Europe.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Home form points to Borac, but without Juricic the goals are harder to find. Two sides that must win should leave space in the last half hour."
+    },
+    {
+      "id": "bra-egn",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Braga",
+        "short": "Braga"
+      },
+      "away": {
+        "name": "Egnatia",
+        "short": "Egnatia"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Braga 19th (7 pts), Egnatia 17th (8); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Braga: Out: Lagerbielke (muscle), Niakate (Achilles). Braga: Doubt: Barisic (off injured at Benfica), Wind (missed the last three squads). Egnatia: Out: Bakayoko (ACL); Sota expected to miss out. Hoxha, Duka, Bakalli and Cullhaj aren't registered for UEFA games. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Lagerbielke (muscle), Niakate (Achilles).",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Doubt: Barisic (off injured at Benfica), Wind (missed the last three squads).",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Bakayoko (ACL); Sota expected to miss out. Hoxha, Duka, Bakalli and Cullhaj aren't registered for UEFA games.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Braga 19th (7 pts), Egnatia 17th (8) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Mole: Braga vs Egnatia preview",
+          "url": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "Egnatia (17th, eight points) are already sure of the top 24, the first Albanian club to get this far; Braga (19th, seven) need a point to be safe and a win for a better play-off seeding. Braga have won 15 of their last 17 home European games with 13 clean sheets, but lost their last two, at Brann and Benfica. Centre-backs Lagerbielke and Niakate are out and Barisic is a doubt. Egnatia have one point from two away games in the league phase.",
+        "expect": "Braga should control it and their home record suggests a clean sheet is realistic. Egnatia have no need to take risks."
+      },
+      "preview": "Egnatia (17th, eight points) are already sure of the top 24, the first Albanian club to get this far; Braga (19th, seven) need a point to be safe and a win for a better play-off seeding. Braga have won 15 of their last 17 home European games with 13 clean sheets, but lost their last two, at Brann and Benfica. Centre-backs Lagerbielke and Niakate are out and Barisic is a doubt. Egnatia have one point from two away games in the league phase.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Braga should control it and their home record suggests a clean sheet is realistic. Egnatia have no need to take risks."
+    },
+    {
+      "id": "crv-tra",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Crvena Zvezda",
+        "short": "Crvena Zvezda"
+      },
+      "away": {
+        "name": "Trabzonspor",
+        "short": "Trabzonspor"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Crvena Zvezda 16th (8 pts), Trabzonspor 3rd (12); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Crvena Zvezda: Out: Katai (surgery). Trabzonspor: Out: Salah (thigh) and Fabinho (hip) did not travel. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Katai (surgery).",
+          "src": "Danas"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Salah (thigh) and Fabinho (hip) did not travel.",
+          "src": "Danas, Nova.rs"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Franculino is back in the squad after about six weeks out (back).",
+          "src": "Nova.rs"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Crvena Zvezda 16th (8 pts), Trabzonspor 3rd (12) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Danas: Riera before Trabzonspor (16 Dec 2026)",
+          "url": "https://www.danas.rs/sport/albert-rijera-crvena-zvezda-trabzonspor/"
+        },
+        {
+          "title": "Nova.rs: Salah and Fabinho not travelling (16 Dec 2026)",
+          "url": "https://nova.rs/sport/fudbal/crvena-zvezda-trabzon-sastavi-salah-fabinjo"
+        },
+        {
+          "title": "Sports Gambler: Crvena zvezda vs Trabzonspor",
+          "url": "https://www.sportsgambler.com/betting-tips/football/crvena-zvezda-vs-trabzonspor-prediction-lineups-odds-2026-12-17/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "Trabzonspor are third on 12 points and a win could take them top; Crvena Zvezda are 16th on eight and need a win for a top-eight chance and a better play-off seeding. Salah and Fabinho did not travel, which takes a lot out of the visitors, though Franculino is back in the squad. Zvezda are without Katai. Zvezda have eight wins and two draws in their last ten; Trabzonspor lost 3-1 at Fenerbahce on Sunday after a long winning run.",
+        "expect": "Zvezda should be stronger at home than the table suggests with Salah missing. Trabzonspor are nearly safe in the top eight, so Zvezda have the greater need."
+      },
+      "preview": "Trabzonspor are third on 12 points and a win could take them top; Crvena Zvezda are 16th on eight and need a win for a top-eight chance and a better play-off seeding. Salah and Fabinho did not travel, which takes a lot out of the visitors, though Franculino is back in the squad. Zvezda are without Katai. Zvezda have eight wins and two draws in their last ten; Trabzonspor lost 3-1 at Fenerbahce on Sunday after a long winning run.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Zvezda should be stronger at home than the table suggests with Salah missing. Trabzonspor are nearly safe in the top eight, so Zvezda have the greater need."
+    },
+    {
+      "id": "csk-thu",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "CSKA Sofia",
+        "short": "CSKA Sofia"
+      },
+      "away": {
+        "name": "Thun",
+        "short": "Thun"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. CSKA Sofia 26th (4 pts), Thun 31st (3); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). CSKA Sofia: Out: Leo Pereira (adductor). Thun: Out: Dahler, Bamert, Saiz; Kait and Christoffersson also listed. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Leo Pereira (adductor).",
+          "src": "Yahoo Sports"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Dahler, Bamert, Saiz; Kait and Christoffersson also listed.",
+          "src": "Yahoo Sports, Sports Gambler"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: CSKA Sofia 26th (4 pts), Thun 31st (3) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Winbet News: CSKA Sofia vs Thun (16 Dec 2026)",
+          "url": "https://news.winbet.bg/articles/liga-na-konferenciite-cska-izliza-za-reshavasha-pobeda-sreshu-tyun"
+        },
+        {
+          "title": "Yahoo Sports: CSKA Sofia vs Thun preview",
+          "url": "https://sports.yahoo.com/soccer/articles/preview-cska-sofia-vs-fc-203000932.html"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "CSKA are 26th on four points, one below the line, and a win should almost certainly take them through; Thun (31st, three points) need a win and other results. CSKA lead the Bulgarian league and have won three in a row without conceding, the last 4-0 against Slavia in the cup. Thun have two wins in eight, lost their last seven European away games and threw away a 2-0 lead against Gent last week. Thun are missing several players, CSKA only Leo Pereira.",
+        "expect": "CSKA should win this at home. Thun have scored in five straight games but conceded in 12 straight away from home, so a CSKA win with a Thun goal in it is quite possible."
+      },
+      "preview": "CSKA are 26th on four points, one below the line, and a win should almost certainly take them through; Thun (31st, three points) need a win and other results. CSKA lead the Bulgarian league and have won three in a row without conceding, the last 4-0 against Slavia in the cup. Thun have two wins in eight, lost their last seven European away games and threw away a 2-0 lead against Gent last week. Thun are missing several players, CSKA only Leo Pereira.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: CSKA should win this at home. Thun have scored in five straight games but conceded in 12 straight away from home, so a CSKA win with a Thun goal in it is quite possible."
+    },
+    {
+      "id": "gen-bra",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Gent",
+        "short": "Gent"
+      },
+      "away": {
+        "name": "Brann",
+        "short": "Brann"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Gent 18th (8 pts), Brann 9th (10); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Gent: Out: Burgess, Ngom, De Vlieger. Gent: Doubt: centre-back Van der Heyden (muscle). Brann: Out (did not travel): Pedersen, Soerensen, Kjartansson, Boakye, Opsahl, Tronstad. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Burgess, Ngom, De Vlieger.",
+          "src": "Sports Gambler"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Doubt: centre-back Van der Heyden (muscle).",
+          "src": "Voetbalkrant"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out (did not travel): Pedersen, Soerensen, Kjartansson, Boakye, Opsahl, Tronstad.",
+          "src": "Voetbalkrant"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Gent 18th (8 pts), Brann 9th (10) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Voetbalkrant: Gent doubt before Brann (16 Dec 2026)",
+          "url": "https://www.voetbalkrant.com/nieuws/2026-12-16/nog-een-groot-vraagteken-bij-kaa-gent-voor-belangrijke-europese-clash"
+        },
+        {
+          "title": "Voetbalkrant: Brann without six players (16 Dec 2026)",
+          "url": "https://www.voetbalkrant.com/nieuws/2026-12-16/rik-de-mil-krijgt-bijzonder-interessant-nieuws-vanuit-noorwegen-in-aanloop-naar-europese-wedstrijd"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Gent, Brann: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Davy Roef",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1170
+          },
+          {
+            "name": "Siebe van der Heyden",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.46,
+            "sot90": 0.15,
+            "fouls90": 0.85,
+            "tackles90": 1.31,
+            "mins": 1165
+          },
+          {
+            "name": "Tiago Araújo",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 14,
+            "goals": 2,
+            "assists": 6,
+            "shots90": 1.1,
+            "sot90": 0.31,
+            "fouls90": 0.63,
+            "tackles90": 1.73,
+            "mins": 1145
+          },
+          {
+            "name": "Mathias Delorge-Knieper",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 10,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.05,
+            "sot90": 0.31,
+            "fouls90": 0.73,
+            "tackles90": 2.93,
+            "mins": 860
+          },
+          {
+            "name": "Momodou Sonko",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 27,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 2.26,
+            "sot90": 0.92,
+            "fouls90": 0.25,
+            "tackles90": 1.76,
+            "mins": 1074
+          },
+          {
+            "name": "Christian Burgess",
+            "pos": "DF",
+            "start": 0.74,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.24,
+            "sot90": 0.12,
+            "fouls90": 0.12,
+            "tackles90": 1.76,
+            "mins": 765
+          },
+          {
+            "name": "Matties Volckaert",
+            "pos": "DF",
+            "start": 0.67,
+            "shots": 8,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 0.9,
+            "sot90": 0.79,
+            "fouls90": 1.01,
+            "tackles90": 1.57,
+            "mins": 801
+          },
+          {
+            "name": "Leo Da Silva Lopes",
+            "pos": "MF",
+            "start": 0.67,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.45,
+            "sot90": 0.11,
+            "fouls90": 1.47,
+            "tackles90": 1.92,
+            "mins": 795
+          },
+          {
+            "name": "Josué Yamir Vergara Ortega",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 31,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 3.72,
+            "sot90": 1.44,
+            "fouls90": 0.84,
+            "tackles90": 0.36,
+            "mins": 750
+          },
+          {
+            "name": "Mouhamed Ngom",
+            "pos": "DF",
+            "start": 0.59,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.11,
+            "sot90": 0,
+            "fouls90": 2.06,
+            "tackles90": 2.22,
+            "mins": 567
+          },
+          {
+            "name": "Abdelkahar Kadri",
+            "pos": "MF",
+            "start": 0.59,
+            "shots": 8,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.56,
+            "sot90": 0.58,
+            "fouls90": 0.39,
+            "tackles90": 1.75,
+            "mins": 463
+          },
+          {
+            "name": "Maksim Paskotši",
+            "pos": "DF",
+            "start": 0.51,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.28,
+            "sot90": 0,
+            "fouls90": 0.97,
+            "tackles90": 2.22,
+            "mins": 648
+          },
+          {
+            "name": "Tibe De Vlieger",
+            "pos": "MF",
+            "start": 0.51,
+            "shots": 5,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 0.71,
+            "sot90": 0.14,
+            "fouls90": 1.71,
+            "tackles90": 4.27,
+            "mins": 632
+          },
+          {
+            "name": "Hyllarion Goore",
+            "pos": "FW",
+            "start": 0.43,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.58,
+            "sot90": 0.79,
+            "fouls90": 1.38,
+            "tackles90": 2.56,
+            "mins": 457
+          },
+          {
+            "name": "Michel-Ange Balikwisha",
+            "pos": "FW",
+            "start": 0.36,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.25,
+            "sot90": 0.25,
+            "fouls90": 1.5,
+            "tackles90": 3.49,
+            "mins": 361
+          },
+          {
+            "name": "Ibrahima Cisse",
+            "pos": "FW",
+            "start": 0.36,
+            "shots": 5,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 1.38,
+            "sot90": 1.38,
+            "fouls90": 2.75,
+            "tackles90": 0.28,
+            "mins": 327
+          },
+          {
+            "name": "Kyrell Wilson",
+            "pos": "FW",
+            "start": 0.28,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "mins": 168
+          },
+          {
+            "name": "Max Dean",
+            "pos": "FW",
+            "start": 0.13,
+            "shots": 11,
+            "goals": 0,
+            "assists": 1,
+            "mins": 154
+          }
+        ],
+        "away": [
+          {
+            "name": "Joachim Soltvedt",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 42,
+            "goals": 4,
+            "assists": 7,
+            "pens": true,
+            "shots90": 1.75,
+            "sot90": 0.46,
+            "fouls90": 0.71,
+            "tackles90": 1.13,
+            "mins": 2160
+          },
+          {
+            "name": "Fredrik Knudsen",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 17,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.68,
+            "sot90": 0.16,
+            "fouls90": 0.72,
+            "tackles90": 1.49,
+            "mins": 2240
+          },
+          {
+            "name": "Noah Holm",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 71,
+            "goals": 9,
+            "assists": 2,
+            "shots90": 3.04,
+            "sot90": 1.07,
+            "fouls90": 1.84,
+            "tackles90": 0.73,
+            "mins": 2104
+          },
+          {
+            "name": "Thore Baardsen Pedersen",
+            "pos": "DF",
+            "start": 0.75,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.11,
+            "sot90": 0.06,
+            "fouls90": 0.51,
+            "tackles90": 0.28,
+            "mins": 1581
+          },
+          {
+            "name": "Kristall Máni Ingason",
+            "pos": "FW",
+            "start": 0.75,
+            "shots": 34,
+            "goals": 10,
+            "assists": 3,
+            "shots90": 1.86,
+            "sot90": 1.15,
+            "fouls90": 1.58,
+            "tackles90": 0.82,
+            "mins": 1648
+          },
+          {
+            "name": "Jacob Sørensen",
+            "pos": "MF",
+            "start": 0.68,
+            "shots": 14,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.79,
+            "sot90": 0.28,
+            "fouls90": 1.36,
+            "tackles90": 1.19,
+            "mins": 1593
+          },
+          {
+            "name": "Niklas Jensen",
+            "pos": "MF",
+            "start": 0.64,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.32,
+            "sot90": 0,
+            "fouls90": 0.96,
+            "tackles90": 2.5,
+            "mins": 1402
+          },
+          {
+            "name": "Matias Dyngeland",
+            "pos": "GK",
+            "start": 0.61,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0.07,
+            "tackles90": 0,
+            "mins": 1350
+          },
+          {
+            "name": "Kristian Eriksen",
+            "pos": "MF",
+            "start": 0.61,
+            "shots": 37,
+            "goals": 6,
+            "assists": 5,
+            "shots90": 2.28,
+            "sot90": 0.74,
+            "fouls90": 2.1,
+            "tackles90": 1.3,
+            "mins": 1459
+          },
+          {
+            "name": "Simen Vidtun Nilsen",
+            "pos": "GK",
+            "start": 0.57,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.07,
+            "mins": 1260
+          },
+          {
+            "name": "Vetle Dragsnes",
+            "pos": "DF",
+            "start": 0.57,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.38,
+            "sot90": 0.13,
+            "fouls90": 0.32,
+            "tackles90": 0.64,
+            "mins": 1411
+          },
+          {
+            "name": "Ulrick Mathisen",
+            "pos": "MF",
+            "start": 0.57,
+            "shots": 27,
+            "goals": 2,
+            "assists": 5,
+            "shots90": 1.96,
+            "sot90": 0.44,
+            "fouls90": 0.58,
+            "tackles90": 0.73,
+            "mins": 1238
+          },
+          {
+            "name": "Niklas Castro",
+            "pos": "FW",
+            "start": 0.53,
+            "shots": 31,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 2.45,
+            "sot90": 1.18,
+            "fouls90": 1.97,
+            "tackles90": 1.58,
+            "mins": 1141
+          },
+          {
+            "name": "Neraysho Kasanwirjo",
+            "pos": "DF",
+            "start": 0.42,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.84,
+            "sot90": 0.1,
+            "fouls90": 0.73,
+            "tackles90": 1.99,
+            "mins": 861
+          },
+          {
+            "name": "Eggert Aron Gudmundsson",
+            "pos": "MF",
+            "start": 0.38,
+            "shots": 10,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.47,
+            "sot90": 0.59,
+            "fouls90": 1.91,
+            "tackles90": 1.47,
+            "mins": 611
+          },
+          {
+            "name": "Bard Finne",
+            "pos": "FW",
+            "start": 0.31,
+            "shots": 28,
+            "goals": 6,
+            "assists": 2,
+            "pens": true,
+            "shots90": 3.77,
+            "sot90": 1.89,
+            "fouls90": 0.94,
+            "tackles90": 0.54,
+            "mins": 668
+          },
+          {
+            "name": "Saevar Atli Magnússon",
+            "pos": "FW",
+            "start": 0.27,
+            "shots": 11,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.66,
+            "sot90": 0.45,
+            "fouls90": 1.66,
+            "tackles90": 0.91,
+            "mins": 596
+          },
+          {
+            "name": "Leo Cornic",
+            "pos": "DF",
+            "start": 0.24,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.99,
+            "sot90": 0.17,
+            "fouls90": 1.16,
+            "tackles90": 2.81,
+            "mins": 545
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 161,
+          "goals": 20,
+          "assists": 13
+        },
+        "away": {
+          "shots": 370,
+          "goals": 45,
+          "assists": 31
+        }
+      },
+      "form20": {
+        "home": {
+          "gf": 1.25,
+          "ga": 1.1,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.65,
+          "ga": 1.85,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "fouls": 9.55,
+          "shots": 12.25,
+          "sot": 3.9
+        },
+        "away": {}
+      },
+      "previewNotes": {
+        "stakes": "Brann are ninth on ten points, outside the top eight only on tie-breakers, so a win could send them straight to the last 16; Gent (18th, eight) can overtake them with a win. Brann left six injured players at home, which thins the bench. Gent may be without a third centre-back if Van der Heyden doesn't make it, with Burgess and Ngom already out. Brann's Niklas Castro is the league phase's top scorer with four goals; Gent came from 2-0 down to win 3-2 at Thun last week.",
+        "expect": "Both sides want the win and both have holes at the back or on the bench, so chances at both ends are likely. Home advantage tips it towards Gent."
+      },
+      "preview": "Brann are ninth on ten points, outside the top eight only on tie-breakers, so a win could send them straight to the last 16; Gent (18th, eight) can overtake them with a win. Brann left six injured players at home, which thins the bench. Gent may be without a third centre-back if Van der Heyden doesn't make it, with Burgess and Ngom already out. Brann's Niklas Castro is the league phase's top scorer with four goals; Gent came from 2-0 down to win 3-2 at Thun last week.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Both sides want the win and both have holes at the back or on the bench, so chances at both ends are likely. Home advantage tips it towards Gent."
+    },
+    {
+      "id": "int-agf",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Inter Escaldes",
+        "short": "Inter Escaldes"
+      },
+      "away": {
+        "name": "AGF Aarhus",
+        "short": "AGF"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Inter Escaldes 32nd (3 pts), AGF 14th (8); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). AGF: Out: Yakob, Tingager, Serra, Nicolai Poulsen, goalkeeper Hansen. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Coach Felip Ortiz has left for Botosani; assistant Marc Castells is in charge.",
+          "src": "Tipsbladet"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Yakob, Tingager, Serra, Nicolai Poulsen, goalkeeper Hansen.",
+          "src": "KSDH, Tipsbladet"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Inter Escaldes 32nd (3 pts), AGF 14th (8) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "KSDH: Inter Escaldes vs AGF preview (16 Dec 2026)",
+          "url": "https://ksdh.dk/nyheder/inter-descaldes-agf-optakt-de-hviie-jagter-top-8-i-europaeisk-skaebnekamp/"
+        },
+        {
+          "title": "Tipsbladet: Inter Escaldes vs AGF",
+          "url": "https://www.tipsbladet.dk/nyhed/conference-league/inter-club-descaldes-agf"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "AGF (14th, eight points) are through to at least the play-offs and need a win to have a chance of the top eight; Inter (32nd, three) need a win plus results. AGF are unbeaten in nine and have conceded three goals in five league-phase games. Inter's coach has just left for Botosani and an assistant is in charge, but they did beat Copenhagen 2-0 here, half an hour of it against nine men. AGF have five players out. Referee: Dominik Stary (Czech Republic).",
+        "expect": "AGF should win, but Copenhagen already came unstuck in Andorra, so a comfortable margin isn't a given."
+      },
+      "preview": "AGF (14th, eight points) are through to at least the play-offs and need a win to have a chance of the top eight; Inter (32nd, three) need a win plus results. AGF are unbeaten in nine and have conceded three goals in five league-phase games. Inter's coach has just left for Botosani and an assistant is in charge, but they did beat Copenhagen 2-0 here, half an hour of it against nine men. AGF have five players out. Referee: Dominik Stary (Czech Republic).\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: AGF should win, but Copenhagen already came unstuck in Andorra, so a comfortable margin isn't a given."
+    },
+    {
+      "id": "jab-fci",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Jablonec",
+        "short": "Jablonec"
+      },
+      "away": {
+        "name": "FC Iberia",
+        "short": "Iberia"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Jablonec 23rd (5 pts), Iberia 27th (4); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). No absences listed. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "All key players available; defender Cedidla is back after missing the Trabzonspor game.",
+          "src": "Ceske noviny"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Jablonec 23rd (5 pts), Iberia 27th (4) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Ceske noviny: Kozel before Iberia",
+          "url": "https://www.ceskenoviny.cz/zpravy/mame-sanci-tu-pohadku-protahnout-bude-to-devadesat-minut-pravdy-rekl-kozel/2916608"
+        },
+        {
+          "title": "EuroFotbal.cz: Jablonec vs Iberia 1999 preview",
+          "url": "https://www.eurofotbal.cz/konferencni-liga/2026-2027/preview/fk-jablonec-fc-iberia-1999-1116081/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "A straight fight for the play-offs: Jablonec (23rd, five points) go through with a win and may survive with a draw, while Iberia (27th, four) must win. Jablonec have not lost any of their last nine home European games and have not conceded at home in this season's competition, a run that includes 0-0 with Brighton and 2-0 against Lugano. Iberia have scored three goals in five games and have no away win in five. Jablonec have everyone available.",
+        "expect": "A cautious start, as Jablonec's coach Kozel said himself. Jablonec are solid favourites at home and goals may be few until Iberia have to chase."
+      },
+      "preview": "A straight fight for the play-offs: Jablonec (23rd, five points) go through with a win and may survive with a draw, while Iberia (27th, four) must win. Jablonec have not lost any of their last nine home European games and have not conceded at home in this season's competition, a run that includes 0-0 with Brighton and 2-0 against Lugano. Iberia have scored three goals in five games and have no away win in five. Jablonec have everyone available.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: A cautious start, as Jablonec's coach Kozel said himself. Jablonec are solid favourites at home and goals may be few until Iberia have to chase."
+    },
+    {
+      "id": "kau-fre",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Kauno Zalgiris",
+        "short": "Kauno Zalgiris"
+      },
+      "away": {
+        "name": "Freiburg",
+        "short": "Freiburg"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Kauno Zalgiris 35th (3 pts), Freiburg 4th (12); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Kauno Zalgiris: Suspended: Lirim Kastrati (red card at Egnatia). Kauno Zalgiris: Doubt: Sirgedas. Freiburg: Out: Scherhant (toe), Muslija (knee); Ogbus and Steinmann also listed. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "suspended",
+          "text": "Suspended: Lirim Kastrati (red card at Egnatia).",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Doubt: Sirgedas.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Scherhant (toe), Muslija (knee); Ogbus and Steinmann also listed.",
+          "src": "Sports Mole, Sports Gambler"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Kauno Zalgiris 35th (3 pts), Freiburg 4th (12) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Mole: Kauno Zalgiris vs Freiburg preview",
+          "url": "https://www.sportsmole.co.uk/football/kauno-zalgiris/europa-conference-league/preview/kauno-zalgiris-vs-freiburg-prediction-team-news-lineups_611269.html"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "Freiburg are fourth on 12 points and a win guarantees the top eight; Zalgiris (35th, three) need a win and a lot of help. Freiburg have won four of five in the league phase, are unbeaten in 11 and won 4-1 at Mainz in their last league game; Matanovic has six goals in seven games. Zalgiris have conceded 14, the most in the competition, and Kastrati is suspended. Debeljuh has scored in both of their last two European games.",
+        "expect": "Freiburg should win with room to spare. Zalgiris have to attack, which suits the visitors on the break."
+      },
+      "preview": "Freiburg are fourth on 12 points and a win guarantees the top eight; Zalgiris (35th, three) need a win and a lot of help. Freiburg have won four of five in the league phase, are unbeaten in 11 and won 4-1 at Mainz in their last league game; Matanovic has six goals in seven games. Zalgiris have conceded 14, the most in the competition, and Kastrati is suspended. Debeljuh has scored in both of their last two European games.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Freiburg should win with room to spare. Zalgiris have to attack, which suits the visitors on the break."
+    },
+    {
+      "id": "lug-stt",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Lugano",
+        "short": "Lugano"
+      },
+      "away": {
+        "name": "St. Truidense",
+        "short": "Sint-Truiden"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Lugano 7th (10 pts), Sint-Truiden 2nd (13); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Lugano: Out: Behrens, Delcroix, Grgic; goalkeeper von Ballmoos is also listed as injured. Lugano: Kendouci: sources disagree on whether his red-card ban still applies. Sint-Truiden: Soelle Soelle (knock). Ishiwatari is listed as banned by one source and as a starter by another. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Behrens, Delcroix, Grgic; goalkeeper von Ballmoos is also listed as injured.",
+          "src": "Infobetting, Sports Gambler"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Kendouci: sources disagree on whether his red-card ban still applies.",
+          "src": "Sports Gambler, Infobetting"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Soelle Soelle (knock). Ishiwatari is listed as banned by one source and as a starter by another.",
+          "src": "Sports Gambler, Infobetting"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Lugano 7th (10 pts), Sint-Truiden 2nd (13) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Ticinonline: Lugano before Sint-Truiden (16 Dec 2026)",
+          "url": "https://www.tio.ch/sport/calcio/1968975/lugano-ottavi-league-sint-truidense-conference"
+        },
+        {
+          "title": "Infobetting: Lugano vs Sint-Truiden (16 Dec 2026)",
+          "url": "https://www.infobetting.com/blog/lugano-sint-truiden-17-12-2026-formazioni-quote-pronostici-20262027-europa-conference-league/"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Lugano, St Truiden: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Lukas Mai",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.16,
+            "sot90": 0.16,
+            "fouls90": 0.94,
+            "tackles90": 0,
+            "mins": 574
+          },
+          {
+            "name": "Anto Grgic",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 8,
+            "goals": 2,
+            "assists": 1,
+            "pens": true,
+            "shots90": 1.18,
+            "sot90": 0.44,
+            "fouls90": 0.89,
+            "tackles90": 0,
+            "mins": 608
+          },
+          {
+            "name": "Uran Bislimi",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 9,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.39,
+            "sot90": 0.31,
+            "fouls90": 1.24,
+            "tackles90": 0,
+            "mins": 581
+          },
+          {
+            "name": "Antonios Papadopoulos",
+            "pos": "DF",
+            "start": 0.76,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.4,
+            "sot90": 0.2,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 450
+          },
+          {
+            "name": "Martim Marques",
+            "pos": "DF",
+            "start": 0.76,
+            "shots": 3,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.73,
+            "sot90": 0.49,
+            "fouls90": 0.73,
+            "tackles90": 0,
+            "mins": 369
+          },
+          {
+            "name": "Renato Steffen",
+            "pos": "FW",
+            "start": 0.76,
+            "shots": 8,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.66,
+            "sot90": 0.41,
+            "fouls90": 1.45,
+            "tackles90": 0,
+            "mins": 434
+          },
+          {
+            "name": "Daniel Correia",
+            "pos": "MF",
+            "start": 0.76,
+            "shots": 9,
+            "goals": 0,
+            "assists": 3,
+            "shots90": 2.09,
+            "sot90": 0.7,
+            "fouls90": 0.93,
+            "tackles90": 0,
+            "mins": 387
+          },
+          {
+            "name": "Kevin Behrens",
+            "pos": "FW",
+            "start": 0.76,
+            "shots": 16,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 3.14,
+            "sot90": 1.18,
+            "fouls90": 2.35,
+            "tackles90": 0,
+            "mins": 459
+          },
+          {
+            "name": "Amir Saipi",
+            "pos": "GK",
+            "start": 0.62,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 360
+          },
+          {
+            "name": "Ayman El Wafi",
+            "pos": "DF",
+            "start": 0.62,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 1.6,
+            "tackles90": 0,
+            "mins": 337
+          },
+          {
+            "name": "Mohamed Hadj Mahmoud",
+            "pos": "MF",
+            "start": 0.62,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.77,
+            "sot90": 0,
+            "fouls90": 2.43,
+            "tackles90": 0,
+            "mins": 407
+          },
+          {
+            "name": "David Von Ballmoos",
+            "pos": "GK",
+            "start": 0.48,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 270
+          },
+          {
+            "name": "Ezgjan Alioski",
+            "pos": "DF",
+            "start": 0.48,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.3,
+            "sot90": 0.26,
+            "fouls90": 0.78,
+            "tackles90": 0,
+            "mins": 346
+          },
+          {
+            "name": "Ousmane Doumbia",
+            "pos": "MF",
+            "start": 0.48,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.34,
+            "sot90": 0.34,
+            "fouls90": 1.36,
+            "tackles90": 0,
+            "mins": 264
+          },
+          {
+            "name": "Mattia Bottani",
+            "pos": "FW",
+            "start": 0.48,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.69,
+            "sot90": 0.34,
+            "fouls90": 1.69,
+            "tackles90": 0,
+            "mins": 267
+          },
+          {
+            "name": "Zachary Brault-Guillard",
+            "pos": "DF",
+            "start": 0.34,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.49,
+            "sot90": 0,
+            "fouls90": 1.48,
+            "tackles90": 0,
+            "mins": 182
+          },
+          {
+            "name": "Yanis Cimignani",
+            "pos": "MF",
+            "start": 0.34,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "mins": 173
+          },
+          {
+            "name": "Georgios Koutsias",
+            "pos": "FW",
+            "start": 0.19,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "mins": 131
+          }
+        ],
+        "away": [
+          {
+            "name": "Leo Brian Kokubo",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1170
+          },
+          {
+            "name": "Visar Musliu",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.46,
+            "sot90": 0.09,
+            "fouls90": 0.93,
+            "tackles90": 1.3,
+            "mins": 971
+          },
+          {
+            "name": "Robert-Jan Vanwesemael",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 11,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 1.07,
+            "sot90": 0.29,
+            "fouls90": 0.58,
+            "tackles90": 1.74,
+            "mins": 929
+          },
+          {
+            "name": "Abdoulage Sissako",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 14,
+            "goals": 0,
+            "assists": 3,
+            "shots90": 1.1,
+            "sot90": 0.24,
+            "fouls90": 0.87,
+            "tackles90": 2.6,
+            "mins": 1143
+          },
+          {
+            "name": "Ilias Sebaoui",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 49,
+            "goals": 5,
+            "assists": 3,
+            "shots90": 3.92,
+            "sot90": 0.96,
+            "fouls90": 1.36,
+            "tackles90": 1.6,
+            "mins": 1126
+          },
+          {
+            "name": "Taiga Hata",
+            "pos": "DF",
+            "start": 0.74,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.31,
+            "sot90": 0,
+            "fouls90": 0.83,
+            "tackles90": 1.45,
+            "mins": 867
+          },
+          {
+            "name": "Shogo Taniguchi",
+            "pos": "DF",
+            "start": 0.67,
+            "shots": 5,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.62,
+            "sot90": 0.25,
+            "fouls90": 0.87,
+            "tackles90": 1.37,
+            "mins": 723
+          },
+          {
+            "name": "Joederik Pupe",
+            "pos": "DF",
+            "start": 0.67,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.85,
+            "sot90": 0.24,
+            "fouls90": 0.98,
+            "tackles90": 1.59,
+            "mins": 738
+          },
+          {
+            "name": "Nelson Ishiwatari",
+            "pos": "MF",
+            "start": 0.67,
+            "shots": 19,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 2.27,
+            "sot90": 0.72,
+            "fouls90": 1.91,
+            "tackles90": 5.01,
+            "mins": 754
+          },
+          {
+            "name": "Ryan Merlen",
+            "pos": "MF",
+            "start": 0.67,
+            "shots": 16,
+            "goals": 4,
+            "assists": 4,
+            "shots90": 1.97,
+            "sot90": 0.86,
+            "fouls90": 0.62,
+            "tackles90": 1.23,
+            "mins": 730
+          },
+          {
+            "name": "Samed Bazdar",
+            "pos": "FW",
+            "start": 0.59,
+            "shots": 29,
+            "goals": 6,
+            "assists": 1,
+            "shots90": 4.01,
+            "sot90": 1.52,
+            "fouls90": 1.8,
+            "tackles90": 0.69,
+            "mins": 651
+          },
+          {
+            "name": "Ryotaro Araki",
+            "pos": "MF",
+            "start": 0.51,
+            "shots": 9,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.08,
+            "sot90": 0.46,
+            "fouls90": 1.16,
+            "tackles90": 1.62,
+            "mins": 389
+          },
+          {
+            "name": "Nathanaël Mbuku",
+            "pos": "FW",
+            "start": 0.43,
+            "shots": 17,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 3.32,
+            "sot90": 1.37,
+            "fouls90": 1.37,
+            "tackles90": 1.95,
+            "mins": 461
+          },
+          {
+            "name": "Kaito Matsuzawa",
+            "pos": "FW",
+            "start": 0.43,
+            "shots": 13,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 2.32,
+            "sot90": 0.71,
+            "fouls90": 1.79,
+            "tackles90": 1.07,
+            "mins": 504
+          },
+          {
+            "name": "Frédéric Soèllé Soèllé",
+            "pos": "FW",
+            "start": 0.36,
+            "shots": 8,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 2.03,
+            "sot90": 1.01,
+            "fouls90": 1.01,
+            "tackles90": 1.01,
+            "mins": 355
+          },
+          {
+            "name": "Kota Takai",
+            "pos": "DF",
+            "start": 0.28,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 2.58,
+            "tackles90": 1.11,
+            "mins": 244
+          },
+          {
+            "name": "Shion Shinkawa",
+            "pos": "MF",
+            "start": 0.28,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.79,
+            "sot90": 0.8,
+            "fouls90": 2.79,
+            "tackles90": 0.8,
+            "mins": 226
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 95,
+          "goals": 8,
+          "assists": 5
+        },
+        "away": {
+          "shots": 225,
+          "goals": 26,
+          "assists": 19
+        }
+      },
+      "form20": {
+        "home": {
+          "gf": 2.5,
+          "ga": 1.2,
+          "games": 20
+        },
+        "away": {
+          "gf": 2,
+          "ga": 1.85,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {},
+        "away": {
+          "fouls": 10.5,
+          "shots": 16,
+          "sot": 5.35
+        }
+      },
+      "previewNotes": {
+        "stakes": "Sint-Truiden are second on 13 points, level with Monaco, and Lugano seventh on ten: a Lugano win guarantees the top eight, and a draw could be enough for both. Sint-Truiden are unbeaten and have conceded once in five league-phase games; Bazdar scored twice in the 2-0 win over Ajax. Lugano are unbeaten in four and have scored 12 in the league phase. Behrens, Delcroix and Grgic are out for Lugano.",
+        "expect": "A draw may suit both, so a tense game that slows down if it is level after an hour is quite possible. Coach Croci-Torti says Lugano won't play for the point."
+      },
+      "preview": "Sint-Truiden are second on 13 points, level with Monaco, and Lugano seventh on ten: a Lugano win guarantees the top eight, and a draw could be enough for both. Sint-Truiden are unbeaten and have conceded once in five league-phase games; Bazdar scored twice in the 2-0 win over Ajax. Lugano are unbeaten in four and have scored 12 in the league phase. Behrens, Delcroix and Grgic are out for Lugano.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: A draw may suit both, so a tense game that slows down if it is level after an hour is quite possible. Coach Croci-Torti says Lugano won't play for the point."
+    },
+    {
+      "id": "mid-haj",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Midtjylland",
+        "short": "Midtjylland"
+      },
+      "away": {
+        "name": "Hajduk Split",
+        "short": "Hajduk"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Midtjylland 21st (7 pts), Hajduk 22nd (6); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Hajduk: Out: Soticek (serious knee injury), Bamba, Brajkovic (ACL). Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Soticek (serious knee injury), Bamba, Brajkovic (ACL).",
+          "src": "HNK Hajduk, Sports Gambler"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Only David Martinez is listed as out.",
+          "src": "Sports Gambler"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Midtjylland 21st (7 pts), Hajduk 22nd (6) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "HNK Hajduk: Garcia and Fayad before Midtjylland (16 Dec 2026)",
+          "url": "https://hajduk.hr/vijest/trener-gonzalo-garcia-i-khalil-fayad-uoci-utakmice-midtjylland--hajduk/18774"
+        },
+        {
+          "title": "Telegram.hr: Midtjylland on Hajduk",
+          "url": "https://www.telegram.hr/telesport/na-prvu/danci-najavili-okrsaj-s-hajdukom-stil-i-formacija-podsjecaju-na-rijeku-ali-utakmica-ce-biti-drugacija/"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "Neighbours at the edge of the play-off places: Midtjylland 21st on seven, Hajduk 22nd on six, and a defeat could put Hajduk out. Midtjylland lead the Danish league and, says coach Tullberg, have conceded once in seven games, from a penalty. They beat Dinamo and Rijeka 2-0 here earlier this season. Hajduk won their first two in Europe (including Ajax) and then lost three, the last 4-0 at home to Nordsjaelland, and have just lost Soticek and Bamba to injury.",
+        "expect": "Midtjylland are stronger, more physical and dangerous from set pieces. Hajduk have scored three goals in five league-phase games, so a home win with few Hajduk goals is the likeliest script."
+      },
+      "preview": "Neighbours at the edge of the play-off places: Midtjylland 21st on seven, Hajduk 22nd on six, and a defeat could put Hajduk out. Midtjylland lead the Danish league and, says coach Tullberg, have conceded once in seven games, from a penalty. They beat Dinamo and Rijeka 2-0 here earlier this season. Hajduk won their first two in Europe (including Ajax) and then lost three, the last 4-0 at home to Nordsjaelland, and have just lost Soticek and Bamba to injury.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Midtjylland are stronger, more physical and dangerous from set pieces. Hajduk have scored three goals in five league-phase games, so a home win with few Hajduk goals is the likeliest script."
+    },
+    {
+      "id": "asm-lin",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "AS Monaco",
+        "short": "Monaco"
+      },
+      "away": {
+        "name": "Lincoln Red Imps",
+        "short": "Lincoln"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Monaco 1st (13 pts), Lincoln 34th (3); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Monaco: Out: Brunner (hamstring). Monaco: Doubt: Golovin (calf). Lincoln: Doubt: Jolley (leg); Lopes and Nano carry knocks. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Brunner (hamstring).",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "home",
+          "tag": "doubt",
+          "text": "Doubt: Golovin (calf).",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Doubt: Jolley (leg); Lopes and Nano carry knocks.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Monaco 1st (13 pts), Lincoln 34th (3) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Mole: Monaco vs Lincoln Red Imps preview",
+          "url": "https://www.sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Monaco, Lincoln: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Lukas Hradecky",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1170
+          },
+          {
+            "name": "Eric Dier",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 5,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.45,
+            "sot90": 0.09,
+            "fouls90": 0.91,
+            "tackles90": 1.18,
+            "mins": 990
+          },
+          {
+            "name": "Vanderson",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 12,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 0.98,
+            "sot90": 0.33,
+            "fouls90": 1.71,
+            "tackles90": 3.1,
+            "mins": 1103
+          },
+          {
+            "name": "Názinho",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 3,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 0.27,
+            "sot90": 0.09,
+            "fouls90": 1.64,
+            "tackles90": 1.64,
+            "mins": 989
+          },
+          {
+            "name": "Sadibou Sané",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.16,
+            "sot90": 0,
+            "fouls90": 0.62,
+            "tackles90": 1.48,
+            "mins": 1155
+          },
+          {
+            "name": "Lamine Camara",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 13,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1,
+            "sot90": 0.15,
+            "fouls90": 1.23,
+            "tackles90": 3,
+            "mins": 1170
+          },
+          {
+            "name": "Denis Zakaria",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.65,
+            "sot90": 0.37,
+            "fouls90": 0.93,
+            "tackles90": 1.31,
+            "mins": 964
+          },
+          {
+            "name": "Aleksandr Golovin",
+            "pos": "MF",
+            "start": 0.82,
+            "shots": 12,
+            "goals": 0,
+            "assists": 3,
+            "shots90": 1.27,
+            "sot90": 0.53,
+            "fouls90": 0.95,
+            "tackles90": 1.58,
+            "mins": 852
+          },
+          {
+            "name": "Matthis Abline",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 29,
+            "goals": 4,
+            "assists": 1,
+            "shots90": 3.43,
+            "sot90": 1.07,
+            "fouls90": 1.3,
+            "tackles90": 0.47,
+            "mins": 760
+          },
+          {
+            "name": "Paris Brunner",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 21,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 2.9,
+            "sot90": 1.24,
+            "fouls90": 1.52,
+            "tackles90": 0.55,
+            "mins": 651
+          },
+          {
+            "name": "Mamadou Coulibaly",
+            "pos": "MF",
+            "start": 0.43,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.28,
+            "sot90": 0.28,
+            "fouls90": 1.39,
+            "tackles90": 1.95,
+            "mins": 323
+          },
+          {
+            "name": "Jordan Teze",
+            "pos": "DF",
+            "start": 0.36,
+            "shots": 3,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.64,
+            "sot90": 0.21,
+            "fouls90": 0.42,
+            "tackles90": 1.49,
+            "mins": 424
+          },
+          {
+            "name": "Takumi Minamino",
+            "pos": "MF",
+            "start": 0.36,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.59,
+            "sot90": 0.79,
+            "fouls90": 1.85,
+            "tackles90": 0.26,
+            "mins": 340
+          },
+          {
+            "name": "Stanis Idumbo",
+            "pos": "MF",
+            "start": 0.36,
+            "shots": 12,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 2.81,
+            "sot90": 0.7,
+            "fouls90": 0.47,
+            "tackles90": 1.88,
+            "mins": 384
+          },
+          {
+            "name": "Edan Diop",
+            "pos": "MF",
+            "start": 0.28,
+            "shots": 5,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 1.47,
+            "sot90": 0.88,
+            "fouls90": 2.06,
+            "tackles90": 2.94,
+            "mins": 306
+          },
+          {
+            "name": "Folarin Balogun",
+            "pos": "FW",
+            "start": 0.2,
+            "shots": 14,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 3.47,
+            "sot90": 1.49,
+            "fouls90": 1.24,
+            "tackles90": 0.25,
+            "mins": 363
+          }
+        ],
+        "away": [
+          {
+            "name": "George Wickens",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.05,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1800
+          },
+          {
+            "name": "Ayodeji Elerewe",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 13,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.66,
+            "sot90": 0.15,
+            "fouls90": 0.76,
+            "tackles90": 1.01,
+            "mins": 1783
+          },
+          {
+            "name": "Adam Reach",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 19,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.1,
+            "sot90": 0.23,
+            "fouls90": 0.41,
+            "tackles90": 1.45,
+            "mins": 1555
+          },
+          {
+            "name": "Ben House",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 25,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 1.62,
+            "sot90": 0.52,
+            "fouls90": 2.4,
+            "tackles90": 3.38,
+            "mins": 1386
+          },
+          {
+            "name": "Sonny Bradley",
+            "pos": "DF",
+            "start": 0.8,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.21,
+            "sot90": 0,
+            "fouls90": 0.49,
+            "tackles90": 1.12,
+            "mins": 1288
+          },
+          {
+            "name": "Freddie Draper",
+            "pos": "FW",
+            "start": 0.7,
+            "shots": 28,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 2.27,
+            "sot90": 0.81,
+            "fouls90": 3.65,
+            "tackles90": 0.97,
+            "mins": 1109
+          },
+          {
+            "name": "Andrei Coubis",
+            "pos": "DF",
+            "start": 0.65,
+            "shots": 10,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 0.79,
+            "sot90": 0.24,
+            "fouls90": 0.94,
+            "tackles90": 1.57,
+            "mins": 1145
+          },
+          {
+            "name": "Conor McGrandles",
+            "pos": "MF",
+            "start": 0.65,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.48,
+            "sot90": 0.19,
+            "fouls90": 1.24,
+            "tackles90": 2.29,
+            "mins": 944
+          },
+          {
+            "name": "Recco Hackett-Fairchild",
+            "pos": "MF",
+            "start": 0.65,
+            "shots": 33,
+            "goals": 5,
+            "assists": 1,
+            "pens": true,
+            "shots90": 2.6,
+            "sot90": 0.95,
+            "fouls90": 0.47,
+            "tackles90": 1.42,
+            "mins": 1142
+          },
+          {
+            "name": "Ivan Varfolomeev",
+            "pos": "MF",
+            "start": 0.65,
+            "shots": 7,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.72,
+            "sot90": 0.1,
+            "fouls90": 1.23,
+            "tackles90": 2.46,
+            "mins": 877
+          },
+          {
+            "name": "Dom Jefferies",
+            "pos": "MF",
+            "start": 0.6,
+            "shots": 23,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.12,
+            "sot90": 0.55,
+            "fouls90": 0.92,
+            "tackles90": 2.4,
+            "mins": 977
+          },
+          {
+            "name": "Ryley Towler",
+            "pos": "DF",
+            "start": 0.45,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.26,
+            "sot90": 0,
+            "fouls90": 1.03,
+            "tackles90": 1.16,
+            "mins": 700
+          },
+          {
+            "name": "Daniel Oyegoke",
+            "pos": "DF",
+            "start": 0.4,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.73,
+            "sot90": 0.15,
+            "fouls90": 1.31,
+            "tackles90": 1.45,
+            "mins": 619
+          },
+          {
+            "name": "Yunus Konak",
+            "pos": "MF",
+            "start": 0.4,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.5,
+            "sot90": 0,
+            "fouls90": 1.49,
+            "tackles90": 1.99,
+            "mins": 725
+          },
+          {
+            "name": "Robert Street",
+            "pos": "FW",
+            "start": 0.4,
+            "shots": 21,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.26,
+            "sot90": 0.54,
+            "fouls90": 1.18,
+            "tackles90": 1.4,
+            "mins": 836
+          },
+          {
+            "name": "Tom Bayliss",
+            "pos": "MF",
+            "start": 0.35,
+            "shots": 10,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.23,
+            "sot90": 0.12,
+            "fouls90": 0.86,
+            "tackles90": 1.72,
+            "mins": 734
+          },
+          {
+            "name": "Mikkel Ladefoged",
+            "pos": "FW",
+            "start": 0.35,
+            "shots": 17,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 3.12,
+            "sot90": 0.92,
+            "fouls90": 1.83,
+            "tackles90": 0,
+            "mins": 491
+          },
+          {
+            "name": "Callum Elder",
+            "pos": "DF",
+            "start": 0.3,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.42,
+            "sot90": 0,
+            "fouls90": 0.84,
+            "tackles90": 1.88,
+            "mins": 430
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 157,
+          "goals": 18,
+          "assists": 15
+        },
+        "away": {
+          "shots": 249,
+          "goals": 19,
+          "assists": 12
+        }
+      },
+      "form20": {
+        "home": {
+          "gf": 1.6,
+          "ga": 1.65,
+          "games": 20
+        },
+        "away": {
+          "gf": 1,
+          "ga": 1.7,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "corners": 7.37,
+          "fouls": 12.25,
+          "shots": 12.6,
+          "sot": 4.55
+        },
+        "away": {
+          "corners": 3.46,
+          "fouls": 12.25,
+          "shots": 12.45,
+          "sot": 3.3
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.7,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 2.05,
+          "redsPg": 0.15
+        }
+      },
+      "previewNotes": {
+        "stakes": "Monaco lead the table on 13 points, level with Sint-Truiden, so both the result and the goal difference matter for first place. Lincoln (34th, three points) are almost out. Monaco have won both home league-phase games without conceding, but lost 4-2 at Rennes in their last league game and have one clean sheet in ten. Lincoln lost 4-0 at home to Midtjylland last week and have conceded 12 in five. Brunner is out and Golovin doubtful.",
+        "expect": "A big Monaco win is the expectation, and they have a reason to keep scoring. The price will be very short, so only the goal lines are likely to be of interest."
+      },
+      "preview": "Monaco lead the table on 13 points, level with Sint-Truiden, so both the result and the goal difference matter for first place. Lincoln (34th, three points) are almost out. Monaco have won both home league-phase games without conceding, but lost 4-2 at Rennes in their last league game and have one clean sheet in ten. Lincoln lost 4-0 at home to Midtjylland last week and have conceded 12 in five. Brunner is out and Golovin doubtful.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: A big Monaco win is the expectation, and they have a reason to keep scoring. The price will be very short, so only the goal lines are likely to be of interest."
+    },
+    {
+      "id": "nor-kuo",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Nordsjaelland",
+        "short": "Nordsjaelland"
+      },
+      "away": {
+        "name": "Kuopion Palloseura",
+        "short": "KuPS"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Nordsjaelland 13th (8 pts), KuPS 36th (1); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). No absences listed. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "No injuries or suspensions listed for Nordsjaelland; no KuPS team news found yet.",
+          "src": "Sports Gambler"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Nordsjaelland 13th (8 pts), KuPS 36th (1) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Scores24: Conference League previews, 17 Dec 2026",
+          "url": "https://scores24.live/en/articles/weekly-predictions/conference-league-17-12-2026"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "Nordsjaelland (13th, eight points) need a win to keep a top-eight chance; KuPS are bottom with one point and already out. Nordsjaelland have won their last two in Europe, 3-2 against Panathinaikos and 4-0 at Hajduk. KuPS lost 1-0 at home to CSKA Sofia last week and 4-0 at Braga before that, and their domestic season is over. No absences are listed for the Danes.",
+        "expect": "Nordsjaelland should win comfortably against a side with nothing to play for. The main risk is how many goals, not who wins."
+      },
+      "preview": "Nordsjaelland (13th, eight points) need a win to keep a top-eight chance; KuPS are bottom with one point and already out. Nordsjaelland have won their last two in Europe, 3-2 against Panathinaikos and 4-0 at Hajduk. KuPS lost 1-0 at home to CSKA Sofia last week and 4-0 at Braga before that, and their domestic season is over. No absences are listed for the Danes.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Nordsjaelland should win comfortably against a side with nothing to play for. The main risk is how many goals, not who wins."
+    },
+    {
+      "id": "paf-hea",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Pafos",
+        "short": "Pafos"
+      },
+      "away": {
+        "name": "Heart of Midlothian",
+        "short": "Hearts"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Pafos 29th (4 pts), Hearts 28th (4); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Hearts: Out: Halkett, Kingsley, Milne, Miller. Hearts: Doubt: Ageu (muscle); Vargas is also listed as injured. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "No injuries or suspensions listed.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Halkett, Kingsley, Milne, Miller.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Doubt: Ageu (muscle); Vargas is also listed as injured.",
+          "src": "Sports Mole, Sports Gambler"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Pafos 29th (4 pts), Hearts 28th (4) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Mole: Pafos vs Hearts preview",
+          "url": "https://www.sportsmole.co.uk/football/pafos/europa-conference-league/preview/pafos-vs-hearts-prediction-team-news-lineups_611245.html"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        }
+      ],
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Anderson Silva",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 6,
+            "goals": 10,
+            "assists": 0,
+            "shots90": 0.99,
+            "sot90": 0.99,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 546
+          },
+          {
+            "name": "João Correia",
+            "pos": "DF",
+            "start": 0.72,
+            "shots": 6,
+            "goals": 10,
+            "assists": 0,
+            "shots90": 1.2,
+            "sot90": 1.2,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 450
+          },
+          {
+            "name": "Domingos Quina",
+            "pos": "MF",
+            "start": 0.61,
+            "shots": 6,
+            "goals": 6,
+            "assists": 0,
+            "shots90": 1.18,
+            "sot90": 1.18,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 456
+          },
+          {
+            "name": "Vlad Dragomir",
+            "pos": "MF",
+            "start": 0.61,
+            "shots": 5,
+            "goals": 5,
+            "assists": 0,
+            "shots90": 1,
+            "sot90": 1,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 450
+          },
+          {
+            "name": "Jajá",
+            "pos": "FW",
+            "start": 0.61,
+            "shots": 2,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 1,
+            "sot90": 1,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 180
+          },
+          {
+            "name": "David Luiz",
+            "pos": "DF",
+            "start": 0.49,
+            "shots": 4,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 1,
+            "sot90": 1,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 360
+          },
+          {
+            "name": "Derrick Luckassen",
+            "pos": "DF",
+            "start": 0.49,
+            "shots": 4,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 1.3,
+            "sot90": 1.3,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 277
+          },
+          {
+            "name": "Ivan Sunjic",
+            "pos": "MF",
+            "start": 0.49,
+            "shots": 3,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 0.98,
+            "sot90": 0.98,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 276
+          },
+          {
+            "name": "Bruno",
+            "pos": "FW",
+            "start": 0.49,
+            "shots": 4,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 1,
+            "sot90": 1,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 360
+          },
+          {
+            "name": "Nicholas Ioannou",
+            "pos": "DF",
+            "start": 0.27,
+            "shots": 1,
+            "goals": 2,
+            "assists": 0,
+            "mins": 97
+          },
+          {
+            "name": "Pêpê",
+            "pos": "MF",
+            "start": 0.27,
+            "shots": 1,
+            "goals": 2,
+            "assists": 0,
+            "mins": 90
+          },
+          {
+            "name": "Mislav Orsic",
+            "pos": "FW",
+            "start": 0.27,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.5,
+            "sot90": 0.5,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 180
+          },
+          {
+            "name": "Lelê",
+            "pos": "FW",
+            "start": 0.27,
+            "shots": 1,
+            "goals": 2,
+            "assists": 0,
+            "mins": 90
+          },
+          {
+            "name": "Kostas Pileas",
+            "pos": "DF",
+            "start": 0.16,
+            "shots": 0,
+            "goals": 1,
+            "assists": 0,
+            "mins": 0
+          },
+          {
+            "name": "Wilmer Odefalk",
+            "pos": "MF",
+            "start": 0.16,
+            "shots": 0,
+            "goals": 1,
+            "assists": 0,
+            "mins": 0
+          },
+          {
+            "name": "Alexandre Brito",
+            "pos": "MF",
+            "start": 0.16,
+            "shots": 0,
+            "goals": 1,
+            "assists": 0,
+            "mins": 0
+          },
+          {
+            "name": "Mons Bassouamina",
+            "pos": "FW",
+            "start": 0.16,
+            "shots": 0,
+            "goals": 1,
+            "assists": 0,
+            "mins": 0
+          }
+        ],
+        "away": [
+          {
+            "name": "Beau Reus",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.13,
+            "mins": 1440
+          },
+          {
+            "name": "Jamie McCart",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.43,
+            "sot90": 0.07,
+            "fouls90": 0.94,
+            "tackles90": 1.15,
+            "mins": 1247
+          },
+          {
+            "name": "Jordi Altena",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 12,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.83,
+            "sot90": 0.48,
+            "fouls90": 1.17,
+            "tackles90": 2,
+            "mins": 1303
+          },
+          {
+            "name": "Laurent Mendy",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 18,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 1.37,
+            "sot90": 0.53,
+            "fouls90": 1.45,
+            "tackles90": 2.14,
+            "mins": 1180
+          },
+          {
+            "name": "Joshua McPake",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 35,
+            "goals": 5,
+            "assists": 8,
+            "shots90": 2.82,
+            "sot90": 0.89,
+            "fouls90": 1.21,
+            "tackles90": 2.18,
+            "mins": 1117
+          },
+          {
+            "name": "Cláudio Braga",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 64,
+            "goals": 11,
+            "assists": 4,
+            "shots90": 4.36,
+            "sot90": 1.57,
+            "fouls90": 2.04,
+            "tackles90": 1.23,
+            "mins": 1322
+          },
+          {
+            "name": "Stuart Findlay",
+            "pos": "DF",
+            "start": 0.74,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.68,
+            "sot90": 0.19,
+            "fouls90": 0.39,
+            "tackles90": 0.58,
+            "mins": 930
+          },
+          {
+            "name": "Calvin Miller",
+            "pos": "FW",
+            "start": 0.61,
+            "shots": 19,
+            "goals": 5,
+            "assists": 1,
+            "shots90": 2.47,
+            "sot90": 1.3,
+            "fouls90": 1.04,
+            "tackles90": 1.56,
+            "mins": 692
+          },
+          {
+            "name": "Sabah Kerjota",
+            "pos": "FW",
+            "start": 0.61,
+            "shots": 30,
+            "goals": 3,
+            "assists": 4,
+            "shots90": 2.93,
+            "sot90": 0.68,
+            "fouls90": 0.88,
+            "tackles90": 2.25,
+            "mins": 921
+          },
+          {
+            "name": "James Wilson",
+            "pos": "FW",
+            "start": 0.49,
+            "shots": 10,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 1.56,
+            "sot90": 0.78,
+            "fouls90": 0.62,
+            "tackles90": 1.09,
+            "mins": 578
+          },
+          {
+            "name": "Oisin McEntee",
+            "pos": "MF",
+            "start": 0.43,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.74,
+            "sot90": 0.19,
+            "fouls90": 1.3,
+            "tackles90": 1.3,
+            "mins": 484
+          },
+          {
+            "name": "Christian Borchgrevink",
+            "pos": "DF",
+            "start": 0.36,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.41,
+            "sot90": 0.2,
+            "fouls90": 0.81,
+            "tackles90": 2.64,
+            "mins": 443
+          },
+          {
+            "name": "Malachi Walcott",
+            "pos": "DF",
+            "start": 0.36,
+            "shots": 0,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 1.5,
+            "tackles90": 1.29,
+            "mins": 420
+          },
+          {
+            "name": "Tómas Magnússon",
+            "pos": "MF",
+            "start": 0.36,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.91,
+            "sot90": 0.18,
+            "fouls90": 1.1,
+            "tackles90": 1.83,
+            "mins": 493
+          },
+          {
+            "name": "Pierre Landry Kabore",
+            "pos": "FW",
+            "start": 0.36,
+            "shots": 16,
+            "goals": 5,
+            "assists": 1,
+            "shots90": 2.91,
+            "sot90": 1.64,
+            "fouls90": 1.82,
+            "tackles90": 0.73,
+            "mins": 494
+          },
+          {
+            "name": "Blair Spittal",
+            "pos": "MF",
+            "start": 0.3,
+            "shots": 10,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 2.39,
+            "sot90": 0.48,
+            "fouls90": 0.48,
+            "tackles90": 1.44,
+            "mins": 376
+          },
+          {
+            "name": "Stephen Kingsley",
+            "pos": "DF",
+            "start": 0.24,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.05,
+            "sot90": 0.52,
+            "fouls90": 0.78,
+            "tackles90": 0.78,
+            "mins": 344
+          },
+          {
+            "name": "Severin Sabri Guendouz",
+            "pos": "FW",
+            "start": 0.24,
+            "shots": 12,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.87,
+            "sot90": 0.96,
+            "fouls90": 1.44,
+            "tackles90": 1.91,
+            "mins": 376
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 44,
+          "goals": 62,
+          "assists": 0
+        },
+        "away": {
+          "shots": 285,
+          "goals": 43,
+          "assists": 26
+        }
+      },
+      "previewNotes": {
+        "stakes": "Both have four points, one below the line, so the winner should go through and a draw may not be enough for either. Hearts have won five in a row with 16 goals scored and two conceded, including 3-1 against Celtic, but lost both European away games in the league phase. Pafos won 1-0 at Mjallby last week under new coach Rene Hake and have no absences; Hearts miss Halkett, Kingsley, Milne and Miller.",
+        "expect": "A close game that both must win, so expect risks late on. Hearts' form and Pafos' home advantage and full squad roughly cancel out."
+      },
+      "preview": "Both have four points, one below the line, so the winner should go through and a draw may not be enough for either. Hearts have won five in a row with 16 goals scored and two conceded, including 3-1 against Celtic, but lost both European away games in the league phase. Pafos won 1-0 at Mjallby last week under new coach Rene Hake and have no absences; Hearts miss Halkett, Kingsley, Milne and Miller.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: A close game that both must win, so expect risks late on. Hearts' form and Pafos' home advantage and full squad roughly cancel out."
+    },
+    {
+      "id": "pan-bri",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Panathinaikos",
+        "short": "Panathinaikos"
+      },
+      "away": {
+        "name": "Brighton",
+        "short": "Brighton"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Panathinaikos 11th (9 pts), Brighton 5th (11); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Panathinaikos: Out: Ounahi, Ingason, Andino, Van Drongelen, Kontouris, Pantelidis, Ioannou. Salah-Eddine isn't registered. Brighton: Out: Mitoma, Ferguson, Tzimas, Yalcouye, Yohanna. Minteh and Wieffer aren't registered. Brighton: Doubt: captain Dunk (groin); Sports Mole has him out. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Ounahi, Ingason, Andino, Van Drongelen, Kontouris, Pantelidis, Ioannou. Salah-Eddine isn't registered.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Mitoma, Ferguson, Tzimas, Yalcouye, Yohanna. Minteh and Wieffer aren't registered.",
+          "src": "Dave, Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Doubt: captain Dunk (groin); Sports Mole has him out.",
+          "src": "Dave, Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "O'Riley is back on the bench and Chema Andres is available.",
+          "src": "Dave"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Panathinaikos 11th (9 pts), Brighton 5th (11) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Mole: Panathinaikos vs Brighton preview",
+          "url": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
+        },
+        {
+          "title": "Dave: Brighton injury news before Athens (16 Dec 2026)",
+          "url": "https://dave.sport/news/panathinaikos-v-brighton-injury-news/"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Panathinaikos, Brighton: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Iñaki Peña",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1170
+          },
+          {
+            "name": "Stefan de Vrij",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 8,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 0.62,
+            "sot90": 0.31,
+            "fouls90": 0.54,
+            "tackles90": 1.15,
+            "mins": 1170
+          },
+          {
+            "name": "Davide Calabria",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 12,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 0.92,
+            "sot90": 0.23,
+            "fouls90": 1.23,
+            "tackles90": 2,
+            "mins": 1170
+          },
+          {
+            "name": "Rick Van Drongelen",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.31,
+            "sot90": 0.08,
+            "fouls90": 1.41,
+            "tackles90": 1.02,
+            "mins": 1151
+          },
+          {
+            "name": "Etienne Camara",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.64,
+            "sot90": 0,
+            "fouls90": 1.82,
+            "tackles90": 2.78,
+            "mins": 842
+          },
+          {
+            "name": "Santino Andino",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 12,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.32,
+            "sot90": 0.44,
+            "fouls90": 2.75,
+            "tackles90": 1.87,
+            "mins": 817
+          },
+          {
+            "name": "Kings Kangwa",
+            "pos": "MF",
+            "start": 0.82,
+            "shots": 17,
+            "goals": 1,
+            "assists": 4,
+            "shots90": 1.83,
+            "sot90": 0.43,
+            "fouls90": 1.61,
+            "tackles90": 2.8,
+            "mins": 836
+          },
+          {
+            "name": "Levi García",
+            "pos": "FW",
+            "start": 0.82,
+            "shots": 26,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.71,
+            "sot90": 0.83,
+            "fouls90": 1.88,
+            "tackles90": 0.94,
+            "mins": 863
+          },
+          {
+            "name": "Andrews Tetteh",
+            "pos": "FW",
+            "start": 0.82,
+            "shots": 32,
+            "goals": 6,
+            "assists": 2,
+            "shots90": 3.22,
+            "sot90": 1.01,
+            "fouls90": 1.11,
+            "tackles90": 1.21,
+            "mins": 895
+          },
+          {
+            "name": "Georgios Kyriakopoulos",
+            "pos": "DF",
+            "start": 0.67,
+            "shots": 6,
+            "goals": 0,
+            "assists": 3,
+            "shots90": 0.77,
+            "sot90": 0.13,
+            "fouls90": 0.9,
+            "tackles90": 0.9,
+            "mins": 698
+          },
+          {
+            "name": "Cyriel Dessers",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 29,
+            "goals": 6,
+            "assists": 0,
+            "shots90": 4,
+            "sot90": 2.07,
+            "fouls90": 1.93,
+            "tackles90": 0.28,
+            "mins": 652
+          },
+          {
+            "name": "Vicente Taborda",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 15,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 1.95,
+            "sot90": 0.52,
+            "fouls90": 0.91,
+            "tackles90": 1.43,
+            "mins": 694
+          },
+          {
+            "name": "Imran Louza",
+            "pos": "MF",
+            "start": 0.43,
+            "shots": 7,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 1.2,
+            "sot90": 0.51,
+            "fouls90": 2.39,
+            "tackles90": 1.02,
+            "mins": 527
+          },
+          {
+            "name": "Anass Salah-Eddine",
+            "pos": "DF",
+            "start": 0.36,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.65,
+            "sot90": 0.47,
+            "fouls90": 1.18,
+            "tackles90": 2.6,
+            "mins": 381
+          },
+          {
+            "name": "Azzedine Ounahi",
+            "pos": "MF",
+            "start": 0.36,
+            "shots": 3,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.96,
+            "sot90": 0.32,
+            "fouls90": 0.32,
+            "tackles90": 0.96,
+            "mins": 281
+          },
+          {
+            "name": "Pedro Chirivella",
+            "pos": "MF",
+            "start": 0.05,
+            "shots": 0,
+            "goals": 0,
+            "assists": 1,
+            "mins": 35
+          },
+          {
+            "name": "Adriano Jagusic",
+            "pos": "MF",
+            "start": 0.05,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "mins": 133
+          },
+          {
+            "name": "Elmin Rastoder",
+            "pos": "FW",
+            "start": 0.05,
+            "shots": 5,
+            "goals": 2,
+            "assists": 0,
+            "mins": 140
+          }
+        ],
+        "away": [
+          {
+            "name": "Bart Verbruggen",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1260
+          },
+          {
+            "name": "Olivier Boscagli",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.4,
+            "sot90": 0.1,
+            "fouls90": 1.3,
+            "tackles90": 0.6,
+            "mins": 897
+          },
+          {
+            "name": "Maxim De Cuyper",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 22,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 1.73,
+            "sot90": 0.24,
+            "fouls90": 1.34,
+            "tackles90": 1.65,
+            "mins": 1145
+          },
+          {
+            "name": "Luka Vuskovic",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 20,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.5,
+            "sot90": 0.15,
+            "fouls90": 1.57,
+            "tackles90": 0.97,
+            "mins": 1202
+          },
+          {
+            "name": "Pascal Gross",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 23,
+            "goals": 4,
+            "assists": 4,
+            "pens": true,
+            "shots90": 1.67,
+            "sot90": 0.51,
+            "fouls90": 1.74,
+            "tackles90": 1.52,
+            "mins": 1241
+          },
+          {
+            "name": "Diego Gómez",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 40,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 3.05,
+            "sot90": 0.91,
+            "fouls90": 1.52,
+            "tackles90": 2.59,
+            "mins": 1182
+          },
+          {
+            "name": "Yasin Ayari",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 32,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.87,
+            "sot90": 0.99,
+            "fouls90": 0.72,
+            "tackles90": 0.72,
+            "mins": 1003
+          },
+          {
+            "name": "Ferdi Kadioglu",
+            "pos": "DF",
+            "start": 0.76,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.83,
+            "sot90": 0.24,
+            "fouls90": 0.24,
+            "tackles90": 0.6,
+            "mins": 755
+          },
+          {
+            "name": "Chema Andrés",
+            "pos": "MF",
+            "start": 0.76,
+            "shots": 6,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.67,
+            "sot90": 0.11,
+            "fouls90": 2.55,
+            "tackles90": 3.33,
+            "mins": 812
+          },
+          {
+            "name": "Charalambos Kostoulas",
+            "pos": "FW",
+            "start": 0.76,
+            "shots": 28,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 2.96,
+            "sot90": 1.27,
+            "fouls90": 1.27,
+            "tackles90": 1.06,
+            "mins": 851
+          },
+          {
+            "name": "Lewis Dunk",
+            "pos": "DF",
+            "start": 0.69,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.21,
+            "sot90": 0.21,
+            "fouls90": 0.75,
+            "tackles90": 0.75,
+            "mins": 839
+          },
+          {
+            "name": "Costinha",
+            "pos": "DF",
+            "start": 0.41,
+            "shots": 7,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.01,
+            "sot90": 0.29,
+            "fouls90": 1.44,
+            "tackles90": 2.6,
+            "mins": 623
+          },
+          {
+            "name": "Pascal Struijk",
+            "pos": "DF",
+            "start": 0.34,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.71,
+            "sot90": 0,
+            "fouls90": 0.94,
+            "tackles90": 1.18,
+            "mins": 382
+          },
+          {
+            "name": "Georginio Rutter",
+            "pos": "FW",
+            "start": 0.34,
+            "shots": 18,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 3.88,
+            "sot90": 1.51,
+            "fouls90": 0.86,
+            "tackles90": 2.16,
+            "mins": 417
+          },
+          {
+            "name": "Malick Yalcouyé",
+            "pos": "MF",
+            "start": 0.26,
+            "shots": 7,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.94,
+            "sot90": 1.11,
+            "fouls90": 0.83,
+            "tackles90": 2.78,
+            "mins": 324
+          },
+          {
+            "name": "Jack Hinshelwood",
+            "pos": "MF",
+            "start": 0.19,
+            "shots": 8,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.65,
+            "sot90": 0.99,
+            "fouls90": 1.32,
+            "tackles90": 1.99,
+            "mins": 272
+          },
+          {
+            "name": "Jaouen Hadjam",
+            "pos": "DF",
+            "start": 0.05,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "mins": 79
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 200,
+          "goals": 29,
+          "assists": 15
+        },
+        "away": {
+          "shots": 240,
+          "goals": 23,
+          "assists": 15
+        }
+      },
+      "form20": {
+        "home": {
+          "gf": 1.75,
+          "ga": 0.65,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.75,
+          "ga": 0.9,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "corners": 5.55,
+          "fouls": 16.45,
+          "shots": 16.6,
+          "sot": 5.5
+        },
+        "away": {
+          "corners": 4.3,
+          "fouls": 12.55,
+          "shots": 16.65,
+          "sot": 5.35
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.15,
+          "redsPg": 0.15
+        },
+        "away": {
+          "yellowsPg": 2.1,
+          "redsPg": 0.1
+        }
+      },
+      "previewNotes": {
+        "stakes": "Brighton are fifth on 11 points and close to the last 16; Panathinaikos (11th, nine) go above them with a win. Brighton are unbeaten in the competition, with both goals they conceded coming against Monaco, but have not scored in their last three away games. Both teams have scored in all five of Panathinaikos' league-phase games, and they are strong at home. Both squads are stretched: Panathinaikos miss Ounahi and Ingason, Brighton miss Mitoma, Ferguson, Tzimas and probably Dunk.",
+        "expect": "A competitive game, as a draw suits Brighton better than Panathinaikos. The home side have to push, which fits their record of goals at both ends."
+      },
+      "preview": "Brighton are fifth on 11 points and close to the last 16; Panathinaikos (11th, nine) go above them with a win. Brighton are unbeaten in the competition, with both goals they conceded coming against Monaco, but have not scored in their last three away games. Both teams have scored in all five of Panathinaikos' league-phase games, and they are strong at home. Both squads are stretched: Panathinaikos miss Ounahi and Ingason, Brighton miss Mitoma, Ferguson, Tzimas and probably Dunk.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: A competitive game, as a draw suits Brighton better than Panathinaikos. The home side have to push, which fits their record of goals at both ends."
+    },
+    {
+      "id": "twe-kai",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Twente",
+        "short": "Twente"
+      },
+      "away": {
+        "name": "Kairat Almaty",
+        "short": "Kairat"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Twente 12th (9 pts), Kairat 24th (5); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). Twente: Out: Weghorst, Van Rooij, Adelgaard, Nijstad, goalkeeper Unnerstall, Bruns, Thorvaldsen, Van den Belt. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Weghorst, Van Rooij, Adelgaard, Nijstad, goalkeeper Unnerstall, Bruns, Thorvaldsen, Van den Belt.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Tapalov and Kurgin have left (contracts expired); the coach says the rest are fit.",
+          "src": "Sports Mole"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Twente 12th (9 pts), Kairat 24th (5) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "Sports Mole: Twente vs Kairat preview",
+          "url": "https://www.sportsmole.co.uk/football/fc-twente/europa-conference-league/preview/fc-twente-vs-kairat-prediction-team-news-lineups_611268.html"
+        },
+        {
+          "title": "Sports Gambler: Conference League injuries and suspensions (16 Dec 2026)",
+          "url": "https://www.sportsgambler.com/injuries/football/uefa-europa-conference-league/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "Twente (12th, nine points) need a win for any top-eight hope; Kairat hold the last play-off place (24th, five), one point ahead of five chasing teams. Twente have lost four of their last five and are down to the bare bones: Weghorst, Van Rooij and Adelgaard were all hurt at Go Ahead Eagles and join five others. Kairat lost 3-0 at home to Craiova last week, have no away win in the league phase and have conceded ten.",
+        "expect": "Twente are still favourites at home, but this is a weakened side in poor form, so be careful with a very short price or a big handicap."
+      },
+      "preview": "Twente (12th, nine points) need a win for any top-eight hope; Kairat hold the last play-off place (24th, five), one point ahead of five chasing teams. Twente have lost four of their last five and are down to the bare bones: Weghorst, Van Rooij and Adelgaard were all hurt at Go Ahead Eagles and join five others. Kairat lost 3-0 at home to Craiova last week, have no away win in the league phase and have conceded ten.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Twente are still favourites at home, but this is a weakened side in poor form, so be careful with a very short price or a big handicap."
+    },
+    {
+      "id": "uni-cop",
+      "competition": "UEFA Conference League, league phase matchday 6",
+      "kickoff": "2026-12-17T20:00:00.000Z",
+      "home": {
+        "name": "Universitatea Craiova",
+        "short": "U Craiova"
+      },
+      "away": {
+        "name": "Copenhagen",
+        "short": "Copenhagen"
+      },
+      "context": "Not priced yet: an odds run before kick-off prices this game; until then don't bet from them. Craiova 8th (10 pts), Copenhagen 15th (8); last round of the league phase (top 8 to the last 16, 9-24 to the play-offs). U Craiova: Suspended: defensive starters Romanchuk (yellow cards) and Screciu (second game of a two-match ban). Copenhagen: Out: Cornelius (injured against Lugano), Mattsson, Sorensen, Markgraf; Garananga long term. Lineups pending: the Lineups Action reads ESPN's confirmed XIs before kick-off.",
+      "news": [
+        {
+          "team": "home",
+          "tag": "suspended",
+          "text": "Suspended: defensive starters Romanchuk (yellow cards) and Screciu (second game of a two-match ban).",
+          "src": "GOLAZO.ro"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Cornelius (injured against Lugano), Mattsson, Sorensen, Markgraf; Garananga long term.",
+          "src": "Digi Sport, Sports Gambler"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Craiova 8th (10 pts), Copenhagen 15th (8) before the last round.",
+          "src": "rg.org"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "GOLAZO.ro: Craiova without two defenders",
+          "url": "https://golazo.ro/probleme-mari-in-defensiva-craiova-nu-va-avea-2-titulari-la-duelul-decisiv-cu-copenhaga-194481"
+        },
+        {
+          "title": "Digi Sport: four Copenhagen players miss Craiova (16 Dec 2026)",
+          "url": "https://www.digisport.ro/fotbal/conference-league/patru-jucatori-de-la-fc-copenhaga-rateaza-meciul-cu-universitatea-craiova-4665843"
+        },
+        {
+          "title": "Jurnalul Olteniei: Craiova vs Copenhagen, referee and probable XI",
+          "url": "https://jurnalulolteniei.ro/universitatea-craiova-fc-copenhaga-cine-transmite-meciul-la-tv-cine-arbitreaza-si-echipa-probabila-a-lui-filipe-coelho/"
+        },
+        {
+          "title": "rg.org: Conference League matchday 6 table and stakes (15 Dec 2026)",
+          "url": "https://rg.org/news/soccer/panathinaikos-vs-brighton-ajax-vs-getafe-conference-league-matchday-6-odds-2026"
+        }
+      ],
+      "previewNotes": {
+        "stakes": "Craiova hold eighth place on ten points and a win sends them straight to the last 16; Copenhagen (15th, eight) need to win and hope. Copenhagen have gone seven official games without a win and have not won away in the league phase. Craiova won 3-0 at Kairat last week, but defenders Romanchuk and Screciu are both suspended. Copenhagen lose striker Cornelius and three others. Referee: Damian Sylwestrzak (Poland).",
+        "expect": "Copenhagen's form points to Craiova, but a patched-up home defence keeps it balanced. Both want the win, so it should be open."
+      },
+      "preview": "Craiova hold eighth place on ten points and a win sends them straight to the last 16; Copenhagen (15th, eight) need to win and hope. Copenhagen have gone seven official games without a win and have not won away in the league phase. Craiova won 3-0 at Kairat last week, but defenders Romanchuk and Screciu are both suspended. Copenhagen lose striker Cornelius and three others. Referee: Damian Sylwestrzak (Poland).\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Copenhagen's form points to Craiova, but a patched-up home defence keeps it balanced. Both want the win, so it should be open."
     }
   ]
 }
