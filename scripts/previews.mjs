@@ -57,7 +57,8 @@ export function previewFor(match, n) {
   const aim = [], leans = [];
   if (P.top) aim.push(`value bet ${P.top.label} ${pc(P.top.p)} (price ${P.top.odds}; worth backing from ${P.top.takeAt})`);
   for (const row of (P.slip || []).filter((x) => x.grade === "Lean" || x.grade === "Bet")) {
-    const lab = row.market === "Both teams to score" ? (row.pick === "Yes" ? "both teams to score" : "both teams to score: no") : row.pick;
+    const lab = row.market === "Both teams to score" ? (row.pick === "Yes" ? "both teams to score" : "both teams to score: no")
+      : row.market === "Most corners" ? "most corners: " + row.pick : row.market === "Anytime scorer" ? row.pick + " to score" : row.pick; // the bare team name read like a win pick (17 Dec)
     aim.push(`${row.grade.toLowerCase()} ${lab} ${pc(row.p)} (${row.odds ? `price ${row.odds}; worth backing from ${row.takeAt}` : `no price yet, fair ${fo(row.p)}`})`);
     leans.push(`${hn}-${an}: ${lab} (${row.grade}, ${pc(row.p)}${row.takeAt ? `, ${row.takeAt}+` : ""})`);
   }
