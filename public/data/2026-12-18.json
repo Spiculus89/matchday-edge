@@ -1,8 +1,7 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-17T14:34:52.060Z",
-  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
-  "skeleton": true,
+  "updated": "2026-12-18T08:55:54.000Z",
+  "updateNote": "Morning update: 9 games, all priced by Pinnacle (21:11 UTC): Bayern v Bremen, Frosinone v Lazio and Lecce v Inter, two each from Turkey, Romania and Saudi Arabia. Rotowire's Bundesliga and Serie A pages still show October, so lineups are predicted XIs from The Football Faithful, Sports Mole and Mediapronos. Bayern miss the suspended Olise and Kimmich (Kane reported injured, unconfirmed). No value bets. Leans: Farul draw no bet (64%); Amed-Goztepe both teams to score (59%, 1.71+); Bayern-Bremen both teams to score (65%, 1.55+) and most corners Bayern (72%); Lecce-Inter both teams to score (56%, 1.79+).",
   "matches": [
     {
       "id": "alk-dir",
@@ -10,13 +9,13 @@
       "kickoff": "2026-12-18T13:00:00.000Z",
       "home": {
         "name": "Al-Khaleej Club",
-        "short": "Al-Khaleej Club"
+        "short": "Al Khaleej"
       },
       "away": {
         "name": "Diriyah Club",
-        "short": "Diriyah Club"
+        "short": "Al Diriyah"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Al Khaleej (mid-table, one win in five, lost 3-1 at Al Faisaly last time) v promoted Al Diriyah (winless in five, 1-1 with Al Fayha). No team news found; lineups pending. Form is each side's last five league games (no season table found, no football-data.co.uk data for this league).",
       "odds": {
         "h": 2.81,
         "d": 3.61,
@@ -161,7 +160,14 @@
           "text": "1X2 2.74/3.57/2.32, O/U 2.5 1.58/2.24"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Last five: Al Khaleej L D L W L (1.8 scored, 2.6 conceded a game), Al Diriyah D L D L L (0.8 scored, 2.0 conceded).",
+          "src": "Foresportia (17 Dec); The Stats Zone"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -179,6 +185,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Foresportia: Al Khaleej v Al Diriyah (last five)",
+          "url": "https://www.foresportia.com/en/prediction/saudi-pro-league/al-khaleej-saihat-al-diriyah-2026-12-18/"
+        },
+        {
+          "title": "The Stats Zone: Al Khaleej v Diriyah preview",
+          "url": "https://www.thestatszone.com/al-khaleej-vs-diriyah-preview-prediction-251180"
         }
       ],
       "players": {
@@ -636,7 +650,24 @@
           "goals": 13,
           "assists": 5
         }
-      }
+      },
+      "form20": {
+        "home": {
+          "gf": 1.8,
+          "ga": 2.6,
+          "games": 5
+        },
+        "away": {
+          "gf": 0.8,
+          "ga": 2,
+          "games": 5
+        }
+      },
+      "previewNotes": {
+        "stakes": "Al Khaleej have one win in five (L D L W L) and lost 3-1 at Al Faisaly last time, conceding 2.6 a game in that run; promoted Al Diriyah are winless in five (D L D L L), scoring 0.8 and conceding 2.0 a game. Neither side has kept a clean sheet in five. No team news was found.",
+        "expect": "Pinnacle makes Al Diriyah, with Darwin Núñez and Enzo Millot, slight favourites despite their winless run. Both defences have leaked goals lately, so goals at both ends are likely."
+      },
+      "preview": "Al Khaleej have one win in five (L D L W L) and lost 3-1 at Al Faisaly last time, conceding 2.6 a game in that run; promoted Al Diriyah are winless in five (D L D L L), scoring 0.8 and conceding 2.0 a game. Neither side has kept a clean sheet in five. No team news was found.\nThe numbers: Pinnacle has Al Khaleej 34%, draw 26%, Al Diriyah 40% (2.81/3.61/2.38). The model's own view (the bar above) is 41%/24%/34%; anchored to the price, which is what the picks use, 36%/26%/38%. Expected goals 1.70 to 1.53; likeliest scores 1-1 (10%), 2-1 (9%), 1-2 (8%).\nGoals: over 2.5 58% (price 1.649, fair 1.73), under 3.5 61%, both teams to score 64% (price 1.52). Corners: about 10.8 expected (Al Khaleej 5.8, Al Diriyah 5.0), over 10.5 48%. Cards: about 4.2 expected, over 4.5 40%.\nWhat to expect: Pinnacle makes Al Diriyah, with Darwin Núñez and Enzo Millot, slight favourites despite their winless run. Both defences have leaked goals lately, so goals at both ends are likely.\nWhat to aim for: likeliest single pick for accumulators Both teams to score 64% (price 1.52; worth backing from 1.58); long-shot bet builder Under 3.5 goals + BTTS: No 32% (fair 3.11).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "alt-alf",
@@ -644,13 +675,13 @@
       "kickoff": "2026-12-18T14:45:00.000Z",
       "home": {
         "name": "Al-Taawoun FC",
-        "short": "Al-Taawoun FC"
+        "short": "Al Taawoun"
       },
       "away": {
         "name": "Al-Faisaly FC",
-        "short": "Al-Faisaly FC"
+        "short": "Al Faisaly"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Al Taawoun 16th (9 pts, 1-6-8, 9-24) v Al Faisaly 13th (14 pts, 3-5-7, 19-29) after 15. No injuries reported; lineups are Mediapronos' probable XIs. Form is season goals per game from the league table (no football-data.co.uk data for this league).",
       "odds": {
         "h": 2,
         "d": 3.62,
@@ -795,14 +826,54 @@
           "text": "1X2 1.99/3.43/3.52, O/U 2.5 1.79/1.92"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "One win all season; 0.5 goals a game at home; lost 1-2 at Al Riyadh last time.",
+          "src": "Mediapronos (18 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Beat Al Khaleej 3-1 last time; scored in 11 of 14 and 9 of 14 over 2.5; Mendy has 9 league goals.",
+          "src": "Mediapronos (18 Dec); ESPN"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "Mediapronos probable XIs (18 Dec)",
         "home": {
-          "xi": []
+          "xi": [
+            "Mailson",
+            "Zineddine Belaïd",
+            "Ibrahim Mahnashi",
+            "Al Mufarrij",
+            "Parfait Guiagon",
+            "Marin Petkov",
+            "Aschraf El Mahdioui",
+            "Faris Al Ghamdi",
+            "Mohammed Al Kuwaykibi",
+            "Younes El Bahraoui",
+            "Abderrazak Hamdallah"
+          ],
+          "formation": "4-2-3-1"
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Fernando Pacheco",
+            "Yaseen Barnawi",
+            "Abdoulaye Seck",
+            "Andrei Girotto",
+            "Abdullah Subayt",
+            "Mohammed Al-Shanqiti",
+            "Flávio",
+            "Eid Al Muwallad",
+            "Jaime Seoane",
+            "Abdulaziz Al-Bishi",
+            "Alexandre Mendy"
+          ],
+          "formation": "4-4-2"
         }
       },
       "sources": [
@@ -813,6 +884,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Mediapronos: Al Taawoun v Al Faisaly (table, form, probable XIs)",
+          "url": "https://mediapronos.com/pronostic-al-taawoun-al-faisaly-compo-probable-18-12/"
         }
       ],
       "players": {
@@ -821,7 +896,7 @@
           {
             "name": "Mailson",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -830,58 +905,6 @@
             "fouls90": 0,
             "tackles90": 0,
             "mins": 1260
-          },
-          {
-            "name": "Zineddine Belaïd",
-            "pos": "DF",
-            "start": 0.9,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.23,
-            "sot90": 0,
-            "fouls90": 0.54,
-            "tackles90": 1.23,
-            "mins": 1170
-          },
-          {
-            "name": "Aschraf El Mahdioui",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 18,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 1.29,
-            "sot90": 0.29,
-            "fouls90": 1.21,
-            "tackles90": 1.93,
-            "mins": 1260
-          },
-          {
-            "name": "Abderrazak Hamdallah",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 23,
-            "goals": 5,
-            "assists": 0,
-            "shots90": 1.95,
-            "sot90": 0.93,
-            "fouls90": 1.19,
-            "tackles90": 0.59,
-            "mins": 1062
-          },
-          {
-            "name": "Marin Petkov",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 22,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 1.67,
-            "sot90": 0.38,
-            "fouls90": 1.14,
-            "tackles90": 1.59,
-            "mins": 1186
           },
           {
             "name": "Al Mufarrij",
@@ -897,6 +920,84 @@
             "mins": 897
           },
           {
+            "name": "Zineddine Belaïd",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.23,
+            "sot90": 0,
+            "fouls90": 0.54,
+            "tackles90": 1.23,
+            "mins": 1170
+          },
+          {
+            "name": "Aschraf El Mahdioui",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 18,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.29,
+            "sot90": 0.29,
+            "fouls90": 1.21,
+            "tackles90": 1.93,
+            "mins": 1260
+          },
+          {
+            "name": "Ibrahim Mahnashi",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.13,
+            "sot90": 0,
+            "fouls90": 0.91,
+            "tackles90": 1.3,
+            "mins": 691
+          },
+          {
+            "name": "Faris Al Ghamdi",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.3,
+            "sot90": 0.15,
+            "fouls90": 1.65,
+            "tackles90": 2.25,
+            "mins": 600
+          },
+          {
+            "name": "Abderrazak Hamdallah",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 23,
+            "goals": 5,
+            "assists": 0,
+            "shots90": 1.95,
+            "sot90": 0.93,
+            "fouls90": 1.19,
+            "tackles90": 0.59,
+            "mins": 1062
+          },
+          {
+            "name": "Parfait Guiagon",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 12,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.84,
+            "sot90": 0.61,
+            "fouls90": 0.61,
+            "tackles90": 1.53,
+            "mins": 588
+          },
+          {
             "name": "Mohammed Al Kuwaykibi",
             "pos": "FW",
             "start": 0.85,
@@ -910,9 +1011,35 @@
             "mins": 832
           },
           {
+            "name": "Marin Petkov",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 22,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.67,
+            "sot90": 0.38,
+            "fouls90": 1.14,
+            "tackles90": 1.59,
+            "mins": 1186
+          },
+          {
+            "name": "Younes El Bahraoui",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 19,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 2.9,
+            "sot90": 1.07,
+            "fouls90": 1.53,
+            "tackles90": 0.76,
+            "mins": 590
+          },
+          {
             "name": "Mohammed Al Hurayji",
             "pos": "DF",
-            "start": 0.72,
+            "start": 0.15,
             "shots": 1,
             "goals": 1,
             "assists": 0,
@@ -925,7 +1052,7 @@
           {
             "name": "Nedim Bajrami",
             "pos": "MF",
-            "start": 0.65,
+            "start": 0.15,
             "shots": 7,
             "goals": 2,
             "assists": 0,
@@ -934,152 +1061,9 @@
             "fouls90": 1.2,
             "tackles90": 0.3,
             "mins": 599
-          },
-          {
-            "name": "Ibrahim Mahnashi",
-            "pos": "MF",
-            "start": 0.65,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.13,
-            "sot90": 0,
-            "fouls90": 0.91,
-            "tackles90": 1.3,
-            "mins": 691
-          },
-          {
-            "name": "Faris Al Ghamdi",
-            "pos": "MF",
-            "start": 0.58,
-            "shots": 2,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.3,
-            "sot90": 0.15,
-            "fouls90": 1.65,
-            "tackles90": 2.25,
-            "mins": 600
-          },
-          {
-            "name": "Younes El Bahraoui",
-            "pos": "FW",
-            "start": 0.52,
-            "shots": 19,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 2.9,
-            "sot90": 1.07,
-            "fouls90": 1.53,
-            "tackles90": 0.76,
-            "mins": 590
-          },
-          {
-            "name": "Parfait Guiagon",
-            "pos": "FW",
-            "start": 0.45,
-            "shots": 12,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.84,
-            "sot90": 0.61,
-            "fouls90": 0.61,
-            "tackles90": 1.53,
-            "mins": 588
-          },
-          {
-            "name": "Oscar Dorley",
-            "pos": "MF",
-            "start": 0.38,
-            "shots": 5,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.07,
-            "sot90": 0,
-            "fouls90": 1.07,
-            "tackles90": 0.43,
-            "mins": 421
-          },
-          {
-            "name": "Awn Al-Saluli",
-            "pos": "DF",
-            "start": 0.32,
-            "shots": 6,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.61,
-            "sot90": 0.27,
-            "fouls90": 0.27,
-            "tackles90": 0.54,
-            "mins": 336
-          },
-          {
-            "name": "Nasser Al Haleel",
-            "pos": "DF",
-            "start": 0.25,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.8,
-            "sot90": 0,
-            "fouls90": 1.61,
-            "tackles90": 1.07,
-            "mins": 336
           }
         ],
         "away": [
-          {
-            "name": "Andrei Girotto",
-            "pos": "DF",
-            "start": 0.9,
-            "shots": 12,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 0.86,
-            "sot90": 0.21,
-            "fouls90": 0.86,
-            "tackles90": 2.93,
-            "mins": 1260
-          },
-          {
-            "name": "Abdoulaye Seck",
-            "pos": "DF",
-            "start": 0.9,
-            "shots": 5,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.36,
-            "sot90": 0.14,
-            "fouls90": 0.79,
-            "tackles90": 1.29,
-            "mins": 1260
-          },
-          {
-            "name": "Mohammed Al-Shanqiti",
-            "pos": "DF",
-            "start": 0.9,
-            "shots": 2,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.17,
-            "sot90": 0.08,
-            "fouls90": 1.19,
-            "tackles90": 1.69,
-            "mins": 1062
-          },
-          {
-            "name": "Alexandre Mendy",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 39,
-            "goals": 9,
-            "assists": 1,
-            "shots90": 2.79,
-            "sot90": 1.14,
-            "fouls90": 0.21,
-            "tackles90": 0.43,
-            "mins": 1259
-          },
           {
             "name": "Fernando Pacheco",
             "pos": "GK",
@@ -1094,9 +1078,35 @@
             "mins": 1080
           },
           {
+            "name": "Andrei Girotto",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 12,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 0.86,
+            "sot90": 0.21,
+            "fouls90": 0.86,
+            "tackles90": 2.93,
+            "mins": 1260
+          },
+          {
+            "name": "Abdoulaye Seck",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 5,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.36,
+            "sot90": 0.14,
+            "fouls90": 0.79,
+            "tackles90": 1.29,
+            "mins": 1260
+          },
+          {
             "name": "Yaseen Barnawi",
             "pos": "DF",
-            "start": 0.78,
+            "start": 0.85,
             "shots": 2,
             "goals": 0,
             "assists": 1,
@@ -1107,22 +1117,35 @@
             "mins": 932
           },
           {
-            "name": "Jaime Seoane",
-            "pos": "MF",
-            "start": 0.78,
-            "shots": 11,
+            "name": "Mohammed Al-Shanqiti",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 2,
             "goals": 0,
-            "assists": 3,
-            "shots90": 1.15,
-            "sot90": 0.42,
-            "fouls90": 1.88,
-            "tackles90": 1.04,
-            "mins": 862
+            "assists": 1,
+            "shots90": 0.17,
+            "sot90": 0.08,
+            "fouls90": 1.19,
+            "tackles90": 1.69,
+            "mins": 1062
+          },
+          {
+            "name": "Abdullah Subayt",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.74,
+            "sot90": 0,
+            "fouls90": 0.74,
+            "tackles90": 2.95,
+            "mins": 366
           },
           {
             "name": "Flávio",
             "pos": "MF",
-            "start": 0.72,
+            "start": 0.85,
             "shots": 5,
             "goals": 1,
             "assists": 1,
@@ -1133,9 +1156,92 @@
             "mins": 849
           },
           {
+            "name": "Abdulaziz Al-Bishi",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 9,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.4,
+            "sot90": 0.47,
+            "fouls90": 0.78,
+            "tackles90": 1.4,
+            "mins": 578
+          },
+          {
+            "name": "Jaime Seoane",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 11,
+            "goals": 0,
+            "assists": 3,
+            "shots90": 1.15,
+            "sot90": 0.42,
+            "fouls90": 1.88,
+            "tackles90": 1.04,
+            "mins": 862
+          },
+          {
+            "name": "Eid Al Muwallad",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.16,
+            "sot90": 0.16,
+            "fouls90": 1.62,
+            "tackles90": 2.42,
+            "mins": 557
+          },
+          {
+            "name": "Alexandre Mendy",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 39,
+            "goals": 9,
+            "assists": 1,
+            "shots90": 2.79,
+            "sot90": 1.14,
+            "fouls90": 0.21,
+            "tackles90": 0.43,
+            "mins": 1259
+          },
+          {
+            "name": "Saud Haddad",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "mins": 93
+          },
+          {
+            "name": "Abdulrahman Al Safari",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "mins": 67
+          },
+          {
+            "name": "Abdulrahman Al Sharif",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.51,
+            "sot90": 0,
+            "fouls90": 1.02,
+            "tackles90": 1.53,
+            "mins": 531
+          },
+          {
             "name": "Théo Bongonda",
             "pos": "FW",
-            "start": 0.72,
+            "start": 0.15,
             "shots": 18,
             "goals": 4,
             "assists": 2,
@@ -1148,7 +1254,7 @@
           {
             "name": "Christian Bassogog",
             "pos": "FW",
-            "start": 0.65,
+            "start": 0.15,
             "shots": 12,
             "goals": 1,
             "assists": 1,
@@ -1159,48 +1265,9 @@
             "mins": 801
           },
           {
-            "name": "Abdulaziz Al-Bishi",
-            "pos": "MF",
-            "start": 0.58,
-            "shots": 9,
-            "goals": 0,
-            "assists": 2,
-            "shots90": 1.4,
-            "sot90": 0.47,
-            "fouls90": 0.78,
-            "tackles90": 1.4,
-            "mins": 578
-          },
-          {
-            "name": "Eid Al Muwallad",
-            "pos": "MF",
-            "start": 0.58,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.16,
-            "sot90": 0.16,
-            "fouls90": 1.62,
-            "tackles90": 2.42,
-            "mins": 557
-          },
-          {
-            "name": "Abdulrahman Al Sharif",
-            "pos": "MF",
-            "start": 0.52,
-            "shots": 3,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.51,
-            "sot90": 0,
-            "fouls90": 1.02,
-            "tackles90": 1.53,
-            "mins": 531
-          },
-          {
             "name": "Abdullah Almogren",
             "pos": "FW",
-            "start": 0.45,
+            "start": 0.15,
             "shots": 5,
             "goals": 0,
             "assists": 1,
@@ -1209,58 +1276,6 @@
             "fouls90": 1.36,
             "tackles90": 4.09,
             "mins": 462
-          },
-          {
-            "name": "Abdullah Subayt",
-            "pos": "DF",
-            "start": 0.32,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.74,
-            "sot90": 0,
-            "fouls90": 0.74,
-            "tackles90": 2.95,
-            "mins": 366
-          },
-          {
-            "name": "Mohammed Al-Hasawi",
-            "pos": "GK",
-            "start": 0.25,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0,
-            "mins": 180
-          },
-          {
-            "name": "Mohammed Jahfali",
-            "pos": "DF",
-            "start": 0.25,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 2.13,
-            "tackles90": 1.77,
-            "mins": 254
-          },
-          {
-            "name": "Khalid Al-Harbi",
-            "pos": "DF",
-            "start": 0.25,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.33,
-            "sot90": 0,
-            "fouls90": 1.64,
-            "tackles90": 1.31,
-            "mins": 274
           }
         ]
       },
@@ -1276,7 +1291,24 @@
           "goals": 19,
           "assists": 16
         }
-      }
+      },
+      "form20": {
+        "home": {
+          "gf": 0.6,
+          "ga": 1.6,
+          "games": 15
+        },
+        "away": {
+          "gf": 1.27,
+          "ga": 1.93,
+          "games": 15
+        }
+      },
+      "previewNotes": {
+        "stakes": "Al Taawoun are 16th on 9 points with one win all season (1-6-8, 9-24) and score 0.5 a game at home; Al Faisaly are 13th on 14 (3-5-7, 19-29) and beat Al Khaleej 3-1 last time, with Mendy on 9 goals. No injuries were reported for either side.",
+        "expect": "Pinnacle still makes Al Taawoun favourites at 2.00, presumably on squad quality, while the season goals point the other way. The numbers follow the price; expect few goals from the hosts."
+      },
+      "preview": "Al Taawoun are 16th on 9 points with one win all season (1-6-8, 9-24) and score 0.5 a game at home; Al Faisaly are 13th on 14 (3-5-7, 19-29) and beat Al Khaleej 3-1 last time, with Mendy on 9 goals. No injuries were reported for either side.\nThe numbers: Pinnacle has Al Taawoun 47%, draw 26%, Al Faisaly 26% (2/3.62/3.6). The model's own view (the bar above) is 42%/27%/30%; anchored to the price, which is what the picks use, 46%/27%/28%. Expected goals 1.45 to 1.20; likeliest scores 1-1 (12%), 1-0 (10%), 2-1 (9%).\nGoals: over 2.5 51% (price 1.854, fair 1.96), under 3.5 68%, both teams to score 55% (price 1.7). Corners: about 10.2 expected (Al Taawoun 5.5, Al Faisaly 4.7), over 10.5 43%. Cards: about 4.2 expected, over 4.5 40%.\nWhat to expect: Pinnacle still makes Al Taawoun favourites at 2.00, presumably on squad quality, while the season goals point the other way. The numbers follow the price; expect few goals from the hosts.\nWhat to aim for: likeliest single pick for accumulators Over 8.5 corners 62% (price 1.5; worth backing from 1.63); bet builder Under 3.5 goals + BTTS: No 43% (fair 2.32).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "far-acs",
@@ -1284,13 +1316,13 @@
       "kickoff": "2026-12-18T15:00:00.000Z",
       "home": {
         "name": "FC Farul Constanta",
-        "short": "Farul Constanta"
+        "short": "Farul"
       },
       "away": {
         "name": "ACS Champions FC Arges",
-        "short": "ACS Champions"
+        "short": "Arges"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Farul 7th (24 pts, 6-6-7, 28-31 in 19) v Arges 11th (20 pts, 5-5-8, 11-17 in 18). Farul have lost four in a row; Arges are unbeaten in four meetings. No team news found; lineups pending. Form is season goals per game from the league table (football-data.co.uk has no data for this league).",
       "odds": {
         "h": 2.03,
         "d": 3.64,
@@ -1434,7 +1466,20 @@
           "text": "1X2 2.09/3.32/3.69, O/U 2.5 1.95/1.79"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Farul have lost their last four (2-1 at Csikszereda last time); Arges drew 0-0 at Csikszereda and average 0.6 goals away.",
+          "src": "SportsGambler preview (18 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Arges unbeaten in the last four meetings (1-1 in August).",
+          "src": "SportsGambler preview (18 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -1448,8 +1493,29 @@
         {
           "title": "OddsPapi odds snapshot 2026-12-17 14:34 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "SportsGambler: Farul v Arges preview (table, form, head to head)",
+          "url": "https://www.sportsgambler.com/betting-tips/football/farul-constanta-vs-arges-pitesti-prediction-lineups-odds-2026-12-18/"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.47,
+          "ga": 1.63,
+          "games": 19
+        },
+        "away": {
+          "gf": 0.61,
+          "ga": 0.94,
+          "games": 18
+        }
+      },
+      "previewNotes": {
+        "stakes": "Farul are 7th on 24 points (6-6-7, 28-31 in 19) and have lost four in a row; Arges are 11th on 20 (5-5-8) with only 11 goals in 18, averaging 0.6 a game away. Arges are unbeaten in the last four meetings (1-1 in August). No team news was found.",
+        "expect": "Arges create very little, which is why Farul are favourites despite their losing run; expect a low-scoring game."
+      },
+      "preview": "Farul are 7th on 24 points (6-6-7, 28-31 in 19) and have lost four in a row; Arges are 11th on 20 (5-5-8) with only 11 goals in 18, averaging 0.6 a game away. Arges are unbeaten in the last four meetings (1-1 in August). No team news was found.\nThe numbers: Pinnacle has Farul 47%, draw 26%, Arges 27% (2.03/3.64/3.55). The model's own view (the bar above) is 46%/28%/26%; anchored to the price, which is what the picks use, 47%/27%/26%. Expected goals 1.43 to 1.00; likeliest scores 1-1 (13%), 1-0 (13%), 2-1 (9%).\nGoals: over 2.5 47% (price 2.01, fair 2.12), under 3.5 72%, both teams to score 51% (price 1.84). Corners: about 10.1 expected (Farul 5.6, Arges 4.5), over 10.5 42%. Cards: about 4.1 expected, over 4.5 39%.\nWhat to expect: Arges create very little, which is why Farul are favourites despite their losing run; expect a low-scoring game.\nWhat to aim for: lean Farul draw no bet 64% (no price yet, fair 1.56); likeliest single pick for accumulators Under 2.5 goals 53% (price 1.833; worth backing from 1.91); bet builder Over 1.5 goals + Both teams to score 49% (fair 2.04).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "kas-fen",
@@ -1457,13 +1523,13 @@
       "kickoff": "2026-12-18T17:00:00.000Z",
       "home": {
         "name": "Kasimpasa Istanbul",
-        "short": "Kasimpasa Istanbul"
+        "short": "Kasimpasa"
       },
       "away": {
         "name": "Fenerbahce Istanbul",
-        "short": "Fenerbahce Istanbul"
+        "short": "Fenerbahce"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Kasimpasa and Fenerbahce both on 27 pts (5th and 6th, 11 behind Galatasaray). Kasimpasa without the suspended Demirbay plus Ben Ouanes and Corekci; Fenerbahce without Lukaku, Mert Hakan and Asensio. Lineups are Sports Mole's predicted XIs. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 6.24,
         "d": 4.79,
@@ -1608,14 +1674,66 @@
           "text": "1X2 6.05/4.8/1.47, O/U 2.5 1.48/2.6"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: both on 27 pts after 15 (Kasimpasa 7-6-2, 16 conceded; Fenerbahce top scorers with 39).",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Demirbay (suspended), Ben Ouanes, Corekci. Doubts: Mouanga, Diabate, Frimpong.",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Lukaku (shoulder), Mert Hakan Yandas (thigh), Asensio (long-term).",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Fenerbahce unbeaten in 14 meetings (12 wins), but the last two league meetings were draws.",
+          "src": "Sports Mole preview (17 Dec)"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "Sports Mole predicted XIs (17 Dec)",
         "home": {
-          "xi": []
+          "xi": [
+            "Andreas Gianniotis",
+            "Cláudio Winck",
+            "Adem Arous",
+            "Matei Ilie",
+            "Ayberk Karapo",
+            "Andri Fannar Baldursson",
+            "Elson Mendes Da Silva",
+            "Haris Hajradinovic",
+            "Jesurun Rak-Sakyi",
+            "Thiemoko Diarra",
+            "Adrian Benedyczak"
+          ],
+          "formation": "4-2-3-1"
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Ederson",
+            "Nélson Semedo",
+            "Milan Skriniar",
+            "Nathan Aké",
+            "Archie Brown",
+            "N'Golo Kanté",
+            "Matteo Guendouzi",
+            "Irfan Can Kahveci",
+            "Mason Greenwood",
+            "Oguz Aydin",
+            "Vedat Muriqi"
+          ],
+          "formation": "4-2-3-1"
         }
       },
       "sources": [
@@ -1630,6 +1748,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Sports Mole: Kasimpasa v Fenerbahce preview",
+          "url": "https://www.sportsmole.co.uk/football/kasimpasa/preview/kasimpasa-vs-fenerbahce-prediction-team-news-lineups_611288.html"
         }
       ],
       "form20": {
@@ -1678,7 +1800,7 @@
           {
             "name": "Andreas Gianniotis",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -1691,7 +1813,7 @@
           {
             "name": "Cláudio Winck",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 23,
             "goals": 3,
             "assists": 3,
@@ -1704,7 +1826,7 @@
           {
             "name": "Matei Ilie",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 4,
             "goals": 0,
             "assists": 0,
@@ -1715,30 +1837,56 @@
             "mins": 1349
           },
           {
-            "name": "Kerem Demirbay",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 15,
+            "name": "Ayberk Karapo",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 6,
             "goals": 0,
-            "assists": 2,
-            "shots90": 1.29,
-            "sot90": 0.26,
-            "fouls90": 2.06,
-            "tackles90": 1.81,
-            "mins": 1047
+            "assists": 0,
+            "shots90": 0.55,
+            "sot90": 0.18,
+            "fouls90": 1.19,
+            "tackles90": 3.4,
+            "mins": 980
           },
           {
-            "name": "Adrian Benedyczak",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 45,
-            "goals": 9,
-            "assists": 2,
-            "shots90": 3.09,
-            "sot90": 1.24,
-            "fouls90": 1.37,
-            "tackles90": 0.21,
-            "mins": 1311
+            "name": "Adem Arous",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 5,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 0.47,
+            "sot90": 0.19,
+            "fouls90": 0.84,
+            "tackles90": 1.58,
+            "mins": 967
+          },
+          {
+            "name": "Haris Hajradinovic",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 7,
+            "goals": 2,
+            "assists": 4,
+            "shots90": 0.91,
+            "sot90": 0.52,
+            "fouls90": 1.04,
+            "tackles90": 1.95,
+            "mins": 692
+          },
+          {
+            "name": "Andri Fannar Baldursson",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.11,
+            "sot90": 0.11,
+            "fouls90": 3.28,
+            "tackles90": 2.83,
+            "mins": 796
           },
           {
             "name": "Elson Mendes Da Silva",
@@ -1754,61 +1902,22 @@
             "mins": 1081
           },
           {
-            "name": "Ayberk Karapo",
-            "pos": "DF",
-            "start": 0.78,
-            "shots": 6,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.55,
-            "sot90": 0.18,
-            "fouls90": 1.19,
-            "tackles90": 3.4,
-            "mins": 980
-          },
-          {
-            "name": "Adem Arous",
-            "pos": "DF",
-            "start": 0.78,
-            "shots": 5,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 0.47,
-            "sot90": 0.19,
-            "fouls90": 0.84,
-            "tackles90": 1.58,
-            "mins": 967
-          },
-          {
-            "name": "Ali Yavuz Kol",
+            "name": "Adrian Benedyczak",
             "pos": "FW",
-            "start": 0.72,
-            "shots": 24,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 2.62,
-            "sot90": 0.76,
-            "fouls90": 2.62,
-            "tackles90": 1.2,
-            "mins": 825
-          },
-          {
-            "name": "Andri Fannar Baldursson",
-            "pos": "MF",
-            "start": 0.65,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.11,
-            "sot90": 0.11,
-            "fouls90": 3.28,
-            "tackles90": 2.83,
-            "mins": 796
+            "start": 0.85,
+            "shots": 45,
+            "goals": 9,
+            "assists": 2,
+            "shots90": 3.09,
+            "sot90": 1.24,
+            "fouls90": 1.37,
+            "tackles90": 0.21,
+            "mins": 1311
           },
           {
             "name": "Jesurun Rak-Sakyi",
             "pos": "FW",
-            "start": 0.65,
+            "start": 0.85,
             "shots": 9,
             "goals": 1,
             "assists": 2,
@@ -1819,61 +1928,35 @@
             "mins": 701
           },
           {
-            "name": "Haris Hajradinovic",
-            "pos": "MF",
-            "start": 0.52,
-            "shots": 7,
-            "goals": 2,
-            "assists": 4,
-            "shots90": 0.91,
-            "sot90": 0.52,
-            "fouls90": 1.04,
-            "tackles90": 1.95,
-            "mins": 692
-          },
-          {
-            "name": "Guven Yalcin",
+            "name": "Thiemoko Diarra",
             "pos": "FW",
-            "start": 0.45,
-            "shots": 14,
-            "goals": 2,
-            "assists": 0,
-            "shots90": 2.17,
-            "sot90": 0.47,
-            "fouls90": 1.24,
-            "tackles90": 1.86,
-            "mins": 580
+            "start": 0.85,
+            "shots": 10,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 3,
+            "sot90": 1.5,
+            "fouls90": 0,
+            "tackles90": 1.2,
+            "mins": 300
           },
           {
-            "name": "Jakob Jessen",
-            "pos": "DF",
-            "start": 0.38,
-            "shots": 0,
+            "name": "Kerem Demirbay",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 15,
             "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 1.36,
-            "tackles90": 2.53,
-            "mins": 463
-          },
-          {
-            "name": "Kevin Mouanga",
-            "pos": "DF",
-            "start": 0.25,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 1.31,
-            "tackles90": 1.97,
-            "mins": 274
+            "assists": 2,
+            "shots90": 1.29,
+            "sot90": 0.26,
+            "fouls90": 2.06,
+            "tackles90": 1.81,
+            "mins": 1047
           },
           {
             "name": "Marcus Rafferty",
             "pos": "MF",
-            "start": 0.25,
+            "start": 0.15,
             "shots": 5,
             "goals": 1,
             "assists": 1,
@@ -1886,7 +1969,7 @@
           {
             "name": "Fousseni Diabate",
             "pos": "FW",
-            "start": 0.18,
+            "start": 0.15,
             "shots": 2,
             "goals": 1,
             "assists": 0,
@@ -1897,24 +1980,37 @@
             "mins": 180
           },
           {
-            "name": "Thiemoko Diarra",
+            "name": "Guven Yalcin",
             "pos": "FW",
-            "start": 0.18,
-            "shots": 10,
-            "goals": 1,
+            "start": 0.15,
+            "shots": 14,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.17,
+            "sot90": 0.47,
+            "fouls90": 1.24,
+            "tackles90": 1.86,
+            "mins": 580
+          },
+          {
+            "name": "Ali Yavuz Kol",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 24,
+            "goals": 0,
             "assists": 1,
-            "shots90": 3,
-            "sot90": 1.5,
-            "fouls90": 0,
+            "shots90": 2.62,
+            "sot90": 0.76,
+            "fouls90": 2.62,
             "tackles90": 1.2,
-            "mins": 300
+            "mins": 825
           }
         ],
         "away": [
           {
             "name": "Ederson",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -1925,9 +2021,22 @@
             "mins": 1260
           },
           {
+            "name": "Nathan Aké",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0.11,
+            "fouls90": 0.65,
+            "tackles90": 0.76,
+            "mins": 827
+          },
+          {
             "name": "Milan Skriniar",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 16,
             "goals": 4,
             "assists": 0,
@@ -1940,7 +2049,7 @@
           {
             "name": "Nélson Semedo",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 5,
             "goals": 0,
             "assists": 0,
@@ -1951,30 +2060,17 @@
             "mins": 1118
           },
           {
-            "name": "Matteo Guendouzi",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 10,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 0.78,
+            "name": "Archie Brown",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 7,
+            "goals": 0,
+            "assists": 3,
+            "shots90": 0.72,
             "sot90": 0.31,
-            "fouls90": 1.25,
-            "tackles90": 0.86,
-            "mins": 1151
-          },
-          {
-            "name": "Mason Greenwood",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 59,
-            "goals": 10,
-            "assists": 5,
-            "shots90": 4.99,
-            "sot90": 2.45,
-            "fouls90": 0.85,
-            "tackles90": 0.85,
-            "mins": 1065
+            "fouls90": 1.53,
+            "tackles90": 2.04,
+            "mins": 881
           },
           {
             "name": "N'Golo Kanté",
@@ -1990,35 +2086,9 @@
             "mins": 1051
           },
           {
-            "name": "Oguz Aydin",
-            "pos": "FW",
-            "start": 0.78,
-            "shots": 27,
-            "goals": 4,
-            "assists": 6,
-            "shots90": 2.53,
-            "sot90": 1.13,
-            "fouls90": 1.69,
-            "tackles90": 1.31,
-            "mins": 960
-          },
-          {
-            "name": "Archie Brown",
-            "pos": "DF",
-            "start": 0.72,
-            "shots": 7,
-            "goals": 0,
-            "assists": 3,
-            "shots90": 0.72,
-            "sot90": 0.31,
-            "fouls90": 1.53,
-            "tackles90": 2.04,
-            "mins": 881
-          },
-          {
             "name": "Irfan Can Kahveci",
             "pos": "MF",
-            "start": 0.72,
+            "start": 0.85,
             "shots": 20,
             "goals": 5,
             "assists": 4,
@@ -2029,22 +2099,22 @@
             "mins": 879
           },
           {
-            "name": "Nathan Aké",
-            "pos": "DF",
-            "start": 0.65,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.33,
-            "sot90": 0.11,
-            "fouls90": 0.65,
-            "tackles90": 0.76,
-            "mins": 827
+            "name": "Matteo Guendouzi",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 10,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 0.78,
+            "sot90": 0.31,
+            "fouls90": 1.25,
+            "tackles90": 0.86,
+            "mins": 1151
           },
           {
             "name": "Vedat Muriqi",
             "pos": "FW",
-            "start": 0.58,
+            "start": 0.85,
             "shots": 40,
             "goals": 8,
             "assists": 1,
@@ -2055,9 +2125,35 @@
             "mins": 755
           },
           {
+            "name": "Mason Greenwood",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 59,
+            "goals": 10,
+            "assists": 5,
+            "shots90": 4.99,
+            "sot90": 2.45,
+            "fouls90": 0.85,
+            "tackles90": 0.85,
+            "mins": 1065
+          },
+          {
+            "name": "Oguz Aydin",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 27,
+            "goals": 4,
+            "assists": 6,
+            "shots90": 2.53,
+            "sot90": 1.13,
+            "fouls90": 1.69,
+            "tackles90": 1.31,
+            "mins": 960
+          },
+          {
             "name": "Munir Mercan",
             "pos": "DF",
-            "start": 0.52,
+            "start": 0.15,
             "shots": 3,
             "goals": 0,
             "assists": 3,
@@ -2068,61 +2164,9 @@
             "mins": 615
           },
           {
-            "name": "Kerem Aktürkoglu",
-            "pos": "FW",
-            "start": 0.52,
-            "shots": 16,
-            "goals": 1,
-            "assists": 5,
-            "shots90": 2.26,
-            "sot90": 0.42,
-            "fouls90": 0.85,
-            "tackles90": 0.57,
-            "mins": 637
-          },
-          {
-            "name": "Ismail Yüksek",
-            "pos": "MF",
-            "start": 0.45,
-            "shots": 14,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 2.22,
-            "sot90": 0.63,
-            "fouls90": 2.22,
-            "tackles90": 4.13,
-            "mins": 567
-          },
-          {
-            "name": "Romelu Lukaku",
-            "pos": "FW",
-            "start": 0.45,
-            "shots": 14,
-            "goals": 1,
-            "assists": 3,
-            "shots90": 2.27,
-            "sot90": 0.81,
-            "fouls90": 1.14,
-            "tackles90": 0.81,
-            "mins": 554
-          },
-          {
-            "name": "Kojo Peprah Oppong",
-            "pos": "DF",
-            "start": 0.32,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.23,
-            "sot90": 0,
-            "fouls90": 0.91,
-            "tackles90": 2.27,
-            "mins": 397
-          },
-          {
             "name": "Marco Asensio",
             "pos": "MF",
-            "start": 0.25,
+            "start": 0.15,
             "shots": 3,
             "goals": 2,
             "assists": 0,
@@ -2133,9 +2177,35 @@
             "mins": 187
           },
           {
+            "name": "Romelu Lukaku",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 14,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 2.27,
+            "sot90": 0.81,
+            "fouls90": 1.14,
+            "tackles90": 0.81,
+            "mins": 554
+          },
+          {
+            "name": "Kerem Aktürkoglu",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 16,
+            "goals": 1,
+            "assists": 5,
+            "shots90": 2.26,
+            "sot90": 0.42,
+            "fouls90": 0.85,
+            "tackles90": 0.57,
+            "mins": 637
+          },
+          {
             "name": "Nene Dorgeles",
             "pos": "FW",
-            "start": 0.05,
+            "start": 0.15,
             "shots": 7,
             "goals": 1,
             "assists": 0,
@@ -2155,7 +2225,12 @@
           "goals": 38,
           "assists": 31
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Kasimpasa and Fenerbahce are level on 27 points in 5th and 6th, 11 behind Galatasaray. Kasimpasa (7-6-2) have the third-best defence with 16 conceded, while Fenerbahce are the top scorers with 39. Kasimpasa are without the suspended Demirbay; Fenerbahce miss Lukaku, Mert Hakan Yandas and Asensio. Fenerbahce are unbeaten in 14 meetings, but the last two league games between them were draws.",
+        "expect": "Fenerbahce should win even without Lukaku, with Greenwood (10 league goals) and Muriqi (8) leading the attack. Kasimpasa's tight defence is the reason to expect a closer game than the attacking numbers suggest."
+      },
+      "preview": "Kasimpasa and Fenerbahce are level on 27 points in 5th and 6th, 11 behind Galatasaray. Kasimpasa (7-6-2) have the third-best defence with 16 conceded, while Fenerbahce are the top scorers with 39. Kasimpasa are without the suspended Demirbay; Fenerbahce miss Lukaku, Mert Hakan Yandas and Asensio. Fenerbahce are unbeaten in 14 meetings, but the last two league games between them were draws.\nThe numbers: Pinnacle has Kasimpasa 15%, draw 20%, Fenerbahce 65% (6.24/4.79/1.487). The model's own view (the bar above) is 18%/21%/61%; anchored to the price, which is what the picks use, 16%/20%/63%. Expected goals 1.09 to 2.13; likeliest scores 1-2 (10%), 1-1 (9%), 0-2 (9%).\nGoals: over 2.5 61% (price 1.537, fair 1.63), under 3.5 58%, both teams to score 59% (price 1.666). Corners: about 10.4 expected (Kasimpasa 4.9, Fenerbahce 5.5), over 10.5 45%. Cards: about 4.6 expected, over 4.5 46%.\nWhat to expect: Fenerbahce should win even without Lukaku, with Greenwood (10 league goals) and Muriqi (8) leading the attack. Kasimpasa's tight defence is the reason to expect a closer game than the attacking numbers suggest.\nWhat to aim for: likeliest single pick for accumulators Fenerbahce to win 63% (price 1.487; worth backing from 1.59); bet builder Fenerbahce to win + Over 2.5 goals 44% (fair 2.29).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "ame-goz",
@@ -2163,13 +2238,13 @@
       "kickoff": "2026-12-18T17:00:00.000Z",
       "home": {
         "name": "Amed Sportif Faaliyetler",
-        "short": "Amed Sportif"
+        "short": "Amed"
       },
       "away": {
         "name": "Goztepe Izmir",
-        "short": "Goztepe Izmir"
+        "short": "Goztepe"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Amed 4th (30 pts) v Goztepe 10th (22 pts). Amed without Krasniqi, Turap, Demirtas, Yesil, Kizildemir and the suspended Ballet; Goztepe without Bayir, Anjorin and Bayrakdar. Lineups are Sports Mole's predicted XIs. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 2.27,
         "d": 3.61,
@@ -2317,14 +2392,64 @@
           "text": "1X2 2.25/3.45/3.17, O/U 2.5 1.78/2.01"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Amed 4th (30 pts), Goztepe 10th (22 pts) after 15.",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Krasniqi, Turap, Demirtas, Yesil, Kizildemir (injured), Ballet (suspended). Saba and Soyalp back from bans.",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Furkan Bayir (ACL), Anjorin, Bayrakdar. Doubts: Bekiroglu, Miroshi.",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Goztepe unbeaten in six away games (4 wins); Amed have not won in their last three at home. First top-flight meeting.",
+          "src": "Sports Mole preview (17 Dec)"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "Sports Mole predicted XIs (17 Dec)",
         "home": {
-          "xi": []
+          "xi": [
+            "Lafont",
+            "Cisse",
+            "Dellova",
+            "Bates",
+            "Meras",
+            "Soyalp",
+            "Raveloson",
+            "Lutin",
+            "Saba",
+            "Sor",
+            "Orban"
+          ]
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Ozcimen",
+            "Altikardes",
+            "Sundberg",
+            "Bokele",
+            "Kurtulan",
+            "Gomes",
+            "Matos",
+            "Akonnor",
+            "Antunes",
+            "Henrique",
+            "Juan"
+          ]
         }
       },
       "sources": [
@@ -2335,6 +2460,10 @@
         {
           "title": "football-data.co.uk results and match stats (Amedspor, Goztep: last 15 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Sports Mole: Amed v Goztepe preview",
+          "url": "https://www.sportsmole.co.uk/football/amed-sk/preview/amed-sk-vs-goztepe-sk-prediction-team-news-lineups_611290.html"
         }
       ],
       "form20": {
@@ -2376,7 +2505,12 @@
           "yellowsPg": 2.5,
           "redsPg": 0.1
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Amed are 4th on 30 points and won 4-0 at Corum last time; Goztepe are 10th on 22 after beating Konyaspor 3-1. Amed miss Krasniqi, Turap, Demirtas, Yesil, Kizildemir and the suspended Ballet, with Saba and Soyalp back from bans; Goztepe are without Furkan Bayir, Anjorin and Bayrakdar. Goztepe are unbeaten in six away games (four wins), and Amed haven't won in their last three at home.",
+        "expect": "Amed are favourites at home, but Goztepe travel well, so both sides scoring is more likely than a home clean sheet."
+      },
+      "preview": "Amed are 4th on 30 points and won 4-0 at Corum last time; Goztepe are 10th on 22 after beating Konyaspor 3-1. Amed miss Krasniqi, Turap, Demirtas, Yesil, Kizildemir and the suspended Ballet, with Saba and Soyalp back from bans; Goztepe are without Furkan Bayir, Anjorin and Bayrakdar. Goztepe are unbeaten in six away games (four wins), and Amed haven't won in their last three at home.\nThe numbers: Pinnacle has Amed 42%, draw 27%, Goztepe 31% (2.27/3.61/3.13). The model's own view (the bar above) is 47%/25%/28%; anchored to the price, which is what the picks use, 44%/26%/30%. Expected goals 1.73 to 1.31; likeliest scores 1-1 (11%), 2-1 (9%), 1-0 (8%).\nGoals: over 2.5 54% (price 1.833, fair 1.86), under 3.5 66%, both teams to score 59% (price 1.671). Corners: about 10.1 expected (Amed 5.5, Goztepe 4.6), over 10.5 42%. Cards: about 5.1 expected, over 4.5 55%.\nWhat to expect: Amed are favourites at home, but Goztepe travel well, so both sides scoring is more likely than a home clean sheet.\nWhat to aim for: lean both teams to score 59% (price 1.671; worth backing from 1.71); likeliest single pick for accumulators Over 1.5 goals 75% (price 1.255; worth backing from 1.35); bet builder Over 2.5 goals + Both teams to score 49% (fair 2.03).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "fro-laz",
@@ -2384,13 +2518,13 @@
       "kickoff": "2026-12-18T17:30:00.000Z",
       "home": {
         "name": "Frosinone Calcio",
-        "short": "Frosinone Calcio"
+        "short": "Frosinone"
       },
       "away": {
         "name": "Lazio Rome",
-        "short": "Lazio Rome"
+        "short": "Lazio"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Frosinone 6th (27 pts, 8-3-4, 35-26) v leaders Lazio (39 pts, 12-3-0, 34-13). Frosinone without the suspended Monterisi; Lazio's Marusic and Sutalo not fully fit, Pedraza and Tavares doubts. Referee Simone Sozza. Rotowire's Serie A page still shows October, so lineups are Sports Mole's predicted XIs. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 3.23,
         "d": 4.06,
@@ -2557,14 +2691,64 @@
           "text": "1X2 2.98/4.25/2.08, O/U 2.5 1.3/3.54"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Lazio 1st (39 pts, unbeaten 12-3-0, 34-13), Frosinone 6th (27 pts, 8-3-4, 35-26) after 15.",
+          "src": "t-online match centre (17 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Suspended: Monterisi. Doubt: Birligea (fitness test). Back: Kvernadze, Raimondo.",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "doubt",
+          "text": "Not fully fit: Marusic, Sutalo; doubts: Pedraza, Nuno Tavares. Dele-Bashiru back from a ban.",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Lazio last six: W D W W D W (2-1 v Roma last time out).",
+          "src": "Sports Mole preview (17 Dec)"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "Sports Mole predicted XIs (17 Dec)",
         "home": {
-          "xi": []
+          "xi": [
+            "Lorenzo Palmisani",
+            "Anthony Oyono",
+            "Gabriele Calvani",
+            "Giorgio Cittadini",
+            "Gabriele Bracaglia",
+            "Patrizio Masini",
+            "Giacomo Calo",
+            "Farès Ghedjemis",
+            "Romano Schmid",
+            "Alessio Zerbin",
+            "Tomas Bobcek"
+          ]
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Christos Mandas",
+            "Romano Floriani",
+            "Danilho Doekhi",
+            "Oliver Provstgaard",
+            "Luca Pellegrini",
+            "Davide Frattesi",
+            "Reda Belahyane",
+            "Kenneth Taylor",
+            "Gustav Isaksen",
+            "Tijjani Noslin",
+            "Mattia Zaccagni"
+          ]
         }
       },
       "sources": [
@@ -2579,6 +2763,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Sports Mole: Frosinone v Lazio preview",
+          "url": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html"
+        },
+        {
+          "title": "t-online: Frosinone v Lazio match centre (table, referee)",
+          "url": "https://www.t-online.de/sport/live-ticker/fussball/serie-a/sdc_fm-57571/frosinone-calcio-lazio-serie-a-im-liveticker.html"
         }
       ],
       "form20": {
@@ -2627,7 +2819,7 @@
           {
             "name": "Lorenzo Palmisani",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -2640,7 +2832,7 @@
           {
             "name": "Anthony Oyono",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 18,
             "goals": 1,
             "assists": 1,
@@ -2651,9 +2843,22 @@
             "mins": 1163
           },
           {
+            "name": "Giorgio Cittadini",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.36,
+            "sot90": 0.12,
+            "fouls90": 2.72,
+            "tackles90": 4.14,
+            "mins": 760
+          },
+          {
             "name": "Gabriele Bracaglia",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 11,
             "goals": 1,
             "assists": 1,
@@ -2662,46 +2867,6 @@
             "fouls90": 1.51,
             "tackles90": 2.49,
             "mins": 1013
-          },
-          {
-            "name": "Giacomo Calo",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 36,
-            "goals": 5,
-            "assists": 2,
-            "pens": true,
-            "shots90": 2.53,
-            "sot90": 0.98,
-            "fouls90": 1.05,
-            "tackles90": 0.98,
-            "mins": 1280
-          },
-          {
-            "name": "Romano Schmid",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 17,
-            "goals": 3,
-            "assists": 4,
-            "shots90": 1.31,
-            "sot90": 0.62,
-            "fouls90": 1.16,
-            "tackles90": 1,
-            "mins": 1168
-          },
-          {
-            "name": "Giorgi Kvernadze",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 36,
-            "goals": 3,
-            "assists": 4,
-            "shots90": 3.12,
-            "sot90": 0.78,
-            "fouls90": 1.04,
-            "tackles90": 1.56,
-            "mins": 1037
           },
           {
             "name": "Gabriele Calvani",
@@ -2717,6 +2882,33 @@
             "mins": 1076
           },
           {
+            "name": "Giacomo Calo",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 36,
+            "goals": 5,
+            "assists": 2,
+            "pens": true,
+            "shots90": 2.53,
+            "sot90": 0.98,
+            "fouls90": 1.05,
+            "tackles90": 0.98,
+            "mins": 1280
+          },
+          {
+            "name": "Romano Schmid",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 17,
+            "goals": 3,
+            "assists": 4,
+            "shots90": 1.31,
+            "sot90": 0.62,
+            "fouls90": 1.16,
+            "tackles90": 1,
+            "mins": 1168
+          },
+          {
             "name": "Patrizio Masini",
             "pos": "MF",
             "start": 0.85,
@@ -2728,6 +2920,32 @@
             "fouls90": 2.57,
             "tackles90": 3.36,
             "mins": 1017
+          },
+          {
+            "name": "Alessio Zerbin",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 9,
+            "goals": 1,
+            "assists": 4,
+            "shots90": 2.22,
+            "sot90": 1.48,
+            "fouls90": 1.73,
+            "tackles90": 3.7,
+            "mins": 365
+          },
+          {
+            "name": "Tomas Bobcek",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 12,
+            "goals": 4,
+            "assists": 1,
+            "shots90": 3.76,
+            "sot90": 1.88,
+            "fouls90": 1.88,
+            "tackles90": 1.25,
+            "mins": 287
           },
           {
             "name": "Farès Ghedjemis",
@@ -2743,100 +2961,9 @@
             "mins": 1045
           },
           {
-            "name": "Ilario Monterisi",
-            "pos": "DF",
-            "start": 0.78,
-            "shots": 11,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 1.08,
-            "sot90": 0.39,
-            "fouls90": 3.42,
-            "tackles90": 1.86,
-            "mins": 920
-          },
-          {
-            "name": "Antonio Raimondo",
-            "pos": "FW",
-            "start": 0.72,
-            "shots": 32,
-            "goals": 8,
-            "assists": 0,
-            "shots90": 3.6,
-            "sot90": 1.24,
-            "fouls90": 2.02,
-            "tackles90": 0.45,
-            "mins": 801
-          },
-          {
-            "name": "Giorgio Cittadini",
-            "pos": "DF",
-            "start": 0.65,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.36,
-            "sot90": 0.12,
-            "fouls90": 2.72,
-            "tackles90": 4.14,
-            "mins": 760
-          },
-          {
-            "name": "Matteo Cichella",
-            "pos": "MF",
-            "start": 0.25,
-            "shots": 7,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 1.72,
-            "sot90": 0.98,
-            "fouls90": 1.23,
-            "tackles90": 1.47,
-            "mins": 367
-          },
-          {
-            "name": "Tomas Bobcek",
-            "pos": "FW",
-            "start": 0.25,
-            "shots": 12,
-            "goals": 4,
-            "assists": 1,
-            "shots90": 3.76,
-            "sot90": 1.88,
-            "fouls90": 1.88,
-            "tackles90": 1.25,
-            "mins": 287
-          },
-          {
-            "name": "Seydou Fini",
-            "pos": "FW",
-            "start": 0.25,
-            "shots": 5,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.72,
-            "sot90": 0.69,
-            "fouls90": 1.72,
-            "tackles90": 0.69,
-            "mins": 262
-          },
-          {
-            "name": "Alessio Zerbin",
-            "pos": "FW",
-            "start": 0.18,
-            "shots": 9,
-            "goals": 1,
-            "assists": 4,
-            "shots90": 2.22,
-            "sot90": 1.48,
-            "fouls90": 1.73,
-            "tackles90": 3.7,
-            "mins": 365
-          },
-          {
             "name": "Aleksa Terzic",
             "pos": "DF",
-            "start": 0.12,
+            "start": 0.15,
             "shots": 7,
             "goals": 1,
             "assists": 0,
@@ -2847,9 +2974,57 @@
             "mins": 261
           },
           {
+            "name": "Ilario Monterisi",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 11,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.08,
+            "sot90": 0.39,
+            "fouls90": 3.42,
+            "tackles90": 1.86,
+            "mins": 920
+          },
+          {
+            "name": "Wisdom Amey",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 0,
+            "goals": 0,
+            "assists": 1,
+            "mins": 69
+          },
+          {
+            "name": "Matteo Cichella",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.72,
+            "sot90": 0.98,
+            "fouls90": 1.23,
+            "tackles90": 1.47,
+            "mins": 367
+          },
+          {
+            "name": "Antonio Raimondo",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 32,
+            "goals": 8,
+            "assists": 0,
+            "shots90": 3.6,
+            "sot90": 1.24,
+            "fouls90": 2.02,
+            "tackles90": 0.45,
+            "mins": 801
+          },
+          {
             "name": "Daniel Birligea",
             "pos": "FW",
-            "start": 0.12,
+            "start": 0.15,
             "shots": 14,
             "goals": 2,
             "assists": 0,
@@ -2858,13 +3033,26 @@
             "fouls90": 2.22,
             "tackles90": 1.33,
             "mins": 203
+          },
+          {
+            "name": "Giorgi Kvernadze",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 36,
+            "goals": 3,
+            "assists": 4,
+            "shots90": 3.12,
+            "sot90": 0.78,
+            "fouls90": 1.04,
+            "tackles90": 1.56,
+            "mins": 1037
           }
         ],
         "away": [
           {
             "name": "Christos Mandas",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -2875,9 +3063,31 @@
             "mins": 1350
           },
           {
+            "name": "Danilho Doekhi",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.59,
+            "sot90": 0,
+            "fouls90": 1.32,
+            "tackles90": 1.17,
+            "mins": 614
+          },
+          {
+            "name": "Luca Pellegrini",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "mins": 24
+          },
+          {
             "name": "Romano Floriani",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 8,
             "goals": 2,
             "assists": 0,
@@ -2890,7 +3100,7 @@
           {
             "name": "Oliver Provstgaard",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 7,
             "goals": 2,
             "assists": 0,
@@ -2903,7 +3113,7 @@
           {
             "name": "Mattia Zaccagni",
             "pos": "MF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 33,
             "goals": 4,
             "assists": 7,
@@ -2917,7 +3127,7 @@
           {
             "name": "Davide Frattesi",
             "pos": "MF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 28,
             "goals": 5,
             "assists": 0,
@@ -2931,7 +3141,7 @@
           {
             "name": "Kenneth Taylor",
             "pos": "MF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 13,
             "goals": 2,
             "assists": 2,
@@ -2944,7 +3154,7 @@
           {
             "name": "Reda Belahyane",
             "pos": "MF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 4,
             "goals": 0,
             "assists": 0,
@@ -2953,6 +3163,19 @@
             "fouls90": 0.45,
             "tackles90": 1.94,
             "mins": 1207
+          },
+          {
+            "name": "Gustav Isaksen",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 29,
+            "goals": 5,
+            "assists": 3,
+            "shots90": 2.74,
+            "sot90": 0.85,
+            "fouls90": 0.94,
+            "tackles90": 0.38,
+            "mins": 953
           },
           {
             "name": "Tijjani Noslin",
@@ -2968,61 +3191,9 @@
             "mins": 977
           },
           {
-            "name": "Nuno Tavares",
-            "pos": "DF",
-            "start": 0.78,
-            "shots": 14,
-            "goals": 1,
-            "assists": 3,
-            "shots90": 1.51,
-            "sot90": 0.32,
-            "fouls90": 0.86,
-            "tackles90": 2.59,
-            "mins": 835
-          },
-          {
-            "name": "Gustav Isaksen",
-            "pos": "FW",
-            "start": 0.78,
-            "shots": 29,
-            "goals": 5,
-            "assists": 3,
-            "shots90": 2.74,
-            "sot90": 0.85,
-            "fouls90": 0.94,
-            "tackles90": 0.38,
-            "mins": 953
-          },
-          {
-            "name": "Danilho Doekhi",
-            "pos": "DF",
-            "start": 0.52,
-            "shots": 4,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.59,
-            "sot90": 0,
-            "fouls90": 1.32,
-            "tackles90": 1.17,
-            "mins": 614
-          },
-          {
-            "name": "Josip Sutalo",
-            "pos": "DF",
-            "start": 0.52,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.15,
-            "sot90": 0.15,
-            "fouls90": 0.45,
-            "tackles90": 0.9,
-            "mins": 597
-          },
-          {
             "name": "Alfonso Pedraza",
             "pos": "DF",
-            "start": 0.32,
+            "start": 0.15,
             "shots": 5,
             "goals": 0,
             "assists": 2,
@@ -3033,35 +3204,22 @@
             "mins": 509
           },
           {
-            "name": "Matteo Cancellieri",
-            "pos": "FW",
-            "start": 0.32,
-            "shots": 10,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 2.32,
-            "sot90": 0.93,
-            "fouls90": 1.86,
-            "tackles90": 2.32,
-            "mins": 388
-          },
-          {
-            "name": "Diogo Leite",
+            "name": "Nuno Tavares",
             "pos": "DF",
-            "start": 0.25,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.66,
-            "sot90": 0.22,
-            "fouls90": 2.21,
-            "tackles90": 1.99,
-            "mins": 408
+            "start": 0.15,
+            "shots": 14,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 1.51,
+            "sot90": 0.32,
+            "fouls90": 0.86,
+            "tackles90": 2.59,
+            "mins": 835
           },
           {
             "name": "Fisayo Dele-Bashiru",
             "pos": "MF",
-            "start": 0.25,
+            "start": 0.15,
             "shots": 6,
             "goals": 1,
             "assists": 2,
@@ -3072,9 +3230,18 @@
             "mins": 390
           },
           {
+            "name": "Albert Gudmundsson",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 3,
+            "goals": 1,
+            "assists": 0,
+            "mins": 73
+          },
+          {
             "name": "Andrea Pinamonti",
             "pos": "FW",
-            "start": 0.25,
+            "start": 0.15,
             "shots": 6,
             "goals": 2,
             "assists": 1,
@@ -3085,13 +3252,17 @@
             "mins": 391
           },
           {
-            "name": "Albert Gudmundsson",
+            "name": "Matteo Cancellieri",
             "pos": "FW",
-            "start": 0.05,
-            "shots": 3,
+            "start": 0.15,
+            "shots": 10,
             "goals": 1,
-            "assists": 0,
-            "mins": 73
+            "assists": 1,
+            "shots90": 2.32,
+            "sot90": 0.93,
+            "fouls90": 1.86,
+            "tackles90": 2.32,
+            "mins": 388
           }
         ]
       },
@@ -3107,7 +3278,17 @@
           "goals": 33,
           "assists": 27
         }
-      }
+      },
+      "referee": {
+        "name": "Simone Sozza",
+        "country": "ITA",
+        "note": "Named by t-online's match centre. No card stats found."
+      },
+      "previewNotes": {
+        "stakes": "Lazio lead Serie A on 39 points, unbeaten at 12-3-0 with only 13 conceded, and beat Roma 2-1 last time; Frosinone are 6th on 27 (8-3-4, 35-26), already level with their best top-flight win total. Frosinone miss the suspended Monterisi; Lazio's Marusic and Sutalo aren't fully fit and Pedraza and Nuno Tavares are doubts. Referee: Simone Sozza.",
+        "expect": "Lazio are favourites, but Frosinone score freely (35 in 15), so goals at both ends are plausible. Frosinone's 20-game form includes last season's Serie B games, so where the model and the price differ, trust the price."
+      },
+      "preview": "Lazio lead Serie A on 39 points, unbeaten at 12-3-0 with only 13 conceded, and beat Roma 2-1 last time; Frosinone are 6th on 27 (8-3-4, 35-26), already level with their best top-flight win total. Frosinone miss the suspended Monterisi; Lazio's Marusic and Sutalo aren't fully fit and Pedraza and Nuno Tavares are doubts. Referee: Simone Sozza.\nThe numbers: Pinnacle has Frosinone 30%, draw 24%, Lazio 46% (3.23/4.06/2.1). The model's own view (the bar above) is 33%/22%/45%; anchored to the price, which is what the picks use, 31%/23%/46%. Expected goals 1.72 to 2.01; likeliest scores 1-2 (8%), 1-1 (8%), 2-2 (7%).\nGoals: over 2.5 69% (price 1.336, fair 1.44), under 3.5 48%, both teams to score 74% (price 1.321). Corners: about 11.9 expected (Frosinone 6.1, Lazio 5.8), over 11.5 48%. Cards: about 4.8 expected, over 3.5 66% (price 1.395).\nWhat to expect: Lazio are favourites, but Frosinone score freely (35 in 15), so goals at both ends are plausible. Frosinone's 20-game form includes last season's Serie B games, so where the model and the price differ, trust the price.\nWhat to aim for: likeliest single pick for accumulators Both teams to score 74% (price 1.321; worth backing from 1.37).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "cfr-cor",
@@ -3115,13 +3296,13 @@
       "kickoff": "2026-12-18T18:00:00.000Z",
       "home": {
         "name": "FC CFR 1907 Cluj",
-        "short": "CFR 1907"
+        "short": "CFR Cluj"
       },
       "away": {
         "name": "FC Corvinul Hunedoara 1921",
-        "short": "Corvinul Hunedoara"
+        "short": "Corvinul"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "CFR Cluj 9th (23 pts, 6-5-8, 23-26) v Corvinul 5th (34 pts, 10-4-5, 27-18) after 19. CFR have lost their last two; Corvinul have won four of five and beat CFR 3-0 in August. No team news found; lineups pending. Form is season goals per game from the league table (football-data.co.uk has no data for this league).",
       "odds": {
         "h": 2.76,
         "d": 3.49,
@@ -3274,7 +3455,20 @@
           "text": "1X2 2.76/3.4/2.54, O/U 2.5 1.75/2"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "CFR lost 0-2 at U Cluj and 0-1 to Rapid; Corvinul won 2-1 v Botosani, 2-0 at Sepsi and 4-0 at Csikszereda in their last five.",
+          "src": "footballpredictions.ai (18 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "info",
+          "text": "Corvinul won the August meeting 3-0.",
+          "src": "footballpredictions.ai (18 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -3288,8 +3482,29 @@
         {
           "title": "OddsPapi odds snapshot 2026-12-17 14:34 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "footballpredictions.ai: CFR Cluj v Corvinul (table, form, head to head)",
+          "url": "https://footballpredictions.ai/football-predictions/cfr-1907-cluj-vs-corvinul-hunedoara-predictions-tips-18-dec-2026/"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.21,
+          "ga": 1.37,
+          "games": 19
+        },
+        "away": {
+          "gf": 1.42,
+          "ga": 0.95,
+          "games": 19
+        }
+      },
+      "previewNotes": {
+        "stakes": "CFR Cluj are 9th on 23 points (6-5-8, 23-26) after losing to U Cluj and Rapid; Corvinul are 5th on 34 (10-4-5, 27-18) and have won four of their last five, including 4-0 at Csikszereda. Corvinul won the August meeting 3-0. No team news was found.",
+        "expect": "The price is close to a coin toss. Corvinul's form and defence (under a goal a game conceded) make them slight favourites, and a modest total is likely."
+      },
+      "preview": "CFR Cluj are 9th on 23 points (6-5-8, 23-26) after losing to U Cluj and Rapid; Corvinul are 5th on 34 (10-4-5, 27-18) and have won four of their last five, including 4-0 at Csikszereda. Corvinul won the August meeting 3-0. No team news was found.\nThe numbers: Pinnacle has CFR Cluj 35%, draw 27%, Corvinul 38% (2.76/3.49/2.51). The model's own view (the bar above) is 33%/27%/39%; anchored to the price, which is what the picks use, 34%/27%/38%. Expected goals 1.28 to 1.41; likeliest scores 1-1 (12%), 0-1 (10%), 1-0 (9%).\nGoals: over 2.5 52% (price 1.793, fair 1.91), under 3.5 67%, both teams to score 58% (price 1.613). Corners: about 10.2 expected (CFR Cluj 5.3, Corvinul 4.9), over 10.5 43%. Cards: about 4.2 expected, over 4.5 40%.\nWhat to expect: The price is close to a coin toss. Corvinul's form and defence (under a goal a game conceded) make them slight favourites, and a modest total is likely.\nWhat to aim for: likeliest single pick for accumulators Under 3.5 goals 67% (price 1.395; worth backing from 1.51); bet builder Over 2.5 goals + Both teams to score 42% (fair 2.36).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "bay-wer",
@@ -3297,13 +3512,13 @@
       "kickoff": "2026-12-18T19:30:00.000Z",
       "home": {
         "name": "Bayern Munich",
-        "short": "Bayern Munich"
+        "short": "Bayern"
       },
       "away": {
         "name": "Werder Bremen",
-        "short": "Werder Bremen"
+        "short": "Bremen"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Bayern 4th (26 pts, 7-5-1) v Bremen 7th (19 pts). Bayern without the suspended Olise and Kimmich; The Football Faithful also lists Kane, Musiala, Neuer and Laimer as injured (Kane not confirmed elsewhere). Rotowire's Bundesliga page still shows October, so lineups are The Football Faithful's predicted XIs. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 1.357,
         "d": 6.03,
@@ -3471,14 +3686,72 @@
           "text": "1X2 1.37/5.7/6.8, O/U 2.5 1.28/3.69"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Bayern 4th (26 pts, 7-5-1, +19 after 13), Bremen 7th (19 pts, 25-20).",
+          "src": "The Football Faithful preview (17 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Suspended: Olise, Kimmich.",
+          "src": "Bulinews; The Football Faithful (17 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Injured per The Football Faithful: Kane, Musiala, Neuer, Laimer, Saibari (Kane not confirmed by a second source).",
+          "src": "The Football Faithful preview (17 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Agu, Topp, Weiser, N'Diaye, Deman, Musah, Regeer.",
+          "src": "The Football Faithful preview (17 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Bayern have won the last four meetings without conceding; Bremen have not beaten Bayern since 2008.",
+          "src": "The Football Faithful; Sports Mole"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "The Football Faithful predicted XIs (17 Dec)",
         "home": {
-          "xi": []
+          "xi": [
+            "Sven Ulreich",
+            "Josip Stanisic",
+            "Dayot Upamecano",
+            "Jonathan Tah",
+            "Alphonso Davies",
+            "Tom Bischof",
+            "Aleksandar Pavlovic",
+            "Lennart Karl",
+            "Nathaniel Brown",
+            "Luis Díaz",
+            "Serge Gnabry"
+          ],
+          "formation": "4-2-3-1"
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Karl Hein",
+            "Arthur",
+            "Amos Pieper",
+            "Oskar Wójcik",
+            "Mick Schmetgens",
+            "Ludovit Reis",
+            "Senne Lynen",
+            "Eren Dinkci",
+            "Chuki",
+            "Marco Grüll",
+            "Niclas Füllkrug"
+          ],
+          "formation": "4-2-3-1"
         }
       },
       "sources": [
@@ -3493,6 +3766,14 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "The Football Faithful: Bayern v Werder Bremen preview (17 Dec)",
+          "url": "https://thefootballfaithful.com/fc-bayern-munchen-vs-werder-bremen-prediction-odds-18-12-2026/"
+        },
+        {
+          "title": "Bulinews: Kompany on Olise's suspension",
+          "url": "https://bulinews.com/kompany-michael-olise-suspension-got-options-replace-him-for-this-one-game"
         }
       ],
       "form20": {
@@ -3539,48 +3820,22 @@
         "source": "ESPN season stats",
         "home": [
           {
-            "name": "Dayot Upamecano",
-            "pos": "DF",
-            "start": 0.9,
-            "shots": 13,
-            "goals": 3,
+            "name": "Sven Ulreich",
+            "pos": "GK",
+            "start": 0.85,
+            "shots": 0,
+            "goals": 0,
             "assists": 0,
-            "shots90": 1.26,
-            "sot90": 0.68,
-            "fouls90": 1.65,
-            "tackles90": 2.63,
-            "mins": 925
-          },
-          {
-            "name": "Aleksandar Pavlovic",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 10,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 0.91,
-            "sot90": 0.27,
-            "fouls90": 1.36,
-            "tackles90": 1.36,
-            "mins": 994
-          },
-          {
-            "name": "Michael Olise",
-            "pos": "MF",
-            "start": 0.88,
-            "shots": 45,
-            "goals": 7,
-            "assists": 3,
-            "shots90": 4.6,
-            "sot90": 2.25,
-            "fouls90": 0.41,
-            "tackles90": 1.43,
-            "mins": 881
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.5,
+            "mins": 180
           },
           {
             "name": "Nathaniel Brown",
             "pos": "DF",
-            "start": 0.8,
+            "start": 0.85,
             "shots": 20,
             "goals": 3,
             "assists": 2,
@@ -3593,7 +3848,7 @@
           {
             "name": "Jonathan Tah",
             "pos": "DF",
-            "start": 0.8,
+            "start": 0.85,
             "shots": 2,
             "goals": 0,
             "assists": 0,
@@ -3604,127 +3859,22 @@
             "mins": 816
           },
           {
-            "name": "Josip Stanisic",
+            "name": "Dayot Upamecano",
             "pos": "DF",
-            "start": 0.8,
-            "shots": 6,
-            "goals": 0,
+            "start": 0.85,
+            "shots": 13,
+            "goals": 3,
             "assists": 0,
-            "shots90": 0.66,
-            "sot90": 0.22,
-            "fouls90": 0.55,
-            "tackles90": 1.21,
-            "mins": 821
-          },
-          {
-            "name": "Joshua Kimmich",
-            "pos": "MF",
-            "start": 0.8,
-            "shots": 11,
-            "goals": 1,
-            "assists": 3,
             "shots90": 1.26,
-            "sot90": 0.46,
-            "fouls90": 0.11,
-            "tackles90": 1.49,
-            "mins": 785
-          },
-          {
-            "name": "Harry Kane",
-            "pos": "FW",
-            "start": 0.8,
-            "shots": 43,
-            "goals": 4,
-            "assists": 8,
-            "pens": true,
-            "shots90": 5.27,
-            "sot90": 1.35,
-            "fouls90": 0.49,
-            "tackles90": 0.61,
-            "mins": 735
-          },
-          {
-            "name": "Lennart Karl",
-            "pos": "MF",
-            "start": 0.72,
-            "shots": 21,
-            "goals": 2,
-            "assists": 2,
-            "shots90": 3.12,
-            "sot90": 0.74,
-            "fouls90": 0.15,
-            "tackles90": 1.04,
-            "mins": 606
-          },
-          {
-            "name": "Konrad Laimer",
-            "pos": "MF",
-            "start": 0.63,
-            "shots": 10,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 1.48,
-            "sot90": 0.59,
-            "fouls90": 2.21,
-            "tackles90": 1.33,
-            "mins": 610
-          },
-          {
-            "name": "Jonas Urbig",
-            "pos": "GK",
-            "start": 0.55,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0,
-            "mins": 586
-          },
-          {
-            "name": "Kim Min-Jae",
-            "pos": "DF",
-            "start": 0.55,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 1.38,
-            "tackles90": 1.84,
-            "mins": 586
-          },
-          {
-            "name": "Luis Díaz",
-            "pos": "FW",
-            "start": 0.55,
-            "shots": 23,
-            "goals": 4,
-            "assists": 1,
-            "shots90": 3.39,
-            "sot90": 1.47,
-            "fouls90": 2.06,
-            "tackles90": 0.59,
-            "mins": 611
-          },
-          {
-            "name": "Manuel Neuer",
-            "pos": "GK",
-            "start": 0.47,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0,
-            "mins": 404
+            "sot90": 0.68,
+            "fouls90": 1.65,
+            "tackles90": 2.63,
+            "mins": 925
           },
           {
             "name": "Alphonso Davies",
             "pos": "DF",
-            "start": 0.47,
+            "start": 0.85,
             "shots": 5,
             "goals": 0,
             "assists": 2,
@@ -3735,22 +3885,22 @@
             "mins": 537
           },
           {
-            "name": "Ismael Saibari",
-            "pos": "MF",
-            "start": 0.47,
-            "shots": 22,
-            "goals": 2,
-            "assists": 2,
-            "shots90": 5.47,
-            "sot90": 2.24,
-            "fouls90": 1.24,
-            "tackles90": 1.24,
-            "mins": 362
+            "name": "Josip Stanisic",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.66,
+            "sot90": 0.22,
+            "fouls90": 0.55,
+            "tackles90": 1.21,
+            "mins": 821
           },
           {
             "name": "Tom Bischof",
             "pos": "MF",
-            "start": 0.47,
+            "start": 0.85,
             "shots": 16,
             "goals": 0,
             "assists": 3,
@@ -3761,24 +3911,134 @@
             "mins": 601
           },
           {
-            "name": "Noah Codjo-Evora",
+            "name": "Aleksandar Pavlovic",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 10,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 0.91,
+            "sot90": 0.27,
+            "fouls90": 1.36,
+            "tackles90": 1.36,
+            "mins": 994
+          },
+          {
+            "name": "Lennart Karl",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 21,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 3.12,
+            "sot90": 0.74,
+            "fouls90": 0.15,
+            "tackles90": 1.04,
+            "mins": 606
+          },
+          {
+            "name": "Serge Gnabry",
             "pos": "FW",
-            "start": 0.3,
-            "shots": 5,
-            "goals": 0,
+            "start": 0.85,
+            "shots": 8,
+            "goals": 1,
             "assists": 0,
-            "shots90": 1.97,
-            "sot90": 0.39,
-            "fouls90": 1.18,
-            "tackles90": 0.79,
-            "mins": 228
+            "mins": 178
+          },
+          {
+            "name": "Luis Díaz",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 23,
+            "goals": 4,
+            "assists": 1,
+            "shots90": 3.39,
+            "sot90": 1.47,
+            "fouls90": 2.06,
+            "tackles90": 0.59,
+            "mins": 611
+          },
+          {
+            "name": "Konrad Laimer",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 10,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.48,
+            "sot90": 0.59,
+            "fouls90": 2.21,
+            "tackles90": 1.33,
+            "mins": 610
+          },
+          {
+            "name": "Joshua Kimmich",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 11,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 1.26,
+            "sot90": 0.46,
+            "fouls90": 0.11,
+            "tackles90": 1.49,
+            "mins": 785
+          },
+          {
+            "name": "Michael Olise",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 45,
+            "goals": 7,
+            "assists": 3,
+            "shots90": 4.6,
+            "sot90": 2.25,
+            "fouls90": 0.41,
+            "tackles90": 1.43,
+            "mins": 881
+          },
+          {
+            "name": "Jamal Musiala",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 7,
+            "goals": 1,
+            "assists": 1,
+            "mins": 168
+          },
+          {
+            "name": "Ismael Saibari",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 22,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 5.47,
+            "sot90": 2.24,
+            "fouls90": 1.24,
+            "tackles90": 1.24,
+            "mins": 362
+          },
+          {
+            "name": "Harry Kane",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 43,
+            "goals": 4,
+            "assists": 8,
+            "pens": true,
+            "shots90": 5.27,
+            "sot90": 1.35,
+            "fouls90": 0.49,
+            "tackles90": 0.61,
+            "mins": 735
           }
         ],
         "away": [
           {
             "name": "Karl Hein",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 1,
@@ -3789,22 +4049,9 @@
             "mins": 1170
           },
           {
-            "name": "Marco Friedl",
-            "pos": "DF",
-            "start": 0.9,
-            "shots": 7,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.55,
-            "sot90": 0.16,
-            "fouls90": 1.09,
-            "tackles90": 0.7,
-            "mins": 1154
-          },
-          {
             "name": "Amos Pieper",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 7,
             "goals": 0,
             "assists": 0,
@@ -3815,22 +4062,18 @@
             "mins": 1088
           },
           {
-            "name": "Olivier Deman",
+            "name": "Oskar Wójcik",
             "pos": "DF",
-            "start": 0.9,
-            "shots": 11,
+            "start": 0.85,
+            "shots": 3,
             "goals": 0,
-            "assists": 0,
-            "shots90": 1,
-            "sot90": 0.27,
-            "fouls90": 1,
-            "tackles90": 2.46,
-            "mins": 986
+            "assists": 1,
+            "mins": 124
           },
           {
             "name": "Arthur",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 3,
             "goals": 0,
             "assists": 0,
@@ -3841,9 +4084,22 @@
             "mins": 902
           },
           {
+            "name": "Mick Schmetgens",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.86,
+            "sot90": 0.21,
+            "fouls90": 0.86,
+            "tackles90": 2.99,
+            "mins": 421
+          },
+          {
             "name": "Ludovit Reis",
             "pos": "MF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 19,
             "goals": 2,
             "assists": 1,
@@ -3854,22 +4110,22 @@
             "mins": 1119
           },
           {
-            "name": "Youri Regeer",
+            "name": "Senne Lynen",
             "pos": "MF",
-            "start": 0.9,
-            "shots": 8,
+            "start": 0.85,
+            "shots": 1,
             "goals": 0,
             "assists": 0,
-            "shots90": 0.74,
-            "sot90": 0.28,
-            "fouls90": 1.02,
-            "tackles90": 2.68,
-            "mins": 975
+            "shots90": 0.41,
+            "sot90": 0.41,
+            "fouls90": 1.23,
+            "tackles90": 2.05,
+            "mins": 220
           },
           {
             "name": "Chuki",
             "pos": "MF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 21,
             "goals": 0,
             "assists": 3,
@@ -3882,7 +4138,7 @@
           {
             "name": "Niclas Füllkrug",
             "pos": "FW",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 48,
             "goals": 11,
             "assists": 1,
@@ -3896,7 +4152,7 @@
           {
             "name": "Marco Grüll",
             "pos": "FW",
-            "start": 0.82,
+            "start": 0.85,
             "shots": 23,
             "goals": 2,
             "assists": 6,
@@ -3909,7 +4165,7 @@
           {
             "name": "Eren Dinkci",
             "pos": "FW",
-            "start": 0.82,
+            "start": 0.85,
             "shots": 20,
             "goals": 4,
             "assists": 1,
@@ -3922,7 +4178,7 @@
           {
             "name": "Mitchell Weiser",
             "pos": "DF",
-            "start": 0.28,
+            "start": 0.15,
             "shots": 10,
             "goals": 1,
             "assists": 0,
@@ -3933,22 +4189,31 @@
             "mins": 237
           },
           {
-            "name": "Mick Schmetgens",
+            "name": "Marco Friedl",
             "pos": "DF",
-            "start": 0.28,
-            "shots": 4,
+            "start": 0.15,
+            "shots": 7,
             "goals": 1,
             "assists": 0,
-            "shots90": 0.86,
-            "sot90": 0.21,
-            "fouls90": 0.86,
-            "tackles90": 2.99,
-            "mins": 421
+            "shots90": 0.55,
+            "sot90": 0.16,
+            "fouls90": 1.09,
+            "tackles90": 0.7,
+            "mins": 1154
+          },
+          {
+            "name": "Dariusz Stalmach",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "mins": 122
           },
           {
             "name": "Justin Njinmah",
             "pos": "FW",
-            "start": 0.2,
+            "start": 0.15,
             "shots": 7,
             "goals": 2,
             "assists": 0,
@@ -3957,24 +4222,6 @@
             "fouls90": 0.5,
             "tackles90": 1.5,
             "mins": 180
-          },
-          {
-            "name": "Oskar Wójcik",
-            "pos": "DF",
-            "start": 0.05,
-            "shots": 3,
-            "goals": 0,
-            "assists": 1,
-            "mins": 124
-          },
-          {
-            "name": "Dariusz Stalmach",
-            "pos": "MF",
-            "start": 0.05,
-            "shots": 1,
-            "goals": 1,
-            "assists": 0,
-            "mins": 122
           }
         ]
       },
@@ -3990,7 +4237,12 @@
           "goals": 25,
           "assists": 14
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Bayern are 4th on 26 points (7-5-1, +19 after 13) and lost 1-3 to Hoffenheim last weekend; Bremen are 7th on 19 (25-20). Bayern are without the suspended Olise and Kimmich, and The Football Faithful also has Kane, Musiala, Neuer and Laimer out (Kane's absence isn't confirmed elsewhere); Bremen miss seven, including Weiser, Agu and Deman. Bayern have won the last four meetings without conceding, and Bremen haven't beaten them since 2008.",
+        "expect": "Pinnacle's 1.36 on Bayern is long for a home game against Bremen and already reflects the missing players. Bayern should still win, and Bremen, with Füllkrug's 11 goals, have a fair chance of scoring; if Kane is on the team sheet the price will shorten."
+      },
+      "preview": "Bayern are 4th on 26 points (7-5-1, +19 after 13) and lost 1-3 to Hoffenheim last weekend; Bremen are 7th on 19 (25-20). Bayern are without the suspended Olise and Kimmich, and The Football Faithful also has Kane, Musiala, Neuer and Laimer out (Kane's absence isn't confirmed elsewhere); Bremen miss seven, including Weiser, Agu and Deman. Bayern have won the last four meetings without conceding, and Bremen haven't beaten them since 2008.\nThe numbers: Pinnacle has Bayern 71%, draw 16%, Bremen 13% (1.357/6.03/7.53). The model's own view (the bar above) is 72%/16%/12%; anchored to the price, which is what the picks use, 71%/16%/13%. Expected goals 2.88 to 1.18; likeliest scores 2-1 (8%), 3-1 (8%), 2-0 (7%).\nGoals: over 2.5 77%, under 3.5 45%, both teams to score 65% (price 1.51). Corners: about 11.3 expected (Bayern 7.3, Bremen 4.0), over 11.5 44%. Cards: about 3.2 expected, over 2.5 60% (price 1.628).\nWhat to expect: Pinnacle's 1.36 on Bayern is long for a home game against Bremen and already reflects the missing players. Bayern should still win, and Bremen, with Füllkrug's 11 goals, have a fair chance of scoring; if Kane is on the team sheet the price will shorten.\nWhat to aim for: lean both teams to score 65% (price 1.51; worth backing from 1.55); lean most corners: Bayern 72% (no price yet, fair 1.38); likeliest single pick for accumulators Under 0.5 goals 7% (price 35.59; worth backing from 13.83); bet builder Bayern to win + Over 1.5 goals + Both teams to score 43% (fair 2.31).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "lec-int",
@@ -4002,9 +4254,9 @@
       },
       "away": {
         "name": "Inter Milano",
-        "short": "Inter Milano"
+        "short": "Inter"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Lecce 15th (13 pts, 4-1-10, 14-28) v Inter 2nd (34 pts, 10-4-1, 43-24). Lecce without Ilic, Gandelman and Pierotti; Inter without Calhanoglu, Zielinski and Carlos Augusto, Diouf a doubt, Thuram and Bastoni back in training. Rotowire's Serie A page still shows October, so lineups are Sports Mole's predicted XIs. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
       "odds": {
         "h": 9.16,
         "d": 6.25,
@@ -4172,14 +4424,64 @@
           "text": "1X2 8.7/5.85/1.31, O/U 2.5 1.41/2.95"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Inter 2nd (34 pts, 10-4-1, 43-24), Lecce 15th (13 pts, 4-1-10, 14-28) after 15.",
+          "src": "t-online match centre (17 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Ilic, Gandelman, Pierotti. Gaspar back from a ban.",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Calhanoglu, Zielinski, Carlos Augusto. Doubt: Diouf (went off against Torino). Thuram and Bastoni back in full training.",
+          "src": "Sports Mole preview (17 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "info",
+          "text": "Lecce have taken no points from their last five home games and have lost the last eight league meetings, failing to score in seven.",
+          "src": "Sports Mole preview (17 Dec)"
+        }
+      ],
       "lineups": {
-        "status": "pending",
+        "status": "predicted",
+        "source": "Sports Mole predicted XIs (17 Dec)",
         "home": {
-          "xi": []
+          "xi": [
+            "Wladimiro Falcone",
+            "Danilo Veiga",
+            "Kialonda Gaspar",
+            "Tiago Gabriel",
+            "Antonino Gallo",
+            "Lassana Coulibaly",
+            "Oumar Ngom",
+            "Youssef Maleh",
+            "Konan N’Dri",
+            "Willem Geubbels",
+            "Joel Monteiro"
+          ]
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Ivan Provedel",
+            "Manuel Akanji",
+            "John Stones",
+            "Benjamin Pavard",
+            "Djed Spence",
+            "Nicolò Barella",
+            "Petar Sucic",
+            "Henrikh Mkhitaryan",
+            "Federico Dimarco",
+            "Pio Esposito",
+            "Lautaro Martínez"
+          ]
         }
       },
       "sources": [
@@ -4194,6 +4496,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Sports Mole: Lecce v Inter preview",
+          "url": "https://sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html"
         }
       ],
       "form20": {
@@ -4242,7 +4548,7 @@
           {
             "name": "Wladimiro Falcone",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -4255,7 +4561,7 @@
           {
             "name": "Antonino Gallo",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 3,
             "goals": 0,
             "assists": 1,
@@ -4266,9 +4572,22 @@
             "mins": 1170
           },
           {
+            "name": "Kialonda Gaspar",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.8,
+            "sot90": 0.57,
+            "fouls90": 1.15,
+            "tackles90": 3.09,
+            "mins": 786
+          },
+          {
             "name": "Danilo Veiga",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 2,
             "goals": 0,
             "assists": 2,
@@ -4279,22 +4598,9 @@
             "mins": 1260
           },
           {
-            "name": "Jamil Siebert",
-            "pos": "DF",
-            "start": 0.78,
-            "shots": 8,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 0.67,
-            "sot90": 0.08,
-            "fouls90": 1.43,
-            "tackles90": 2.69,
-            "mins": 1070
-          },
-          {
             "name": "Tiago Gabriel",
             "pos": "DF",
-            "start": 0.78,
+            "start": 0.85,
             "shots": 13,
             "goals": 2,
             "assists": 1,
@@ -4307,7 +4613,7 @@
           {
             "name": "Lassana Coulibaly",
             "pos": "MF",
-            "start": 0.78,
+            "start": 0.85,
             "shots": 12,
             "goals": 2,
             "assists": 1,
@@ -4320,7 +4626,7 @@
           {
             "name": "Youssef Maleh",
             "pos": "MF",
-            "start": 0.78,
+            "start": 0.85,
             "shots": 15,
             "goals": 1,
             "assists": 0,
@@ -4333,7 +4639,7 @@
           {
             "name": "Oumar Ngom",
             "pos": "MF",
-            "start": 0.78,
+            "start": 0.85,
             "shots": 12,
             "goals": 0,
             "assists": 0,
@@ -4344,22 +4650,9 @@
             "mins": 1007
           },
           {
-            "name": "Kialonda Gaspar",
-            "pos": "DF",
-            "start": 0.65,
-            "shots": 7,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.8,
-            "sot90": 0.57,
-            "fouls90": 1.15,
-            "tackles90": 3.09,
-            "mins": 786
-          },
-          {
             "name": "Willem Geubbels",
             "pos": "FW",
-            "start": 0.65,
+            "start": 0.85,
             "shots": 16,
             "goals": 1,
             "assists": 0,
@@ -4372,7 +4665,7 @@
           {
             "name": "Konan N’Dri",
             "pos": "FW",
-            "start": 0.58,
+            "start": 0.85,
             "shots": 23,
             "goals": 1,
             "assists": 0,
@@ -4385,7 +4678,7 @@
           {
             "name": "Joel Monteiro",
             "pos": "FW",
-            "start": 0.52,
+            "start": 0.85,
             "shots": 12,
             "goals": 1,
             "assists": 0,
@@ -4396,48 +4689,22 @@
             "mins": 565
           },
           {
-            "name": "Amar Ahmed",
-            "pos": "FW",
-            "start": 0.45,
-            "shots": 15,
+            "name": "Jamil Siebert",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 8,
             "goals": 1,
-            "assists": 0,
-            "shots90": 2.17,
-            "sot90": 0.87,
-            "fouls90": 1.59,
-            "tackles90": 1.3,
-            "mins": 622
-          },
-          {
-            "name": "Santiago Pierotti",
-            "pos": "FW",
-            "start": 0.38,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.6,
-            "sot90": 0.4,
-            "fouls90": 2.19,
-            "tackles90": 2.38,
-            "mins": 453
-          },
-          {
-            "name": "Nikola Stulic",
-            "pos": "FW",
-            "start": 0.38,
-            "shots": 12,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 2.2,
-            "sot90": 0.92,
-            "fouls90": 2.2,
-            "tackles90": 0.55,
-            "mins": 490
+            "assists": 1,
+            "shots90": 0.67,
+            "sot90": 0.08,
+            "fouls90": 1.43,
+            "tackles90": 2.69,
+            "mins": 1070
           },
           {
             "name": "Ivan Ilic",
             "pos": "MF",
-            "start": 0.32,
+            "start": 0.15,
             "shots": 2,
             "goals": 0,
             "assists": 2,
@@ -4448,22 +4715,18 @@
             "mins": 256
           },
           {
-            "name": "Mohamed Kaba",
-            "pos": "FW",
-            "start": 0.25,
+            "name": "Medon Berisha",
+            "pos": "MF",
+            "start": 0.15,
             "shots": 5,
-            "goals": 0,
+            "goals": 1,
             "assists": 0,
-            "shots90": 1.55,
-            "sot90": 0.31,
-            "fouls90": 1.24,
-            "tackles90": 1.86,
-            "mins": 291
+            "mins": 98
           },
           {
             "name": "Olaf Gorter",
             "pos": "MF",
-            "start": 0.25,
+            "start": 0.15,
             "shots": 2,
             "goals": 1,
             "assists": 1,
@@ -4472,13 +4735,26 @@
             "fouls90": 1.85,
             "tackles90": 1.85,
             "mins": 195
+          },
+          {
+            "name": "Amar Ahmed",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 15,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.17,
+            "sot90": 0.87,
+            "fouls90": 1.59,
+            "tackles90": 1.3,
+            "mins": 622
           }
         ],
         "away": [
           {
-            "name": "Josep Martínez",
+            "name": "Ivan Provedel",
             "pos": "GK",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -4486,12 +4762,25 @@
             "sot90": 0,
             "fouls90": 0,
             "tackles90": 0,
-            "mins": 990
+            "mins": 360
+          },
+          {
+            "name": "John Stones",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.58,
+            "sot90": 0,
+            "fouls90": 0.58,
+            "tackles90": 1.45,
+            "mins": 310
           },
           {
             "name": "Federico Dimarco",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 25,
             "goals": 0,
             "assists": 3,
@@ -4504,7 +4793,7 @@
           {
             "name": "Manuel Akanji",
             "pos": "DF",
-            "start": 0.9,
+            "start": 0.85,
             "shots": 15,
             "goals": 0,
             "assists": 1,
@@ -4515,168 +4804,9 @@
             "mins": 1114
           },
           {
-            "name": "Alessandro Bastoni",
-            "pos": "DF",
-            "start": 0.9,
-            "shots": 4,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.4,
-            "sot90": 0.1,
-            "fouls90": 1.19,
-            "tackles90": 1.48,
-            "mins": 910
-          },
-          {
-            "name": "Nicolò Barella",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 28,
-            "goals": 2,
-            "assists": 3,
-            "shots90": 2.23,
-            "sot90": 0.64,
-            "fouls90": 1.43,
-            "tackles90": 1.59,
-            "mins": 1130
-          },
-          {
-            "name": "Marcus Thuram",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 47,
-            "goals": 9,
-            "assists": 3,
-            "shots90": 4.35,
-            "sot90": 1.67,
-            "fouls90": 1.67,
-            "tackles90": 1.02,
-            "mins": 972
-          },
-          {
-            "name": "Andy Diouf",
-            "pos": "MF",
-            "start": 0.82,
-            "shots": 13,
-            "goals": 0,
-            "assists": 5,
-            "shots90": 1.39,
-            "sot90": 0.64,
-            "fouls90": 0.85,
-            "tackles90": 1.6,
-            "mins": 843
-          },
-          {
-            "name": "Pio Esposito",
-            "pos": "FW",
-            "start": 0.82,
-            "shots": 30,
-            "goals": 8,
-            "assists": 1,
-            "shots90": 3.33,
-            "sot90": 1.77,
-            "fouls90": 1,
-            "tackles90": 0.55,
-            "mins": 812
-          },
-          {
-            "name": "Yann Bisseck",
-            "pos": "DF",
-            "start": 0.74,
-            "shots": 6,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.7,
-            "sot90": 0.35,
-            "fouls90": 0.35,
-            "tackles90": 1.76,
-            "mins": 766
-          },
-          {
-            "name": "Carlos Augusto",
-            "pos": "DF",
-            "start": 0.74,
-            "shots": 20,
-            "goals": 2,
-            "assists": 2,
-            "shots90": 2.08,
-            "sot90": 0.42,
-            "fouls90": 0.94,
-            "tackles90": 1.46,
-            "mins": 864
-          },
-          {
-            "name": "Petar Sucic",
-            "pos": "MF",
-            "start": 0.74,
-            "shots": 12,
-            "goals": 3,
-            "assists": 0,
-            "pens": true,
-            "shots90": 1.31,
-            "sot90": 0.66,
-            "fouls90": 0.98,
-            "tackles90": 2.4,
-            "mins": 824
-          },
-          {
-            "name": "Piotr Zielinski",
-            "pos": "MF",
-            "start": 0.67,
-            "shots": 16,
-            "goals": 2,
-            "assists": 2,
-            "pens": true,
-            "shots90": 2.03,
-            "sot90": 0.38,
-            "fouls90": 0.51,
-            "tackles90": 0.63,
-            "mins": 711
-          },
-          {
-            "name": "Hakan Çalhanoglu",
-            "pos": "MF",
-            "start": 0.59,
-            "shots": 10,
-            "goals": 3,
-            "assists": 0,
-            "pens": true,
-            "shots90": 1.74,
-            "sot90": 0.69,
-            "fouls90": 1.22,
-            "tackles90": 1.74,
-            "mins": 518
-          },
-          {
-            "name": "Lautaro Martínez",
-            "pos": "FW",
-            "start": 0.59,
-            "shots": 37,
-            "goals": 7,
-            "assists": 3,
-            "shots90": 5.58,
-            "sot90": 1.51,
-            "fouls90": 0.9,
-            "tackles90": 1.06,
-            "mins": 597
-          },
-          {
-            "name": "Ivan Provedel",
-            "pos": "GK",
-            "start": 0.36,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0,
-            "mins": 360
-          },
-          {
             "name": "Benjamin Pavard",
             "pos": "DF",
-            "start": 0.36,
+            "start": 0.85,
             "shots": 2,
             "goals": 0,
             "assists": 0,
@@ -4689,7 +4819,7 @@
           {
             "name": "Djed Spence",
             "pos": "DF",
-            "start": 0.36,
+            "start": 0.85,
             "shots": 3,
             "goals": 0,
             "assists": 1,
@@ -4702,7 +4832,7 @@
           {
             "name": "Henrikh Mkhitaryan",
             "pos": "MF",
-            "start": 0.36,
+            "start": 0.85,
             "shots": 14,
             "goals": 0,
             "assists": 1,
@@ -4711,6 +4841,152 @@
             "fouls90": 1.68,
             "tackles90": 1.68,
             "mins": 375
+          },
+          {
+            "name": "Nicolò Barella",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 28,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 2.23,
+            "sot90": 0.64,
+            "fouls90": 1.43,
+            "tackles90": 1.59,
+            "mins": 1130
+          },
+          {
+            "name": "Petar Sucic",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 12,
+            "goals": 3,
+            "assists": 0,
+            "pens": true,
+            "shots90": 1.31,
+            "sot90": 0.66,
+            "fouls90": 0.98,
+            "tackles90": 2.4,
+            "mins": 824
+          },
+          {
+            "name": "Lautaro Martínez",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 37,
+            "goals": 7,
+            "assists": 3,
+            "shots90": 5.58,
+            "sot90": 1.51,
+            "fouls90": 0.9,
+            "tackles90": 1.06,
+            "mins": 597
+          },
+          {
+            "name": "Pio Esposito",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 30,
+            "goals": 8,
+            "assists": 1,
+            "shots90": 3.33,
+            "sot90": 1.77,
+            "fouls90": 1,
+            "tackles90": 0.55,
+            "mins": 812
+          },
+          {
+            "name": "Alessandro Bastoni",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.4,
+            "sot90": 0.1,
+            "fouls90": 1.19,
+            "tackles90": 1.48,
+            "mins": 910
+          },
+          {
+            "name": "Yann Bisseck",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.7,
+            "sot90": 0.35,
+            "fouls90": 0.35,
+            "tackles90": 1.76,
+            "mins": 766
+          },
+          {
+            "name": "Carlos Augusto",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 20,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 2.08,
+            "sot90": 0.42,
+            "fouls90": 0.94,
+            "tackles90": 1.46,
+            "mins": 864
+          },
+          {
+            "name": "Hakan Çalhanoglu",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 10,
+            "goals": 3,
+            "assists": 0,
+            "pens": true,
+            "shots90": 1.74,
+            "sot90": 0.69,
+            "fouls90": 1.22,
+            "tackles90": 1.74,
+            "mins": 518
+          },
+          {
+            "name": "Piotr Zielinski",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 16,
+            "goals": 2,
+            "assists": 2,
+            "pens": true,
+            "shots90": 2.03,
+            "sot90": 0.38,
+            "fouls90": 0.51,
+            "tackles90": 0.63,
+            "mins": 711
+          },
+          {
+            "name": "Curtis Jones",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.39,
+            "sot90": 0.56,
+            "fouls90": 0.84,
+            "tackles90": 2.23,
+            "mins": 323
+          },
+          {
+            "name": "Andy Diouf",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 13,
+            "goals": 0,
+            "assists": 5,
+            "shots90": 1.39,
+            "sot90": 0.64,
+            "fouls90": 0.85,
+            "tackles90": 1.6,
+            "mins": 843
           }
         ]
       },
@@ -4726,7 +5002,12 @@
           "goals": 41,
           "assists": 26
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Lecce are 15th on 13 points (4-1-10, 14-28) and have taken nothing from their last five home games; Inter are 2nd on 34 (10-4-1, 43-24), five behind Lazio. Lecce miss Ilic, Gandelman and Pierotti; Inter are without Calhanoglu, Zielinski and Carlos Augusto, Diouf is a doubt, and Thuram and Bastoni are back in training. Lecce have lost the last eight league meetings and failed to score in seven of them.",
+        "expect": "Inter should win comfortably. Their recent defending (24 conceded in 15) is why the numbers give Lecce a real chance of a goal despite their 14 in 15."
+      },
+      "preview": "Lecce are 15th on 13 points (4-1-10, 14-28) and have taken nothing from their last five home games; Inter are 2nd on 34 (10-4-1, 43-24), five behind Lazio. Lecce miss Ilic, Gandelman and Pierotti; Inter are without Calhanoglu, Zielinski and Carlos Augusto, Diouf is a doubt, and Thuram and Bastoni are back in training. Lecce have lost the last eight league meetings and failed to score in seven of them.\nThe numbers: Pinnacle has Lecce 11%, draw 15%, Inter 74% (9.16/6.25/1.305). The model's own view (the bar above) is 11%/17%/72%; anchored to the price, which is what the picks use, 11%/16%/73%. Expected goals 0.98 to 2.61; likeliest scores 0-2 (9%), 1-2 (9%), 0-3 (8%).\nGoals: over 2.5 66% (price 1.406, fair 1.50), under 3.5 53%, both teams to score 56% (price 1.757). Corners: about 10.3 expected (Lecce 4.8, Inter 5.5), over 10.5 43%. Cards: about 3.1 expected, over 2.5 57% (price 1.628).\nWhat to expect: Inter should win comfortably. Their recent defending (24 conceded in 15) is why the numbers give Lecce a real chance of a goal despite their 14 in 15.\nWhat to aim for: lean both teams to score 56% (price 1.757; worth backing from 1.79); likeliest single pick for accumulators Inter to win 73% (price 1.305; worth backing from 1.38); long-shot bet builder Inter to win + Over 1.5 goals + Both teams to score 38% (fair 2.66).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     }
   ]
 }
