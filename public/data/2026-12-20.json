@@ -4,6 +4,76 @@
   "updateNote": "19 games: four Premier League, five LaLiga, six Serie A, three Bundesliga and two Belgian top games (Standard-Anderlecht, Union SG-Club Brugge). Lineups from Rotowire (Serie A) and Sports Mole (the rest). No value bet. Leans: Freiburg-Stuttgart: both teams to score (Lean, 64%, 1.57+); Union Berlin-Hoffenheim: both teams to score (Lean, 66%, 1.54+). Each pick shows the minimum price worth backing; Meridian often pays 5-10% less than Pinnacle, so keep stakes small.",
   "matches": [
     {
+      "id": "nec-ado",
+      "competition": "Eredivisie (Netherlands)",
+      "kickoff": "2026-12-20T11:15:00.000Z",
+      "home": {
+        "name": "NEC Nijmegen",
+        "short": "NEC"
+      },
+      "away": {
+        "name": "ADO Den Haag",
+        "short": "Den Haag"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Nijmegen, Den Haag: last 20 and 15 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.5,
+          "ga": 1.55,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.27,
+          "ga": 2.13,
+          "games": 15
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.56,
+          "ga": 1.63,
+          "corners": 7.62,
+          "fouls": 10.85,
+          "shots": 17.15,
+          "sot": 5.3
+        },
+        "away": {
+          "gf": 1.27,
+          "ga": 2.13,
+          "corners": 2.97,
+          "fouls": 13.13,
+          "shots": 12.73,
+          "sot": 4.07
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.9,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 1.73,
+          "redsPg": 0.13
+        }
+      }
+    },
+    {
       "id": "acf-bol",
       "competition": "Serie A (Italy)",
       "kickoff": "2026-12-20T11:30:00.000Z",
@@ -787,6 +857,148 @@
       "preview": "Fiorentina are 16th on 12 points (20-31 in 15), four above the drop zone only on goal difference; Bologna are 8th on 22 (19-17). Bologna are badly hit up front: Rotowire has Orsolini, Dovbyk, Ferguson and Holm out and Pobega suspended. Fiorentina miss Parisi and Pongracic.\nThe numbers: Pinnacle has Fiorentina 45%, draw 28%, Bologna 27% (2.18/3.47/3.53). The model's own view (the bar above) is 41%/27%/32%; anchored to the price, which is what the picks use, 43%/28%/29%. Expected goals 1.44 to 1.26; likeliest scores 1-1 (12%), 1-0 (10%), 2-1 (9%).\nGoals: over 2.5 51% (price 1.917, fair 1.98), under 3.5 68%, both teams to score 56% (price 1.74). Corners: about 10.1 expected (Fiorentina 5.4, Bologna 4.7), over 10.5 42%. Cards: about 4.6 expected, over 3.5 63% (price 1.458).\nWhat to expect: Pinnacle makes Fiorentina slight favourites despite the table because Bologna are missing so many forwards; the model is a little closer to Bologna (32%) but not enough for a pick. Expect a tight game around the 2.5 goals line, 1-1 or 1-0 the likeliest scores.\nWhat to aim for: likeliest single pick for accumulators Under 5.5 cards 69% (price 1.362; worth backing from 1.47); bet builder Over 2.5 goals + Both teams to score 43% (fair 2.35).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
+      "id": "hon-gyo",
+      "competition": "NB I (Hungary)",
+      "kickoff": "2026-12-20T12:00:00.000Z",
+      "home": {
+        "name": "Budapest Honved FC",
+        "short": "Honved"
+      },
+      "away": {
+        "name": "WKW ETO FC Gyor",
+        "short": "Gyor"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "h": 2.98,
+        "d": 3.53,
+        "a": 2.26,
+        "ou": {
+          "1.5": [
+            1.176,
+            4.59
+          ],
+          "2.5": [
+            1.609,
+            2.26
+          ],
+          "3.5": [
+            2.47,
+            1.518
+          ],
+          "4.5": [
+            4.23,
+            1.202
+          ]
+        },
+        "ah": [
+          {
+            "line": 0,
+            "home": 2.2,
+            "away": 1.662
+          },
+          {
+            "line": 0.5,
+            "home": 1.628,
+            "away": 2.26
+          }
+        ],
+        "ou1h": {
+          "1.5": [
+            2.37,
+            1.552
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-20 01:53 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "abe-cel",
+      "competition": "Premiership (Scotland)",
+      "kickoff": "2026-12-20T12:00:00.000Z",
+      "home": {
+        "name": "Aberdeen FC",
+        "short": "Aberdeen"
+      },
+      "away": {
+        "name": "Celtic Glasgow",
+        "short": "Celtic"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Aberdeen, Celtic: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.2,
+          "ga": 1.7,
+          "games": 20
+        },
+        "away": {
+          "gf": 2.5,
+          "ga": 1,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.22,
+          "ga": 1.61,
+          "corners": 4.59,
+          "fouls": 12.7,
+          "shots": 13,
+          "sot": 3.7
+        },
+        "away": {
+          "gf": 2.41,
+          "ga": 0.94,
+          "corners": 6.65,
+          "fouls": 12.15,
+          "shots": 19.35,
+          "sot": 7.45
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.1,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 2.2,
+          "redsPg": 0
+        }
+      }
+    },
+    {
       "id": "sta-and",
       "competition": "Pro League (Belgium)",
       "kickoff": "2026-12-20T12:30:00.000Z",
@@ -941,6 +1153,216 @@
         "expect": "Anderlecht are favourites (45%) on the better defence and form, and the model agrees. Expect an open Clasico with both teams to score slightly more likely than not (60%), 1-1 or a narrow Anderlecht win the likeliest outcomes."
       },
       "preview": "The Clasico: Standard are 6th on 21 points (25-22 in 14), Anderlecht 5th on 28 (19-12, the third-best defence). Standard lost 4-2 at Zulte last time out, Anderlecht beat Charleroi 3-0. Standard won February's meeting 2-0; no team news was found this morning.\nThe numbers: Pinnacle has Standard 29%, draw 26%, Anderlecht 45% (3.34/3.61/2.12). The model's own view (the bar above) is 33%/26%/41%; anchored to the price, which is what the picks use, 30%/26%/44%. Expected goals 1.39 to 1.58; likeliest scores 1-1 (11%), 1-2 (9%), 0-1 (8%).\nGoals: over 2.5 56% (price 1.684, fair 1.78), under 3.5 63%, both teams to score 60%. Corners: about 10.3 expected (Standard 5.3, Anderlecht 5.1), over 10.5 44%. Cards: about 3.9 expected, over 4.5 35%.\nWhat to expect: Anderlecht are favourites (45%) on the better defence and form, and the model agrees. Expect an open Clasico with both teams to score slightly more likely than not (60%), 1-1 or a narrow Anderlecht win the likeliest outcomes.\nWhat to aim for: likeliest single pick for accumulators Under 10.5 corners 57% (price 1.641; worth backing from 1.77); bet builder Over 2.5 goals + Both teams to score 48% (fair 2.07).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "dar-fur",
+      "competition": "2. Bundesliga (Germany)",
+      "kickoff": "2026-12-20T12:30:00.000Z",
+      "home": {
+        "name": "SV Darmstadt 98",
+        "short": "Darmstadt"
+      },
+      "away": {
+        "name": "Greuther Furth",
+        "short": "Greuther Furth"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Darmstadt, Greuther Furth: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.05,
+          "ga": 1.8,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.25,
+          "ga": 1.65,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 0.93,
+          "ga": 1.67,
+          "corners": 5.2,
+          "fouls": 10.7,
+          "shots": 12.85,
+          "sot": 3.25
+        },
+        "away": {
+          "gf": 1.07,
+          "ga": 1.73,
+          "corners": 7,
+          "fouls": 8.75,
+          "shots": 14.75,
+          "sot": 4.6
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.25,
+          "redsPg": 0.15
+        },
+        "away": {
+          "yellowsPg": 1.3,
+          "redsPg": 0.05
+        }
+      }
+    },
+    {
+      "id": "han-kai",
+      "competition": "2. Bundesliga (Germany)",
+      "kickoff": "2026-12-20T12:30:00.000Z",
+      "home": {
+        "name": "Hannover 96",
+        "short": "Hannover"
+      },
+      "away": {
+        "name": "1. FC Kaiserslautern",
+        "short": "Kaiserslautern"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Hannover, Kaiserslautern: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.45,
+          "ga": 1.75,
+          "games": 20
+        },
+        "away": {
+          "gf": 1,
+          "ga": 1.1,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.2,
+          "ga": 1.73,
+          "corners": 5.56,
+          "fouls": 10.8,
+          "shots": 14.8,
+          "sot": 4.95
+        },
+        "away": {
+          "gf": 1.13,
+          "ga": 1.07,
+          "corners": 4.29,
+          "fouls": 11.7,
+          "shots": 14.05,
+          "sot": 4.75
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 2.15,
+          "redsPg": 0.05
+        }
+      }
+    },
+    {
+      "id": "hei-bra",
+      "competition": "2. Bundesliga (Germany)",
+      "kickoff": "2026-12-20T12:30:00.000Z",
+      "home": {
+        "name": "1. FC Heidenheim",
+        "short": "Heidenheim"
+      },
+      "away": {
+        "name": "Eintracht Braunschweig",
+        "short": "Braunschweig"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Heidenheim, Braunschweig: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.75,
+          "ga": 1.9,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.4,
+          "ga": 1.4,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.73,
+          "ga": 2,
+          "corners": 6.09,
+          "fouls": 9.5,
+          "shots": 16.5,
+          "sot": 5.4
+        },
+        "away": {
+          "gf": 1.53,
+          "ga": 1.53,
+          "corners": 5.61,
+          "fouls": 11.35,
+          "shots": 13.55,
+          "sot": 4.9
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.5,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 2.15,
+          "redsPg": 0
+        }
+      }
     },
     {
       "id": "ray-mal",
@@ -1665,6 +2087,198 @@
         "expect": "Rayo should control it against a side that has lost five straight; the price (62%) and the model agree. A new coach can tighten Malaga for a game, so expect 2-1 or 2-0 rather than a rout."
       },
       "preview": "Rayo are 14th on 18 points (18-30 in 16) and have won four of eight at home; Malaga are bottom on 5 with no win, 40 goals conceded and five straight defeats (0-6 v Barcelona, 1-6 at Sevilla). Paco Lopez takes charge of Malaga for the first time. Rayo miss the suspended Pedro Diaz, Luiz Felipe and Batalla; Malaga miss Dotor, Lobete, Murillo, Ochoa, Rafita and the suspended Puga.\nThe numbers: Pinnacle has Rayo 62%, draw 21%, Malaga 17% (1.561/4.52/5.79). The model's own view (the bar above) is 60%/22%/18%; anchored to the price, which is what the picks use, 61%/22%/17%. Expected goals 2.05 to 1.05; likeliest scores 2-1 (10%), 1-1 (10%), 2-0 (9%).\nGoals: over 2.5 58% (price 1.636, fair 1.72), under 3.5 61%, both teams to score 57% (price 1.724). Corners: about 11.2 expected (Rayo 6.3, Malaga 4.9), over 11.5 43%. Cards: about 4.9 expected, over 3.5 68% (price 1.359).\nWhat to expect: Rayo should control it against a side that has lost five straight; the price (62%) and the model agree. A new coach can tighten Malaga for a game, so expect 2-1 or 2-0 rather than a rout.\nWhat to aim for: likeliest single pick for accumulators Under 5.5 cards 64% (price 1.465; worth backing from 1.59); bet builder Rayo to win + Over 1.5 goals 51% (fair 1.95).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "vad-lug",
+      "competition": "Super League (Switzerland)",
+      "kickoff": "2026-12-20T13:00:00.000Z",
+      "home": {
+        "name": "FC Vaduz",
+        "short": "Vaduz"
+      },
+      "away": {
+        "name": "FC Lugano",
+        "short": "Lugano"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Vaduz, Lugano: last 17 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.76,
+          "ga": 2.06,
+          "games": 17
+        },
+        "away": {
+          "gf": 2.5,
+          "ga": 1.2,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.76,
+          "ga": 2.06
+        },
+        "away": {
+          "gf": 2.53,
+          "ga": 1.18
+        }
+      }
+    },
+    {
+      "id": "cam-gro",
+      "competition": "Eredivisie (Netherlands)",
+      "kickoff": "2026-12-20T13:30:00.000Z",
+      "home": {
+        "name": "SC Cambuur",
+        "short": "Cambuur"
+      },
+      "away": {
+        "name": "FC Groningen",
+        "short": "Groningen"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Cambuur, Groningen: last 16 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 2,
+          "ga": 2.19,
+          "games": 16
+        },
+        "away": {
+          "gf": 2.25,
+          "ga": 2.3,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2,
+          "ga": 2.19,
+          "corners": 5.1,
+          "fouls": 12,
+          "shots": 13.56,
+          "sot": 5.13
+        },
+        "away": {
+          "gf": 2.38,
+          "ga": 2.38,
+          "corners": 3.75,
+          "fouls": 10.6,
+          "shots": 15.3,
+          "sot": 6.15
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.94,
+          "redsPg": 0.13
+        },
+        "away": {
+          "yellowsPg": 1.3,
+          "redsPg": 0.1
+        }
+      }
+    },
+    {
+      "id": "fey-twe",
+      "competition": "Eredivisie (Netherlands)",
+      "kickoff": "2026-12-20T13:30:00.000Z",
+      "home": {
+        "name": "Feyenoord Rotterdam",
+        "short": "Feyenoord"
+      },
+      "away": {
+        "name": "FC Twente Enschede",
+        "short": "Twente"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Feyenoord, Twente: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 2.6,
+          "ga": 1.55,
+          "games": 20
+        },
+        "away": {
+          "gf": 2.25,
+          "ga": 1.25,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2.75,
+          "ga": 1.75,
+          "corners": 5.85,
+          "fouls": 9.25,
+          "shots": 18.1,
+          "sot": 7.05
+        },
+        "away": {
+          "gf": 2.33,
+          "ga": 1.07,
+          "corners": 4.72,
+          "fouls": 10.4,
+          "shots": 20.05,
+          "sot": 7.25
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.1,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 1.1,
+          "redsPg": 0.05
+        }
+      }
     },
     {
       "id": "bri-ips",
@@ -5365,6 +5979,108 @@
       "preview": "Promoted sides meet: Venezia are 19th on 11 points with the fewest goals in Serie A (10 in 15); Monza are 14th on 16 (24-30). Venezia miss Franjic and Sverko; Monza miss Birindelli, Folorunsho and Ngonge.\nThe numbers: Pinnacle has Venezia 41%, draw 29%, Monza 30% (2.36/3.35/3.23). The model's own view (the bar above) is 39%/27%/34%; anchored to the price, which is what the picks use, 40%/28%/31%. Expected goals 1.43 to 1.32; likeliest scores 1-1 (12%), 1-0 (9%), 2-1 (9%).\nGoals: over 2.5 50% (price 1.943, fair 1.99), under 3.5 68%, both teams to score 57% (price 1.709). Corners: about 9.6 expected (Venezia 4.9, Monza 4.6), over 9.5 46%. Cards: about 4.1 expected, over 3.5 56% (price 1.621).\nWhat to expect: Close: Venezia slight favourites at home, Monza the better attack; the model leans a touch towards Monza (34%) but not enough for a pick. Expect 1-1 more than anything.\nWhat to aim for: likeliest single pick for accumulators Over 1.5 goals 72% (price 1.287; worth backing from 1.4); bet builder Over 2.5 goals + Both teams to score 44% (fair 2.29).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
+      "id": "din-haj",
+      "competition": "HNL (Croatia)",
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "home": {
+        "name": "GNK Dinamo Zagreb",
+        "short": "Dinamo Zagreb"
+      },
+      "away": {
+        "name": "HNK Hajduk Split",
+        "short": "Hajduk Split"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": []
+    },
+    {
+      "id": "kis-mtk",
+      "competition": "NB I (Hungary)",
+      "kickoff": "2026-12-20T14:15:00.000Z",
+      "home": {
+        "name": "Kisvarda FC",
+        "short": "Kisvarda"
+      },
+      "away": {
+        "name": "MTK Budapest",
+        "short": "MTK"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "h": 2.76,
+        "d": 3.48,
+        "a": 2.44,
+        "ou": {
+          "1.5": [
+            1.193,
+            4.34
+          ],
+          "2.5": [
+            1.671,
+            2.16
+          ],
+          "3.5": [
+            2.62,
+            1.458
+          ],
+          "4.5": [
+            4.64,
+            1.173
+          ]
+        },
+        "ah": [
+          {
+            "line": -0.5,
+            "home": 2.74,
+            "away": 1.442
+          },
+          {
+            "line": 0,
+            "home": 2.03,
+            "away": 1.787
+          },
+          {
+            "line": 0.5,
+            "home": 1.546,
+            "away": 2.42
+          }
+        ],
+        "ou1h": {
+          "1.5": [
+            2.48,
+            1.51
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-20 01:53 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
       "id": "fre-stu",
       "competition": "Bundesliga (Germany)",
       "kickoff": "2026-12-20T14:30:00.000Z",
@@ -6100,6 +6816,414 @@
         "expect": "Freiburg are favourites (47%), and both sides score freely, so the model makes both teams to score 64%, a Lean from 1.57. Expect an open game, 1-1 or 2-1 the likeliest scores."
       },
       "preview": "Freiburg are 4th on 27 points (28-14 in 13), unbeaten in 12 in all competitions, and only Bayern and Union have won at the Europa-Park in 2026; Stuttgart are 10th on 17 (21-23). Matanovic is a doubt for Freiburg; Stuttgart miss Chabot, Hendriks and Spalt. Stuttgart have won five of the last seven meetings.\nThe numbers: Pinnacle has Freiburg 47%, draw 26%, Stuttgart 26% (2.05/3.67/3.67). The model's own view (the bar above) is 51%/23%/26%; anchored to the price, which is what the picks use, 48%/25%/26%. Expected goals 1.96 to 1.35; likeliest scores 1-1 (10%), 2-1 (9%), 1-0 (7%).\nGoals: over 2.5 59% (price 1.621, fair 1.69), under 3.5 59%, both teams to score 64% (price 1.529). Corners: about 9.9 expected (Freiburg 5.4, Stuttgart 4.5), over 9.5 48%. Cards: about 4.4 expected, over 3.5 60% (price 1.552).\nWhat to expect: Freiburg are favourites (47%), and both sides score freely, so the model makes both teams to score 64%, a Lean from 1.57. Expect an open game, 1-1 or 2-1 the likeliest scores.\nWhat to aim for: lean both teams to score 64% (price 1.529; worth backing from 1.57); likeliest single pick for accumulators Both teams to score 64% (price 1.529; worth backing from 1.57); bet builder Freiburg or draw + Over 1.5 goals + Both teams to score 48% (fair 2.07).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "ran-hea",
+      "competition": "Premiership (Scotland)",
+      "kickoff": "2026-12-20T14:30:00.000Z",
+      "home": {
+        "name": "Glasgow Rangers",
+        "short": "Rangers"
+      },
+      "away": {
+        "name": "Heart of Midlothian FC",
+        "short": "Hearts"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Rangers, Hearts: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 2,
+          "ga": 1.05,
+          "games": 20
+        },
+        "away": {
+          "gf": 2.7,
+          "ga": 1.4,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.94,
+          "ga": 0.82,
+          "corners": 6.26,
+          "fouls": 13.2,
+          "shots": 19.85,
+          "sot": 6.7
+        },
+        "away": {
+          "gf": 2.88,
+          "ga": 1.41,
+          "corners": 4.13,
+          "fouls": 11.8,
+          "shots": 17.15,
+          "sot": 6.1
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.65,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 1.85,
+          "redsPg": 0.05
+        }
+      }
+    },
+    {
+      "id": "stv-kor",
+      "competition": "Pro League (Belgium)",
+      "kickoff": "2026-12-20T15:00:00.000Z",
+      "home": {
+        "name": "St. Truidense VV",
+        "short": "St Truiden"
+      },
+      "away": {
+        "name": "KV Kortrijk",
+        "short": "Kortrijk"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 1.392,
+        "d": 5.31,
+        "a": 6.78,
+        "ou": {
+          "1.5": [
+            1.133,
+            5.86
+          ],
+          "2.5": [
+            1.427,
+            2.82
+          ],
+          "3.5": [
+            2.1,
+            1.746
+          ],
+          "4.5": [
+            3.55,
+            1.293
+          ],
+          "5.5": [
+            6.59,
+            1.111
+          ]
+        },
+        "ah": [
+          {
+            "line": -2,
+            "home": 2.92,
+            "away": 1.413
+          },
+          {
+            "line": -1.5,
+            "home": 2.07,
+            "away": 1.787
+          },
+          {
+            "line": -1,
+            "home": 1.595,
+            "away": 2.4
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.591,
+            2.31
+          ],
+          "10.5": [
+            1.97,
+            1.819
+          ],
+          "11.5": [
+            2.52,
+            1.5
+          ]
+        },
+        "ou1h": {
+          "1.5": [
+            2.11,
+            1.704
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-20 01:53 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (St Truiden, Kortrijk: last 20 and 14 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 2,
+          "ga": 1.85,
+          "games": 20
+        },
+        "away": {
+          "gf": 0.5,
+          "ga": 1.93,
+          "games": 14
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2.07,
+          "ga": 2.07,
+          "corners": 6.35,
+          "fouls": 10.5,
+          "shots": 16,
+          "sot": 5.35
+        },
+        "away": {
+          "gf": 0.5,
+          "ga": 1.93,
+          "corners": 2.89,
+          "fouls": 13.71,
+          "shots": 11.5,
+          "sot": 3.36
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.85,
+          "redsPg": 0.2
+        },
+        "away": {
+          "yellowsPg": 2.21,
+          "redsPg": 0.36
+        }
+      }
+    },
+    {
+      "id": "oly-pan",
+      "competition": "Super League (Greece)",
+      "kickoff": "2026-12-20T15:00:00.000Z",
+      "home": {
+        "name": "Olympiacos Piraeus",
+        "short": "Olympiacos"
+      },
+      "away": {
+        "name": "Panaitolikos Agrinio",
+        "short": "Panetolikos"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": []
+    },
+    {
+      "id": "uta-ucl",
+      "competition": "Superliga (Romania)",
+      "kickoff": "2026-12-20T15:00:00.000Z",
+      "home": {
+        "name": "FC Uta Arad",
+        "short": "Uta Arad"
+      },
+      "away": {
+        "name": "FC Universitatea Cluj",
+        "short": "U Cluj"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "h": 2.61,
+        "d": 3.36,
+        "a": 2.65,
+        "ou": {
+          "1.5": [
+            1.267,
+            3.63
+          ],
+          "2.5": [
+            1.892,
+            1.909
+          ],
+          "3.5": [
+            3.15,
+            1.34
+          ],
+          "4.5": [
+            5.89,
+            1.121
+          ]
+        },
+        "btts": [
+          1.69,
+          2.08
+        ],
+        "ou1h": {
+          "0.5": [
+            1.349,
+            3.06
+          ],
+          "1.5": [
+            2.78,
+            1.413
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.2,
+            4.1
+          ],
+          "1.5": [
+            2.05,
+            1.69
+          ],
+          "2.5": [
+            4.6,
+            1.16
+          ]
+        },
+        "ah": [
+          {
+            "line": -0.5,
+            "home": 2.6,
+            "away": 1.492
+          },
+          {
+            "line": 0,
+            "home": 1.892,
+            "away": 1.925
+          },
+          {
+            "line": 0.5,
+            "home": 1.478,
+            "away": 2.64
+          }
+        ],
+        "corners": {
+          "8.5": [
+            1.483,
+            2.5
+          ],
+          "9.5": [
+            1.862,
+            1.9
+          ],
+          "10.5": [
+            2.29,
+            1.568
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-20 01:53 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 2.61,
+          "d": 3.25,
+          "a": 2.63,
+          "ou": {
+            "0.5": [
+              1.01,
+              11.5
+            ],
+            "1.5": [
+              1.25,
+              3.61
+            ],
+            "2.5": [
+              1.84,
+              1.88
+            ],
+            "3.5": [
+              3.22,
+              1.31
+            ],
+            "4.5": [
+              6.45,
+              1.08
+            ]
+          },
+          "btts": [
+            1.69,
+            2.08
+          ],
+          "ou1h": {
+            "0.5": [
+              1.37,
+              2.92
+            ],
+            "1.5": [
+              2.82,
+              1.38
+            ],
+            "2.5": [
+              7.8,
+              1.05
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.2,
+              4.1
+            ],
+            "1.5": [
+              2.05,
+              1.69
+            ],
+            "2.5": [
+              4.6,
+              1.16
+            ]
+          },
+          "text": "1X2 2.61/3.25/2.63, O/U 2.5 1.84/1.88"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
     },
     {
       "id": "cel-atl",
@@ -6857,6 +7981,250 @@
         "expect": "Atletico are favoured (46%) on their away record even with five forwards missing; the price already reflects the absences and the model agrees. Expect a tight game, 1-1 or 0-1 the likeliest scores."
       },
       "preview": "Celta are 16th on 14 points (14-19 in 16) with two home wins in eight; Atletico are 3rd on 35 and have 21 points from nine away games, the second-best away record. Atletico are without Julian Alvarez, Sorloth, Lookman, Baena and Hjulmand, with Grimaldo a doubt; Celta miss Aspas and the suspended Febas. Celta are unbeaten in their last three against Atletico.\nThe numbers: Pinnacle has Celta 26%, draw 28%, Atletico 46% (3.73/3.44/2.12). The model's own view (the bar above) is 26%/27%/46%; anchored to the price, which is what the picks use, 26%/28%/46%. Expected goals 1.09 to 1.52; likeliest scores 1-1 (12%), 0-1 (11%), 1-2 (9%).\nGoals: over 2.5 48% (price 2.04, fair 2.08), under 3.5 70%, both teams to score 53% (price 1.806). Corners: about 9.1 expected (Celta 4.4, Atletico 4.7), over 9.5 41%. Cards: about 4.2 expected, over 3.5 57% (price 1.571).\nWhat to expect: Atletico are favoured (46%) on their away record even with five forwards missing; the price already reflects the absences and the model agrees. Expect a tight game, 1-1 or 0-1 the likeliest scores.\nWhat to aim for: likeliest single pick for accumulators Over 1.5 goals 70% (price 1.322; worth backing from 1.44); bet builder Over 1.5 goals + Both teams to score 52% (fair 1.91).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "pao-ira",
+      "competition": "Super League (Greece)",
+      "kickoff": "2026-12-20T15:30:00.000Z",
+      "home": {
+        "name": "Panathinaikos Athens",
+        "short": "Panathinaikos"
+      },
+      "away": {
+        "name": "Iraklis Thessaloniki",
+        "short": "Iraklis"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Panathinaikos, Iraklis: last 20 and 14 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.75,
+          "ga": 0.65,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.21,
+          "ga": 1.71,
+          "games": 14
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2.29,
+          "ga": 0.43,
+          "corners": 5.82,
+          "fouls": 16.45,
+          "shots": 16.6,
+          "sot": 5.5
+        },
+        "away": {
+          "gf": 1.21,
+          "ga": 1.71,
+          "corners": 3.26,
+          "fouls": 15.86,
+          "shots": 9.71,
+          "sot": 2.86
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.15,
+          "redsPg": 0.15
+        },
+        "away": {
+          "yellowsPg": 2.57,
+          "redsPg": 0.14
+        }
+      }
+    },
+    {
+      "id": "ser-ybo",
+      "competition": "Super League (Switzerland)",
+      "kickoff": "2026-12-20T15:30:00.000Z",
+      "home": {
+        "name": "Servette Geneva",
+        "short": "Servette"
+      },
+      "away": {
+        "name": "BSC Young Boys",
+        "short": "Young Boys"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Servette, Young Boys: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.35,
+          "ga": 1.3,
+          "games": 20
+        },
+        "away": {
+          "gf": 3.25,
+          "ga": 1.7,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.18,
+          "ga": 1.35
+        },
+        "away": {
+          "gf": 3,
+          "ga": 1.65
+        }
+      }
+    },
+    {
+      "id": "thu-sio",
+      "competition": "Super League (Switzerland)",
+      "kickoff": "2026-12-20T15:30:00.000Z",
+      "home": {
+        "name": "FC Thun",
+        "short": "Thun"
+      },
+      "away": {
+        "name": "FC Sion",
+        "short": "Sion"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Thun, Sion: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.95,
+          "ga": 2.8,
+          "games": 20
+        },
+        "away": {
+          "gf": 2.15,
+          "ga": 1.4,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2.06,
+          "ga": 2.65
+        },
+        "away": {
+          "gf": 2.12,
+          "ga": 1.35
+        }
+      }
+    },
+    {
+      "id": "gae-aja",
+      "competition": "Eredivisie (Netherlands)",
+      "kickoff": "2026-12-20T15:45:00.000Z",
+      "home": {
+        "name": "Go Ahead Eagles",
+        "short": "Go Ahead Eagles"
+      },
+      "away": {
+        "name": "Ajax Amsterdam",
+        "short": "Ajax"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Go Ahead Eagles, Ajax: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.55,
+          "ga": 2.25,
+          "games": 20
+        },
+        "away": {
+          "gf": 2.35,
+          "ga": 1.05,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.69,
+          "ga": 2.31,
+          "corners": 7,
+          "fouls": 8.2,
+          "shots": 14.1,
+          "sot": 5.4
+        },
+        "away": {
+          "gf": 2.63,
+          "ga": 1.06,
+          "corners": 4.22,
+          "fouls": 9.35,
+          "shots": 18.7,
+          "sot": 6.7
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.25,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 1.95,
+          "redsPg": 0
+        }
+      }
     },
     {
       "id": "ars-man",
@@ -7935,6 +9303,101 @@
         "expect": "Hoffenheim are favourites (53%) against a Union side that has lost five straight; both defences leak, so the model makes both teams to score 66%, a Lean from 1.54. Expect 1-2 or 1-1."
       },
       "preview": "Union are 17th on 7 points with 11 goals in 13, have lost their last five league games and are winless in nine; Hoffenheim are 13th on 16 (20-24) and beat Bayern 3-1 last time out. Union miss Juranovic, Markgraf, N'Soki, Skov and the suspended Kohn; Hoffenheim miss the suspended Burger plus Bernardo, Gendrey, Hajdari and Kabak. Hoffenheim won both meetings last season.\nThe numbers: Pinnacle has Union Berlin 25%, draw 22%, Hoffenheim 53% (3.85/4.48/1.819). The model's own view (the bar above) is 26%/22%/52%; anchored to the price, which is what the picks use, 25%/22%/53%. Expected goals 1.41 to 2.05; likeliest scores 1-2 (9%), 1-1 (9%), 0-2 (7%).\nGoals: over 2.5 64% (price 1.465, fair 1.57), under 3.5 55%, both teams to score 66% (price 1.502). Corners: about 10.7 expected (Union Berlin 5.2, Hoffenheim 5.5), over 10.5 47%. Cards: about 4.4 expected, over 3.5 61% (price 1.52).\nWhat to expect: Hoffenheim are favourites (53%) against a Union side that has lost five straight; both defences leak, so the model makes both teams to score 66%, a Lean from 1.54. Expect 1-2 or 1-1.\nWhat to aim for: lean both teams to score 66% (price 1.502; worth backing from 1.54); likeliest single pick for accumulators Both teams to score 66% (price 1.502; worth backing from 1.54); bet builder Hoffenheim or draw + Over 1.5 goals + Both teams to score 50% (fair 2.01).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "ofi-kal",
+      "competition": "Super League (Greece)",
+      "kickoff": "2026-12-20T16:30:00.000Z",
+      "home": {
+        "name": "OFI Crete",
+        "short": "OFI"
+      },
+      "away": {
+        "name": "PAE PS Kalamata",
+        "short": "Kalamata"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (OFI Crete, Kalamata: last 20 and 14 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.4,
+          "ga": 1.3,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.57,
+          "ga": 1.71,
+          "games": 14
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.36,
+          "ga": 1.14,
+          "corners": 5.2,
+          "fouls": 12.75,
+          "shots": 11,
+          "sot": 3.5
+        },
+        "away": {
+          "gf": 1.57,
+          "ga": 1.71,
+          "corners": 3.84,
+          "fouls": 14.79,
+          "shots": 10.21,
+          "sot": 4.14
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.1,
+          "redsPg": 0.1
+        },
+        "away": {
+          "yellowsPg": 2.5,
+          "redsPg": 0.21
+        }
+      }
+    },
+    {
+      "id": "pus-zte",
+      "competition": "NB I (Hungary)",
+      "kickoff": "2026-12-20T16:30:00.000Z",
+      "home": {
+        "name": "Puskas Akademia FC Felcsut",
+        "short": "Puskas Akademia"
+      },
+      "away": {
+        "name": "Zalaegerszeg TE",
+        "short": "Zalaegerszeg"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": []
     },
     {
       "id": "gen-udi",
@@ -10271,6 +11734,372 @@
       "preview": "Top of the table: unbeaten Union SG lead on 38 points (12-2-0, 38-8 in 14) and have won six league games in a row; Club Brugge are 2nd on 34 (35-14). The last two meetings at Union's ground went 2-1 and 1-0 to Union, but Brugge won 5-0 in May. No team news was found this morning.\nThe numbers: Pinnacle has Union SG 43%, draw 25%, Club Brugge 31% (2.2/3.79/3.04). The model's own view (the bar above) is 44%/25%/32%; anchored to the price, which is what the picks use, 44%/25%/31%. Expected goals 1.73 to 1.44; likeliest scores 1-1 (10%), 2-1 (9%), 1-2 (8%).\nGoals: over 2.5 60% (price 1.546, fair 1.66), under 3.5 59%, both teams to score 65% (price 1.465). Corners: about 10.7 expected (Union SG 5.6, Club Brugge 5.1), over 10.5 47%. Cards: about 3.6 expected, over 4.5 30%.\nWhat to expect: Union SG are favourites (43%) at home; these are the league’s two best attacks, so both teams to score is 65% and over 2.5 goals 60%. Expect an open top-of-the-table game, 1-1 or 2-1.\nWhat to aim for: likeliest single pick for accumulators Both teams to score 65% (price 1.465; worth backing from 1.55); bet builder Over 2.5 goals + Both teams to score 52% (fair 1.91).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
+      "id": "ari-aek",
+      "competition": "Super League (Greece)",
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "home": {
+        "name": "Aris Thessaloniki",
+        "short": "Aris"
+      },
+      "away": {
+        "name": "AEK Athens",
+        "short": "AEK"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Aris, AEK: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.65,
+          "ga": 1.35,
+          "games": 20
+        },
+        "away": {
+          "gf": 2.25,
+          "ga": 0.55,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.36,
+          "ga": 1.57,
+          "corners": 4.61,
+          "fouls": 15.35,
+          "shots": 14.3,
+          "sot": 4.6
+        },
+        "away": {
+          "gf": 2.62,
+          "ga": 0.62,
+          "corners": 4,
+          "fouls": 16.15,
+          "shots": 16.3,
+          "sot": 5.7
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.15,
+          "redsPg": 0
+        },
+        "away": {
+          "yellowsPg": 2.2,
+          "redsPg": 0.05
+        }
+      }
+    },
+    {
+      "id": "din-rap",
+      "competition": "Superliga (Romania)",
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "home": {
+        "name": "FC Dinamo Bucuresti 1948",
+        "short": "Dinamo Bucuresti"
+      },
+      "away": {
+        "name": "Rapid Bucuresti 1923",
+        "short": "Rapid"
+      },
+      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "h": 1.98,
+        "d": 3.58,
+        "a": 3.63,
+        "ou": {
+          "1.5": [
+            1.304,
+            3.36
+          ],
+          "2.5": [
+            2,
+            1.813
+          ],
+          "3.5": [
+            3.46,
+            1.289
+          ]
+        },
+        "btts": [
+          1.81,
+          1.92
+        ],
+        "ou1h": {
+          "0.5": [
+            1.381,
+            2.91
+          ],
+          "1.5": [
+            2.95,
+            1.373
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.22,
+            3.85
+          ],
+          "1.5": [
+            2.15,
+            1.63
+          ],
+          "2.5": [
+            5,
+            1.14
+          ]
+        },
+        "ah": [
+          {
+            "line": -1,
+            "home": 2.93,
+            "away": 1.401
+          },
+          {
+            "line": -0.5,
+            "home": 1.98,
+            "away": 1.84
+          },
+          {
+            "line": 0,
+            "home": 1.46,
+            "away": 2.7
+          }
+        ],
+        "corners": {
+          "8.5": [
+            1.452,
+            2.59
+          ],
+          "9.5": [
+            1.781,
+            1.99
+          ],
+          "10.5": [
+            2.24,
+            1.591
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-20 01:53 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 2.01,
+          "d": 3.32,
+          "a": 3.69,
+          "ou": {
+            "0.5": [
+              1.02,
+              10.4
+            ],
+            "1.5": [
+              1.29,
+              3.35
+            ],
+            "2.5": [
+              1.94,
+              1.78
+            ],
+            "3.5": [
+              3.52,
+              1.26
+            ],
+            "4.5": [
+              7.25,
+              1.06
+            ]
+          },
+          "btts": [
+            1.81,
+            1.92
+          ],
+          "ou1h": {
+            "0.5": [
+              1.4,
+              2.79
+            ],
+            "1.5": [
+              2.98,
+              1.34
+            ],
+            "2.5": [
+              8.55,
+              1.03
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.22,
+              3.85
+            ],
+            "1.5": [
+              2.15,
+              1.63
+            ],
+            "2.5": [
+              5,
+              1.14
+            ]
+          },
+          "text": "1X2 2.01/3.32/3.69, O/U 2.5 1.94/1.78"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
+          "url": "https://oddspapi.io/"
+        }
+      ]
+    },
+    {
+      "id": "wes-gen",
+      "competition": "Pro League (Belgium)",
+      "kickoff": "2026-12-20T18:15:00.000Z",
+      "home": {
+        "name": "KVC Westerlo",
+        "short": "Westerlo"
+      },
+      "away": {
+        "name": "KAA Gent",
+        "short": "Gent"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 3.05,
+        "d": 3.56,
+        "a": 2.28,
+        "ou": {
+          "1.5": [
+            1.206,
+            4.43
+          ],
+          "2.5": [
+            1.689,
+            2.19
+          ],
+          "3.5": [
+            2.65,
+            1.476
+          ],
+          "4.5": [
+            4.72,
+            1.186
+          ]
+        },
+        "ah": [
+          {
+            "line": 0,
+            "home": 2.25,
+            "away": 1.671
+          },
+          {
+            "line": 0.5,
+            "home": 1.657,
+            "away": 2.27
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.74,
+            2.06
+          ],
+          "10.5": [
+            2.17,
+            1.666
+          ]
+        },
+        "ou1h": {
+          "1.5": [
+            2.44,
+            1.537
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-20 01:53 UTC"
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Westerlo, Gent: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.7,
+          "ga": 2.45,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.25,
+          "ga": 1.1,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.93,
+          "ga": 2.5,
+          "corners": 4.45,
+          "fouls": 11.4,
+          "shots": 14.05,
+          "sot": 4.65
+        },
+        "away": {
+          "gf": 1.64,
+          "ga": 0.86,
+          "corners": 5.1,
+          "fouls": 9.55,
+          "shots": 12.25,
+          "sot": 3.9
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.6,
+          "redsPg": 0.1
+        },
+        "away": {
+          "yellowsPg": 2,
+          "redsPg": 0.05
+        }
+      }
+    },
+    {
       "id": "sch-bmg",
       "competition": "Bundesliga (Germany)",
       "kickoff": "2026-12-20T18:30:00.000Z",
@@ -10572,6 +12401,76 @@
         "expect": "Schalke are favourites (44%) because Gladbach concede so many; the model sees about three goals, though Schalke’s goalless home record argues for fewer. Schalke +0.5 (67%) is the likeliest single pick."
       },
       "preview": "A relegation six-pointer: Schalke are 16th on 10 points with the fewest goals in the Bundesliga (9 in 13) and none at home this season, though they have three clean sheets in six home games; Gladbach are bottom on 6 with the most conceded (34) and are winless in eight. Schalke miss Ebimbe, Lasme and Wober; Gladbach miss Hashioka, Ullrich and Leopold, with Sander ill.\nThe numbers: Pinnacle has Schalke 44%, draw 25%, Gladbach 31% (2.2/3.91/3.11). The model's own view (the bar above) is 44%/25%/31%; anchored to the price, which is what the picks use, 44%/25%/31%. Expected goals 1.68 to 1.37; likeliest scores 1-1 (11%), 2-1 (9%), 1-0 (8%).\nGoals: over 2.5 58% (price 1.625, fair 1.72), under 3.5 61%, both teams to score 62% (price 1.552). Corners: about 9.9 expected (Schalke 5.4, Gladbach 4.4), over 9.5 49%. Cards: about 4.5 expected, over 3.5 62% (price 1.526).\nWhat to expect: Schalke are favourites (44%) because Gladbach concede so many; the model sees about three goals, though Schalke’s goalless home record argues for fewer. Schalke +0.5 (67%) is the likeliest single pick.\nWhat to aim for: likeliest single pick for accumulators Schalke +0.5 (Asian handicap) 67% (price 1.404; worth backing from 1.51); bet builder Over 2.5 goals + Both teams to score 50% (fair 2.01).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "psv-zwo",
+      "competition": "Eredivisie (Netherlands)",
+      "kickoff": "2026-12-20T19:00:00.000Z",
+      "home": {
+        "name": "PSV Eindhoven",
+        "short": "PSV"
+      },
+      "away": {
+        "name": "PEC Zwolle",
+        "short": "Zwolle"
+      },
+      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (PSV Eindhoven, Zwolle: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 3.55,
+          "ga": 1.15,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.05,
+          "ga": 1.95,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 3.38,
+          "ga": 1.13,
+          "corners": 7.15,
+          "fouls": 10.6,
+          "shots": 18,
+          "sot": 7.1
+        },
+        "away": {
+          "gf": 1.06,
+          "ga": 1.75,
+          "corners": 4.65,
+          "fouls": 10.55,
+          "shots": 12,
+          "sot": 4
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.65,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 1.3,
+          "redsPg": 0.05
+        }
+      }
     },
     {
       "id": "ata-nap",
