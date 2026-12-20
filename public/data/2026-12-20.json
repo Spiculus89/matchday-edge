@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T09:04:16.942Z",
-  "updateNote": "19 games: four Premier League, five LaLiga, six Serie A, three Bundesliga and two Belgian top games (Standard-Anderlecht, Union SG-Club Brugge). Lineups from Rotowire (Serie A) and Sports Mole (the rest). No value bet. Leans: Freiburg-Stuttgart: both teams to score (Lean, 64%, 1.57+); Union Berlin-Hoffenheim: both teams to score (Lean, 66%, 1.54+). Each pick shows the minimum price worth backing; Meridian often pays 5-10% less than Pinnacle, so keep stakes small.",
+  "updated": "2026-12-20T10:59:12.599Z",
+  "updateNote": "44 games, the user’s Flashscore favourites: four Premier League, five LaLiga, six Serie A, three Bundesliga, five Eredivisie, three 2. Bundesliga, three Swiss Super League, four Greek Super League, four Belgian Pro League, three NB I, two Scottish Premiership, two Romanian Superliga and the Zagreb derby. The four Greek games, Servette-Young Boys and Puskas-ZTE are waiting for prices. Value bet: Cambuur-Groningen: Over 3.5 goals (51%, 1.98+, only just above the price). Leans: Freiburg-Stuttgart, Union Berlin-Hoffenheim, Heidenheim-Braunschweig, Vaduz-Lugano, Cambuur-Groningen, Feyenoord-Twente, Rangers-Hearts, Thun-Sion and Go Ahead Eagles-Ajax: both teams to score; most corners: NEC, St Truiden and PSV; Dinamo Bucuresti draw no bet. Each pick shows the minimum price worth backing; Meridian often pays 5-10% less than Pinnacle, so keep stakes small.",
   "matches": [
     {
       "id": "nec-ado",
@@ -15,8 +15,15 @@
         "name": "ADO Den Haag",
         "short": "Den Haag"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "NEC (9th, 20 pts) host ADO Den Haag (17th, 10). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: NEC 9th (20 pts, 25-26 in 16), ADO 17th (10 pts, 19-32 in 15).",
+          "src": "ESPN Eredivisie table (20 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -30,6 +37,10 @@
         {
           "title": "football-data.co.uk results and match stats (Nijmegen, Den Haag: last 20 and 15 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Eredivisie table (20 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/ned.1"
         }
       ],
       "form20": {
@@ -144,7 +155,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "NEC are 9th on 20 points (25-26 in 16); ADO Den Haag are 17th on 10 with two wins in 15 and 32 goals conceded. No team news was found this morning.",
+        "expect": "NEC are 63% favourites against a side with two wins all season, and the model agrees; both sides concede, so goals are likely (over 2.5 67%), with 2-1 the likeliest score. Ignore the accumulator line below: it comes from a lopsided price on 0-0, not a real chance."
+      },
+      "preview": "NEC are 9th on 20 points (25-26 in 16); ADO Den Haag are 17th on 10 with two wins in 15 and 32 goals conceded. No team news was found this morning.\nThe numbers: Pinnacle has NEC 63%, draw 20%, Den Haag 17% (1.537/4.85/5.6). The model's own view (the bar above) is 62%/20%/18%; anchored to the price, which is what the picks use, 63%/20%/18%. Expected goals 2.36 to 1.24; likeliest scores 2-1 (9%), 1-1 (8%), 2-0 (8%).\nGoals: over 2.5 67% (price 1.381, fair 1.48), under 3.5 51%, both teams to score 66% (price 1.492). Corners: about 10.7 expected (NEC 6.8, Den Haag 3.9), over 10.5 47%. Cards: about 3.9 expected, over 4.5 35%.\nWhat to expect: NEC are 63% favourites against a side with two wins all season, and the model agrees; both sides concede, so goals are likely (over 2.5 67%), with 2-1 the likeliest score. Ignore the accumulator line below: it comes from a lopsided price on 0-0, not a real chance.\nWhat to aim for: lean most corners: NEC 70% (no price yet, fair 1.43); likeliest single pick for accumulators Under 0.5 goals 9% (price 25.09; worth backing from 11.31); bet builder NEC to win + Over 2.5 goals 48% (fair 2.08).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "acf-bol",
@@ -941,7 +957,7 @@
         "name": "WKW ETO FC Gyor",
         "short": "Gyor"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Honved (9th, 17 pts) host Gyor (3rd, 31). No team news found; lineups pending. Form is season goals per game from the league table (football-data.co.uk has no files for this league). Added from the user's Flashscore favourites.",
       "odds": {
         "h": 2.98,
         "d": 3.53,
@@ -984,7 +1000,14 @@
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Honved 9th (17 pts, 19-28 in 17), Gyor 3rd (31 pts, 31-20, two defeats all season).",
+          "src": "Futbol24 NB I table (20 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -998,8 +1021,29 @@
         {
           "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "Futbol24 NB I table (20 Dec)",
+          "url": "https://www.futbol24.com/national/hungary/nb-i/table"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.12,
+          "ga": 1.65,
+          "games": 17
+        },
+        "away": {
+          "gf": 1.82,
+          "ga": 1.18,
+          "games": 17
+        }
+      },
+      "previewNotes": {
+        "stakes": "Honved are 9th on 17 points (19-28 in 17); Gyor are 3rd on 31 (31-20) and have lost only twice all season. No team news was found; form here is season goals per game from the table.",
+        "expect": "Gyor are favourites (42%) and the model rates them a little higher (45%), not enough for a pick. Expect a close game, 1-1 or a one-goal Gyor win."
+      },
+      "preview": "Honved are 9th on 17 points (19-28 in 17); Gyor are 3rd on 31 (31-20) and have lost only twice all season. No team news was found; form here is season goals per game from the table.\nThe numbers: Pinnacle has Honved 32%, draw 27%, Gyor 42% (2.98/3.53/2.26). The model's own view (the bar above) is 30%/25%/45%; anchored to the price, which is what the picks use, 31%/26%/43%. Expected goals 1.32 to 1.68; likeliest scores 1-1 (11%), 1-2 (9%), 0-1 (8%).\nGoals: over 2.5 57% (price 1.609, fair 1.74), under 3.5 61%, both teams to score 60%. Corners: about 9.5 expected (Honved 4.8, Gyor 4.7), over 9.5 45%. Cards: about 4.1 expected, over 4.5 39%.\nWhat to expect: Gyor are favourites (42%) and the model rates them a little higher (45%), not enough for a pick. Expect a close game, 1-1 or a one-goal Gyor win.\nWhat to aim for: likeliest single pick for accumulators Gyor 0 (Asian handicap) 44% (price 1.662; worth backing from 1.73); bet builder Over 2.5 goals + Both teams to score 49% (fair 2.05).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "abe-cel",
@@ -1013,8 +1057,33 @@
         "name": "Celtic Glasgow",
         "short": "Celtic"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Aberdeen (9th, 18 pts) host Celtic (2nd, 40). Team news from Sports Mole (19 Dec). Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table before the weekend: Aberdeen 9th (18 pts, 22-29 in 18), Celtic 2nd (40 pts, 41-16 in 17).",
+          "src": "ESPN Scottish Premiership table (18 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Ronan, Tobers. Doubts: Lyons, Mayo, Gyamfi, Knoesters.",
+          "src": "Sports Mole: Aberdeen v Celtic preview"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Johnston, Osmand, Baur.",
+          "src": "Sports Mole: Aberdeen v Celtic preview"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Aberdeen haven't beaten Celtic at home in their last 19 league meetings; Celtic have won the last four.",
+          "src": "Sports Mole: Aberdeen v Celtic preview"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -1028,6 +1097,14 @@
         {
           "title": "football-data.co.uk results and match stats (Aberdeen, Celtic: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Scottish Premiership table (18 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/sco.1"
+        },
+        {
+          "title": "Sports Mole: Aberdeen v Celtic preview",
+          "url": "https://www.sportsmole.co.uk/football/aberdeen/preview/aberdeen-vs-celtic-prediction-team-news-lineups_611443.html"
         }
       ],
       "form20": {
@@ -1151,7 +1228,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Aberdeen are 9th on 18 points (22-29 in 18) and have lost three of their last five; Celtic are 2nd on 40 (41-16), two behind Rangers, and lost 3-1 at Hearts in their last five. Aberdeen haven't beaten Celtic at home in 19 league meetings, and Celtic have won the last four. Aberdeen miss Ronan and Tobers with four doubts; Celtic miss Johnston.",
+        "expect": "Celtic are 67% favourites and the model agrees; Aberdeen’s home record against them points the same way, with 1-2 or 0-2 the likeliest scores."
+      },
+      "preview": "Aberdeen are 9th on 18 points (22-29 in 18) and have lost three of their last five; Celtic are 2nd on 40 (41-16), two behind Rangers, and lost 3-1 at Hearts in their last five. Aberdeen haven't beaten Celtic at home in 19 league meetings, and Celtic have won the last four. Aberdeen miss Ronan and Tobers with four doubts; Celtic miss Johnston.\nThe numbers: Pinnacle has Aberdeen 14%, draw 18%, Celtic 67% (6.68/5.32/1.432). The model's own view (the bar above) is 14%/19%/67%; anchored to the price, which is what the picks use, 14%/18%/67%. Expected goals 1.02 to 2.41; likeliest scores 1-2 (10%), 0-2 (9%), 1-1 (8%).\nGoals: over 2.5 65% (price 1.444, fair 1.55), under 3.5 54%, both teams to score 59% (price 1.649). Corners: about 12.1 expected (Aberdeen 5.3, Celtic 6.8), over 11.5 50%. Cards: about 4.2 expected, over 4.5 40%.\nWhat to expect: Celtic are 67% favourites and the model agrees; Aberdeen’s home record against them points the same way, with 1-2 or 0-2 the likeliest scores.\nWhat to aim for: likeliest single pick for accumulators Celtic to win 67% (price 1.432; worth backing from 1.5); bet builder Celtic to win + Over 2.5 goals 51% (fair 1.97).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "sta-and",
@@ -1321,8 +1403,15 @@
         "name": "Greuther Furth",
         "short": "Greuther Furth"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Darmstadt (15th, 16 pts) host Greuther Furth (17th, 13). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Darmstadt 15th (16 pts, 14-25 in 15), Furth 17th (13 pts, 16-26).",
+          "src": "ESPN 2. Bundesliga table (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -1336,6 +1425,10 @@
         {
           "title": "football-data.co.uk results and match stats (Darmstadt, Greuther Furth: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN 2. Bundesliga table (19 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/ger.2"
         }
       ],
       "form20": {
@@ -1445,7 +1538,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "A 2. Bundesliga relegation game: Darmstadt are 15th on 16 points with 14 goals in 15; Greuther Furth are 17th on 13 (16-26). No team news was found this morning.",
+        "expect": "Close: Darmstadt are slight favourites at home (43%) and the model is nearly level with the price. Two weak attacks point to a tight game, 1-1 or 1-0."
+      },
+      "preview": "A 2. Bundesliga relegation game: Darmstadt are 15th on 16 points with 14 goals in 15; Greuther Furth are 17th on 13 (16-26). No team news was found this morning.\nThe numbers: Pinnacle has Darmstadt 43%, draw 27%, Greuther Furth 30% (2.27/3.57/3.29). The model's own view (the bar above) is 41%/27%/32%; anchored to the price, which is what the picks use, 42%/27%/30%. Expected goals 1.48 to 1.27; likeliest scores 1-1 (12%), 1-0 (9%), 2-1 (9%).\nGoals: over 2.5 51% (price 1.909, fair 1.95), under 3.5 67%, both teams to score 57% (price 1.704). Corners: about 11.0 expected (Darmstadt 5.4, Greuther Furth 5.7), over 11.5 42%. Cards: about 4.0 expected, over 4.5 37%.\nWhat to expect: Close: Darmstadt are slight favourites at home (43%) and the model is nearly level with the price. Two weak attacks point to a tight game, 1-1 or 1-0.\nWhat to aim for: likeliest single pick for accumulators Under 3.5 goals 67% (price 1.384; worth backing from 1.5); bet builder Over 2.5 goals + Both teams to score 44% (fair 2.29).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "han-kai",
@@ -1459,8 +1557,15 @@
         "name": "1. FC Kaiserslautern",
         "short": "Kaiserslautern"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Hannover (11th, 19 pts) host Kaiserslautern (5th, 26). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Hannover 11th (19 pts, 18-26 in 15), Kaiserslautern 5th (26 pts, 17-16).",
+          "src": "ESPN 2. Bundesliga table (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -1474,6 +1579,10 @@
         {
           "title": "football-data.co.uk results and match stats (Hannover, Kaiserslautern: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN 2. Bundesliga table (19 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/ger.2"
         }
       ],
       "form20": {
@@ -1588,7 +1697,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Hannover are 11th on 19 points (18-26 in 15); Kaiserslautern are 5th on 26 with a tight 17-16 goal record, four points off the top three. No team news was found this morning.",
+        "expect": "Hannover are favourites (44%) despite the table, and the model agrees with the price; expect around three goals, 1-1 or 2-1 the likeliest scores."
+      },
+      "preview": "Hannover are 11th on 19 points (18-26 in 15); Kaiserslautern are 5th on 26 with a tight 17-16 goal record, four points off the top three. No team news was found this morning.\nThe numbers: Pinnacle has Hannover 44%, draw 25%, Kaiserslautern 31% (2.2/3.94/3.17). The model's own view (the bar above) is 43%/25%/32%; anchored to the price, which is what the picks use, 44%/25%/31%. Expected goals 1.64 to 1.39; likeliest scores 1-1 (11%), 2-1 (9%), 1-0 (8%).\nGoals: over 2.5 60% (price 1.561, fair 1.67), under 3.5 59%, both teams to score 64% (price 1.515). Corners: about 11.1 expected (Hannover 6.1, Kaiserslautern 5.0), over 11.5 42%. Cards: about 4.4 expected, over 4.5 43%.\nWhat to expect: Hannover are favourites (44%) despite the table, and the model agrees with the price; expect around three goals, 1-1 or 2-1 the likeliest scores.\nWhat to aim for: likeliest single pick for accumulators Under 4.5 goals 74% (price 1.256; worth backing from 1.36); bet builder Over 2.5 goals + Both teams to score 49% (fair 2.02).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "hei-bra",
@@ -1602,8 +1716,15 @@
         "name": "Eintracht Braunschweig",
         "short": "Braunschweig"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Heidenheim (10th, 19 pts) host Braunschweig (12th, 18). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Heidenheim 10th (19 pts, 26-30 in 15), Braunschweig 12th (18 pts, 23-23).",
+          "src": "ESPN 2. Bundesliga table (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -1617,6 +1738,10 @@
         {
           "title": "football-data.co.uk results and match stats (Heidenheim, Braunschweig: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN 2. Bundesliga table (19 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/ger.2"
         }
       ],
       "form20": {
@@ -1731,7 +1856,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Mid-table in the 2. Bundesliga: Heidenheim are 10th on 19 points (26-30 in 15), Braunschweig 12th on 18 (23-23). No team news was found this morning.",
+        "expect": "Heidenheim are favourites (51%); both sides concede plenty, so the model makes both teams to score 67%, a Lean from 1.52. Expect 2-1 or 1-1."
+      },
+      "preview": "Mid-table in the 2. Bundesliga: Heidenheim are 10th on 19 points (26-30 in 15), Braunschweig 12th on 18 (23-23). No team news was found this morning.\nThe numbers: Pinnacle has Heidenheim 51%, draw 24%, Braunschweig 25% (1.909/4.08/3.89). The model's own view (the bar above) is 49%/23%/28%; anchored to the price, which is what the picks use, 50%/24%/26%. Expected goals 1.95 to 1.45; likeliest scores 1-1 (9%), 2-1 (9%), 1-2 (7%).\nGoals: over 2.5 63% (price 1.502, fair 1.59), under 3.5 56%, both teams to score 67% (price 1.478). Corners: about 11.6 expected (Heidenheim 6.2, Braunschweig 5.4), over 11.5 46%. Cards: about 4.0 expected, over 4.5 37%.\nWhat to expect: Heidenheim are favourites (51%); both sides concede plenty, so the model makes both teams to score 67%, a Lean from 1.52. Expect 2-1 or 1-1.\nWhat to aim for: lean both teams to score 67% (price 1.478; worth backing from 1.52); likeliest single pick for accumulators Both teams to score 67% (price 1.478; worth backing from 1.52).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "ray-mal",
@@ -2469,8 +2599,15 @@
         "name": "FC Lugano",
         "short": "Lugano"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Vaduz (11th, 15 pts) host leaders Lugano (1st, 42). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Vaduz 11th (15 pts, 30-35 in 17), Lugano 1st (42 pts, 13-3-1, 43-20).",
+          "src": "Futbol24 Swiss Super League table (20 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -2484,6 +2621,10 @@
         {
           "title": "football-data.co.uk results and match stats (Vaduz, Lugano: last 17 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Futbol24 Swiss Super League table (20 Dec)",
+          "url": "https://www.futbol24.com/national/Switzerland/Super-League/2026-2027/table"
         }
       ],
       "form20": {
@@ -2577,7 +2718,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Vaduz are 11th of 12 on 15 points (30-35 in 17); Lugano lead on 42 with one defeat all season (43-20). No team news was found this morning.",
+        "expect": "Lugano are favourites (51%) and the model rates them a bit higher (54%), not enough for a result pick. Vaduz score at home, so both teams to score is 72%, a Lean from 1.40; 1-2 is the likeliest score."
+      },
+      "preview": "Vaduz are 11th of 12 on 15 points (30-35 in 17); Lugano lead on 42 with one defeat all season (43-20). No team news was found this morning.\nThe numbers: Pinnacle has Vaduz 27%, draw 22%, Lugano 51% (3.6/4.42/1.892). The model's own view (the bar above) is 25%/20%/54%; anchored to the price, which is what the picks use, 26%/21%/52%. Expected goals 1.58 to 2.35; likeliest scores 1-2 (9%), 1-1 (7%), 2-2 (7%).\nGoals: over 2.5 70% (price 1.333, fair 1.43), under 3.5 47%, both teams to score 72% (price 1.366). Corners: about 10.6 expected (Vaduz 5.2, Lugano 5.3), over 10.5 46%. Cards: about 4.0 expected, over 4.5 38%.\nWhat to expect: Lugano are favourites (51%) and the model rates them a bit higher (54%), not enough for a result pick. Vaduz score at home, so both teams to score is 72%, a Lean from 1.40; 1-2 is the likeliest score.\nWhat to aim for: lean both teams to score 72% (price 1.366; worth backing from 1.4); likeliest single pick for accumulators Both teams to score 72% (price 1.366; worth backing from 1.4); bet builder Lugano or draw + Over 2.5 goals + Both teams to score 47% (fair 2.15).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "cam-gro",
@@ -2591,8 +2737,15 @@
         "name": "FC Groningen",
         "short": "Groningen"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Cambuur (12th, 19 pts) host Groningen (8th, 20). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Cambuur 12th (19 pts, 32-35 in 16), Groningen 8th (20 pts, 38-38).",
+          "src": "ESPN Eredivisie table (20 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -2606,6 +2759,10 @@
         {
           "title": "football-data.co.uk results and match stats (Cambuur, Groningen: last 16 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Eredivisie table (20 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/ned.1"
         }
       ],
       "form20": {
@@ -2724,7 +2881,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Cambuur are 12th on 19 points (32-35 in 16), a point behind 8th-placed Groningen (20, 38-38). Groningen's games are wild: they beat Feyenoord 6-5 last week. No team news was found this morning.",
+        "expect": "Two open sides with about 2.1 expected goals each: the model makes over 3.5 goals 51% against a 1.99 price, the day’s value bet, though only just (back from 1.98), and both teams to score 74%, a Lean from 1.36. Expect goals at both ends with the result close to even."
+      },
+      "preview": "Cambuur are 12th on 19 points (32-35 in 16), a point behind 8th-placed Groningen (20, 38-38). Groningen's games are wild: they beat Feyenoord 6-5 last week. No team news was found this morning.\nThe numbers: Pinnacle has Cambuur 36%, draw 24%, Groningen 39% (2.69/3.96/2.46). The model's own view (the bar above) is 40%/21%/39%; anchored to the price, which is what the picks use, 37%/23%/39%. Expected goals 2.07 to 2.07; likeliest scores 2-2 (7%), 2-1 (7%), 1-2 (7%).\nGoals: over 2.5 69% (price 1.393, fair 1.46), under 3.5 49%, both teams to score 74% (price 1.359). Corners: about 10.4 expected (Cambuur 5.6, Groningen 4.7), over 10.5 44%. Cards: about 3.9 expected, over 4.5 35%.\nWhat to expect: Two open sides with about 2.1 expected goals each: the model makes over 3.5 goals 51% against a 1.99 price, the day’s value bet, though only just (back from 1.98), and both teams to score 74%, a Lean from 1.36. Expect goals at both ends with the result close to even.\nWhat to aim for: value bet Over 3.5 goals 51% (price 1.99; worth backing from 1.98); lean both teams to score 74% (price 1.359; worth backing from 1.36); likeliest single pick for accumulators Both teams to score 74% (price 1.359; worth backing from 1.36).\nValue bet: Over 3.5 goals."
     },
     {
       "id": "fey-twe",
@@ -2738,8 +2900,33 @@
         "name": "FC Twente Enschede",
         "short": "Twente"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Feyenoord (6th, 26 pts) host Twente (4th, 30). Team news from Sports Mole (20 Dec). Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Feyenoord 6th (26 pts, 44-28 in 16), Twente 4th (30 pts, 35-16 in 15).",
+          "src": "ESPN Eredivisie table (20 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Nieuwkoop, St. Juste, Beelen, Wessels, Bos.",
+          "src": "Sports Mole: Feyenoord v Twente preview"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Weghorst, Unnerstall, Van den Belt, Van Rooij, Bruns, Adelgaard, Nijstad.",
+          "src": "Sports Mole: Feyenoord v Twente preview"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Feyenoord are winless in seven league games (lost 6-5 at Groningen last time); Twente haven't won at De Kuip since May 2022.",
+          "src": "Sports Mole: Feyenoord v Twente preview"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -2753,6 +2940,14 @@
         {
           "title": "football-data.co.uk results and match stats (Feyenoord, Twente: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Eredivisie table (20 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/ned.1"
+        },
+        {
+          "title": "Sports Mole: Feyenoord v Twente preview",
+          "url": "https://www.sportsmole.co.uk/football/feyenoord/preview/feyenoord-vs-fc-twente-prediction-team-news-lineups_611442.html"
         }
       ],
       "form20": {
@@ -2867,7 +3062,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Feyenoord are 6th on 26 points (44-28 in 16) and winless in seven league games, the last a 6-5 defeat at Groningen; Twente are 4th on 30 (35-16 in 15). Feyenoord miss Nieuwkoop, St. Juste, Beelen, Wessels and Bos; Twente are without Weghorst, keeper Unnerstall and five more. Twente haven't won at De Kuip since May 2022.",
+        "expect": "Feyenoord are favourites (47%) despite seven games without a win; both attacks are strong and both defences are missing players, so both teams to score is 73%, a Lean from 1.39. Expect 2-1, 1-1 or 2-2."
+      },
+      "preview": "Feyenoord are 6th on 26 points (44-28 in 16) and winless in seven league games, the last a 6-5 defeat at Groningen; Twente are 4th on 30 (35-16 in 15). Feyenoord miss Nieuwkoop, St. Juste, Beelen, Wessels and Bos; Twente are without Weghorst, keeper Unnerstall and five more. Twente haven't won at De Kuip since May 2022.\nThe numbers: Pinnacle has Feyenoord 47%, draw 24%, Twente 29% (2.05/4.08/3.34). The model's own view (the bar above) is 46%/22%/32%; anchored to the price, which is what the picks use, 47%/23%/30%. Expected goals 2.09 to 1.73; likeliest scores 2-1 (8%), 1-1 (8%), 2-2 (7%).\nGoals: over 2.5 68% (price 1.378, fair 1.47), under 3.5 50%, both teams to score 73% (price 1.361). Corners: about 10.5 expected (Feyenoord 5.7, Twente 4.8), over 10.5 45%. Cards: about 3.1 expected, over 4.5 22%.\nWhat to expect: Feyenoord are favourites (47%) despite seven games without a win; both attacks are strong and both defences are missing players, so both teams to score is 73%, a Lean from 1.39. Expect 2-1, 1-1 or 2-2.\nWhat to aim for: lean both teams to score 73% (price 1.361; worth backing from 1.39); likeliest single pick for accumulators Both teams to score 73% (price 1.361; worth backing from 1.39).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "bri-ips",
@@ -6579,8 +6779,15 @@
         "name": "HNK Hajduk Split",
         "short": "Hajduk Split"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "The Eternal Derby: leaders Dinamo Zagreb (1st, 40 pts) host Hajduk Split (2nd, 35). No team news found; lineups pending. Form is season goals per game from the league table (football-data.co.uk has no files for this league). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Dinamo 1st (40 pts, 47-18 in 17), Hajduk 2nd (35 pts, 33-15 in 16).",
+          "src": "Futbol24 HNL table (20 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -6590,7 +6797,12 @@
           "xi": []
         }
       },
-      "sources": [],
+      "sources": [
+        {
+          "title": "Futbol24 HNL table (20 Dec)",
+          "url": "https://www.futbol24.com/national/croatia/1-hnl/table"
+        }
+      ],
       "odds": {
         "h": 1.444,
         "d": 4.79,
@@ -6659,7 +6871,24 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "form20": {
+        "home": {
+          "gf": 2.76,
+          "ga": 1.06,
+          "games": 17
+        },
+        "away": {
+          "gf": 2.06,
+          "ga": 0.94,
+          "games": 16
+        }
+      },
+      "previewNotes": {
+        "stakes": "The Eternal Derby: leaders Dinamo Zagreb are on 40 points (47-18 in 17), five ahead of Hajduk Split (35, 33-15 in 16, with a game in hand). No team news was found; form is season goals per game from the table.",
+        "expect": "Dinamo are 66% favourites at home and the model sits slightly below the price (64%); expect a Dinamo win by a goal or two, 2-1 or 2-0 the likeliest scores."
+      },
+      "preview": "The Eternal Derby: leaders Dinamo Zagreb are on 40 points (47-18 in 17), five ahead of Hajduk Split (35, 33-15 in 16, with a game in hand). No team news was found; form is season goals per game from the table.\nThe numbers: Pinnacle has Dinamo Zagreb 66%, draw 20%, Hajduk Split 14% (1.444/4.79/6.67). The model's own view (the bar above) is 61%/21%/17%; anchored to the price, which is what the picks use, 64%/20%/15%. Expected goals 2.10 to 1.04; likeliest scores 2-1 (10%), 2-0 (10%), 1-1 (9%).\nGoals: over 2.5 58% (price 1.625, fair 1.72), under 3.5 61%, both teams to score 55% (price 1.781). Corners: about 9.6 expected (Dinamo Zagreb 5.5, Hajduk Split 4.0), over 9.5 46%. Cards: about 4.0 expected, over 4.5 36%.\nWhat to expect: Dinamo are 66% favourites at home and the model sits slightly below the price (64%); expect a Dinamo win by a goal or two, 2-1 or 2-0 the likeliest scores.\nWhat to aim for: likeliest single pick for accumulators Dinamo Zagreb to win 64% (price 1.444; worth backing from 1.57); bet builder Dinamo Zagreb to win + Over 2.5 goals 43% (fair 2.32).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "kis-mtk",
@@ -6673,7 +6902,7 @@
         "name": "MTK Budapest",
         "short": "MTK"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Kisvarda (10th, 16 pts) host MTK (11th, 16). No team news found; lineups pending. Form is season goals per game from the league table (football-data.co.uk has no files for this league). Added from the user's Flashscore favourites.",
       "odds": {
         "h": 2.76,
         "d": 3.48,
@@ -6721,7 +6950,14 @@
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Kisvarda 10th (16 pts, 15-21 in 17), MTK 11th (16 pts, 23-37).",
+          "src": "Futbol24 NB I table (20 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -6735,8 +6971,29 @@
         {
           "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "Futbol24 NB I table (20 Dec)",
+          "url": "https://www.futbol24.com/national/hungary/nb-i/table"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 0.88,
+          "ga": 1.24,
+          "games": 17
+        },
+        "away": {
+          "gf": 1.35,
+          "ga": 2.18,
+          "games": 17
+        }
+      },
+      "previewNotes": {
+        "stakes": "Kisvarda and MTK are level on 16 points in 10th and 11th; Kisvarda score little but concede little (15-21 in 17), MTK have the second-worst defence (23-37). No team news was found; form is season goals per game from the table.",
+        "expect": "An even game: the model splits it 35/27/38, and Kisvarda +0.5 (60%) is the likeliest single pick. Expect 1-1 more than anything."
+      },
+      "preview": "Kisvarda and MTK are level on 16 points in 10th and 11th; Kisvarda score little but concede little (15-21 in 17), MTK have the second-worst defence (23-37). No team news was found; form is season goals per game from the table.\nThe numbers: Pinnacle has Kisvarda 34%, draw 27%, MTK 39% (2.76/3.48/2.44). The model's own view (the bar above) is 37%/26%/37%; anchored to the price, which is what the picks use, 35%/27%/38%. Expected goals 1.44 to 1.43; likeliest scores 1-1 (12%), 2-1 (8%), 1-2 (8%).\nGoals: over 2.5 55% (price 1.671, fair 1.81), under 3.5 63%, both teams to score 59%. Corners: about 9.5 expected (Kisvarda 5.0, MTK 4.5), over 9.5 45%. Cards: about 4.2 expected, over 4.5 41%.\nWhat to expect: An even game: the model splits it 35/27/38, and Kisvarda +0.5 (60%) is the likeliest single pick. Expect 1-1 more than anything.\nWhat to aim for: likeliest single pick for accumulators Kisvarda +0.5 (Asian handicap) 60% (price 1.546; worth backing from 1.67); bet builder Over 2.5 goals + Both teams to score 46% (fair 2.16).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "fre-stu",
@@ -7487,8 +7744,33 @@
         "name": "Heart of Midlothian FC",
         "short": "Hearts"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Leaders Rangers (1st, 42 pts) host Hearts (3rd, 35). Team news from Sports Mole (19 Dec). Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table before the weekend: Rangers 1st (42 pts, 33-14 in 17), Hearts 3rd (35 pts, 49-24, the most goals).",
+          "src": "ESPN Scottish Premiership table (18 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Dan Neil, Chermiti. Could return: Shankland, Devlin, Yokota.",
+          "src": "Sports Mole: Rangers v Hearts preview"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Fitness doubts: Ageu, Kingsley, Miller, Milne, Halkett.",
+          "src": "Sports Mole: Rangers v Hearts preview"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Both have won their last five league games (Hearts 8-0 at Dundee, 3-1 v Celtic); Rangers are unbeaten in 15.",
+          "src": "Sports Mole: Rangers v Hearts preview"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -7502,6 +7784,14 @@
         {
           "title": "football-data.co.uk results and match stats (Rangers, Hearts: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Scottish Premiership table (18 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/sco.1"
+        },
+        {
+          "title": "Sports Mole: Rangers v Hearts preview",
+          "url": "https://www.sportsmole.co.uk/football/rangers/preview/rangers-vs-hearts-prediction-team-news-lineups_611447.html"
         }
       ],
       "form20": {
@@ -7616,7 +7906,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Leaders Rangers (42 points, 33-14 in 17) are unbeaten in 15 and have won their last five; Hearts are 3rd on 35 with the league's most goals (49) and have also won five straight, including 8-0 at Dundee and 3-1 against Celtic. Rangers miss Dan Neil and Chermiti, though Shankland could return; Hearts have fitness doubts over Kingsley, Milne and Halkett. Hearts have won three of the last five meetings.",
+        "expect": "Rangers are 62% favourites; the model gives Hearts slightly more (21%) given their form and goals, and both teams to score is 62%, a Lean from 1.64. Expect a Rangers win with Hearts scoring, 2-1 the likeliest score."
+      },
+      "preview": "Leaders Rangers (42 points, 33-14 in 17) are unbeaten in 15 and have won their last five; Hearts are 3rd on 35 with the league's most goals (49) and have also won five straight, including 8-0 at Dundee and 3-1 against Celtic. Rangers miss Dan Neil and Chermiti, though Shankland could return; Hearts have fitness doubts over Kingsley, Milne and Halkett. Hearts have won three of the last five meetings.\nThe numbers: Pinnacle has Rangers 62%, draw 21%, Hearts 18% (1.571/4.64/5.49). The model's own view (the bar above) is 57%/22%/21%; anchored to the price, which is what the picks use, 60%/21%/19%. Expected goals 2.15 to 1.25; likeliest scores 2-1 (10%), 1-1 (9%), 2-0 (8%).\nGoals: over 2.5 62% (price 1.515, fair 1.60), under 3.5 57%, both teams to score 62% (price 1.613). Corners: about 11.2 expected (Rangers 6.5, Hearts 4.7), over 11.5 43%. Cards: about 3.8 expected, over 4.5 34%.\nWhat to expect: Rangers are 62% favourites; the model gives Hearts slightly more (21%) given their form and goals, and both teams to score is 62%, a Lean from 1.64. Expect a Rangers win with Hearts scoring, 2-1 the likeliest score.\nWhat to aim for: lean both teams to score 62% (price 1.613; worth backing from 1.64); likeliest single pick for accumulators Both teams to score 62% (price 1.613; worth backing from 1.64); bet builder Rangers to win + Over 1.5 goals 51% (fair 1.97).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "stv-kor",
@@ -7630,7 +7925,7 @@
         "name": "KV Kortrijk",
         "short": "Kortrijk"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "St Truiden (15th, 14 pts) host bottom side Kortrijk (18th, 6). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
       "odds": {
         "h": 1.392,
         "d": 5.31,
@@ -7696,7 +7991,14 @@
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: St Truiden 15th (14 pts, 29-29 in 14), Kortrijk 18th (6 pts, 7-27, one win).",
+          "src": "ESPN Belgian Pro League table (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -7714,6 +8016,10 @@
         {
           "title": "football-data.co.uk results and match stats (St Truiden, Kortrijk: last 20 and 14 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Belgian Pro League table (19 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/bel.1"
         }
       ],
       "form20": {
@@ -7755,7 +8061,12 @@
           "yellowsPg": 2.21,
           "redsPg": 0.36
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "St Truiden are 15th on 14 points (29-29 in 14); Kortrijk are bottom on 6 with one win and 7 goals all season. No team news was found this morning.",
+        "expect": "St Truiden are 68% favourites against a Kortrijk side with one win and 7 goals all season; the model agrees and expects them to win the corners (70%, a Lean). Expect 2-0 or 2-1."
+      },
+      "preview": "St Truiden are 15th on 14 points (29-29 in 14); Kortrijk are bottom on 6 with one win and 7 goals all season. No team news was found this morning.\nThe numbers: Pinnacle has St Truiden 68%, draw 18%, Kortrijk 14% (1.392/5.31/6.78). The model's own view (the bar above) is 71%/18%/12%; anchored to the price, which is what the picks use, 69%/18%/13%. Expected goals 2.48 to 0.94; likeliest scores 2-0 (10%), 2-1 (9%), 3-0 (8%).\nGoals: over 2.5 65% (price 1.427, fair 1.55), under 3.5 54%, both teams to score 56%. Corners: about 11.2 expected (St Truiden 7.1, Kortrijk 4.1), over 11.5 43%. Cards: about 4.0 expected, over 4.5 37%.\nWhat to expect: St Truiden are 68% favourites against a Kortrijk side with one win and 7 goals all season; the model agrees and expects them to win the corners (70%, a Lean). Expect 2-0 or 2-1.\nWhat to aim for: lean most corners: St Truiden 70% (no price yet, fair 1.43); likeliest single pick for accumulators St Truiden to win 69% (price 1.392; worth backing from 1.47); long-shot bet builder St Truiden to win + Over 1.5 goals + Both teams to score 35% (fair 2.83).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "oly-pan",
@@ -7769,8 +8080,15 @@
         "name": "Panaitolikos Agrinio",
         "short": "Panetolikos"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Not priced yet: Pinnacle had no prices for this game at the 10:55 UTC fetch; a second fetch for the Greek and Hungarian games is under way, so don't bet from them until the numbers appear. Olympiacos (3rd, 32 pts) host Panetolikos (9th, 15). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Olympiacos 3rd (32 pts, 26-8 in 13), Panetolikos 9th (15 pts, 12-26 in 14).",
+          "src": "ESPN Greek Super League table (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -7780,7 +8098,61 @@
           "xi": []
         }
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "football-data.co.uk results and match stats (Olympiakos, Panetolikos: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Greek Super League table (19 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/gre.1"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.6,
+          "ga": 0.7,
+          "games": 20
+        },
+        "away": {
+          "gf": 0.85,
+          "ga": 1.6,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2,
+          "ga": 0.62,
+          "corners": 6.25,
+          "fouls": 14.9,
+          "shots": 17.6,
+          "sot": 5.5
+        },
+        "away": {
+          "gf": 0.86,
+          "ga": 1.86,
+          "corners": 2.35,
+          "fouls": 15.4,
+          "shots": 10.2,
+          "sot": 3.05
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.85,
+          "redsPg": 0.1
+        },
+        "away": {
+          "yellowsPg": 2.7,
+          "redsPg": 0.05
+        }
+      },
+      "previewNotes": {
+        "stakes": "Olympiacos are 3rd on 32 points with a 26-8 goal record in 13; Panetolikos are 9th on 15 and have scored 12 in 14. No team news was found this morning.",
+        "expect": "Olympiacos should be heavy favourites at home against one of the league’s weakest attacks; expect a comfortable home win."
+      },
+      "preview": "Olympiacos are 3rd on 32 points with a 26-8 goal record in 13; Panetolikos are 9th on 15 and have scored 12 in 14. No team news was found this morning.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Olympiacos should be heavy favourites at home against one of the league’s weakest attacks; expect a comfortable home win."
     },
     {
       "id": "uta-ucl",
@@ -7794,7 +8166,7 @@
         "name": "FC Universitatea Cluj",
         "short": "U Cluj"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "UTA Arad (10th, 22 pts) host U Cluj (4th, 35). No team news found; lineups pending. Form is season goals per game from the league table (football-data.co.uk has no files for this league). Added from the user's Flashscore favourites.",
       "odds": {
         "h": 2.61,
         "d": 3.36,
@@ -7939,7 +8311,14 @@
           "text": "1X2 2.61/3.25/2.63, O/U 2.5 1.84/1.88"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: UTA 10th (22 pts, 21-29 in 19), U Cluj 4th (35 pts, 35-24). UTA drew 2-2 at Rapid last week; U Cluj beat CFR 2-0.",
+          "src": "Futbol24 Liga I table and results (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -7953,8 +8332,29 @@
         {
           "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "Futbol24 Liga I table and results (19 Dec)",
+          "url": "https://www.futbol24.com/national/romania/liga-i/table"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.11,
+          "ga": 1.53,
+          "games": 19
+        },
+        "away": {
+          "gf": 1.84,
+          "ga": 1.26,
+          "games": 19
+        }
+      },
+      "previewNotes": {
+        "stakes": "UTA Arad are 10th on 22 points (21-29 in 19) and drew 2-2 at Rapid last week; U Cluj are 4th on 35 (35-24) after beating CFR 2-0. No team news was found; form is season goals per game from the table.",
+        "expect": "Even: the price splits it 36/28/36 and the model leans a touch to U Cluj (37% anchored), with U Cluj +0.5 (63%) the likeliest single pick. Expect 1-1 or a one-goal game."
+      },
+      "preview": "UTA Arad are 10th on 22 points (21-29 in 19) and drew 2-2 at Rapid last week; U Cluj are 4th on 35 (35-24) after beating CFR 2-0. No team news was found; form is season goals per game from the table.\nThe numbers: Pinnacle has Uta Arad 36%, draw 28%, U Cluj 36% (2.61/3.36/2.65). The model's own view (the bar above) is 33%/27%/40%; anchored to the price, which is what the picks use, 35%/28%/37%. Expected goals 1.30 to 1.44; likeliest scores 1-1 (12%), 0-1 (9%), 1-2 (9%).\nGoals: over 2.5 50% (price 1.892, fair 1.98), under 3.5 68%, both teams to score 56% (price 1.69). Corners: about 10.1 expected (Uta Arad 5.2, U Cluj 4.9), over 10.5 42%. Cards: about 4.2 expected, over 4.5 40%.\nWhat to expect: Even: the price splits it 36/28/36 and the model leans a touch to U Cluj (37% anchored), with U Cluj +0.5 (63%) the likeliest single pick. Expect 1-1 or a one-goal game.\nWhat to aim for: likeliest single pick for accumulators U Cluj +0.5 (Asian handicap) 63% (price 1.492; worth backing from 1.6); bet builder Over 2.5 goals + Both teams to score 43% (fair 2.30).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "cel-atl",
@@ -8725,8 +9125,15 @@
         "name": "Iraklis Thessaloniki",
         "short": "Iraklis"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Not priced yet: Pinnacle had no prices for this game at the 10:55 UTC fetch; a second fetch for the Greek and Hungarian games is under way, so don't bet from them until the numbers appear. Leaders Panathinaikos (1st, 39 pts) host Iraklis (10th, 13). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Panathinaikos 1st (39 pts, 13-0-1, 32-6 in 14), Iraklis 10th (13 pts, 17-24).",
+          "src": "ESPN Greek Super League table (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -8740,6 +9147,10 @@
         {
           "title": "football-data.co.uk results and match stats (Panathinaikos, Iraklis: last 20 and 14 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Greek Super League table (19 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/gre.1"
         }
       ],
       "form20": {
@@ -8781,7 +9192,12 @@
           "yellowsPg": 2.57,
           "redsPg": 0.14
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Leaders Panathinaikos have won 13 of 14 (32-6); Iraklis are 10th on 13 (17-24). No team news was found this morning.",
+        "expect": "Panathinaikos have won 13 of 14 and rarely concede; expect a home win with few goals against them."
+      },
+      "preview": "Leaders Panathinaikos have won 13 of 14 (32-6); Iraklis are 10th on 13 (17-24). No team news was found this morning.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Panathinaikos have won 13 of 14 and rarely concede; expect a home win with few goals against them."
     },
     {
       "id": "ser-ybo",
@@ -8792,11 +9208,18 @@
         "short": "Servette"
       },
       "away": {
-        "name": "BSC Young Boys",
+        "name": "Young Boys Bern",
         "short": "Young Boys"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Not priced yet: Pinnacle had no prices for this game at the 10:55 UTC fetch; a second fetch for the Greek and Hungarian games is under way, so don't bet from them until the numbers appear. Servette (7th, 19 pts) host Young Boys (2nd, 40). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Servette 7th (19 pts, 20-23 in 17), Young Boys 2nd (40 pts, 51-28, the most goals).",
+          "src": "Futbol24 Swiss Super League table (20 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -8810,6 +9233,10 @@
         {
           "title": "football-data.co.uk results and match stats (Servette, Young Boys: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Futbol24 Swiss Super League table (20 Dec)",
+          "url": "https://www.futbol24.com/national/Switzerland/Super-League/2026-2027/table"
         }
       ],
       "form20": {
@@ -8833,7 +9260,12 @@
           "gf": 3,
           "ga": 1.65
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Servette are 7th on 19 points (20-23 in 17); Young Boys are 2nd on 40, two behind Lugano, with the most goals in the league (51). No team news was found this morning.",
+        "expect": "Young Boys, with the league’s most goals, should be favoured against mid-table Servette; expect goals from the visitors."
+      },
+      "preview": "Servette are 7th on 19 points (20-23 in 17); Young Boys are 2nd on 40, two behind Lugano, with the most goals in the league (51). No team news was found this morning.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Young Boys, with the league’s most goals, should be favoured against mid-table Servette; expect goals from the visitors."
     },
     {
       "id": "thu-sio",
@@ -8847,8 +9279,15 @@
         "name": "FC Sion",
         "short": "Sion"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Thun (9th, 18 pts) host Sion (3rd, 33). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Thun 9th (18 pts, 35-45 in 17), Sion 3rd (33 pts, 36-23).",
+          "src": "Futbol24 Swiss Super League table (20 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -8862,6 +9301,10 @@
         {
           "title": "football-data.co.uk results and match stats (Thun, Sion: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Futbol24 Swiss Super League table (20 Dec)",
+          "url": "https://www.futbol24.com/national/Switzerland/Super-League/2026-2027/table"
         }
       ],
       "form20": {
@@ -8954,7 +9397,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Thun are 9th on 18 points with a leaky 35-45 record in 17; Sion are 3rd on 33 (36-23). No team news was found this morning.",
+        "expect": "Sion are favourites (49%) and the model a little higher (53%); Thun’s leaky defence and goals at both ends make both teams to score 74%, a Lean from 1.37. Expect 1-2 or 2-2."
+      },
+      "preview": "Thun are 9th on 18 points with a leaky 35-45 record in 17; Sion are 3rd on 33 (36-23). No team news was found this morning.\nThe numbers: Pinnacle has Thun 29%, draw 22%, Sion 49% (3.34/4.44/1.97). The model's own view (the bar above) is 27%/20%/53%; anchored to the price, which is what the picks use, 28%/21%/50%. Expected goals 1.71 to 2.39; likeliest scores 1-2 (8%), 2-2 (7%), 1-1 (7%).\nGoals: over 2.5 70% (price 1.341, fair 1.42), under 3.5 47%, both teams to score 74% (price 1.353). Corners: about 11.3 expected (Thun 5.7, Sion 5.7), over 11.5 44%. Cards: about 4.1 expected, over 4.5 38%.\nWhat to expect: Sion are favourites (49%) and the model a little higher (53%); Thun’s leaky defence and goals at both ends make both teams to score 74%, a Lean from 1.37. Expect 1-2 or 2-2.\nWhat to aim for: lean both teams to score 74% (price 1.353; worth backing from 1.37); likeliest single pick for accumulators Both teams to score 74% (price 1.353; worth backing from 1.37); bet builder Sion or draw + Over 2.5 goals + Both teams to score 48% (fair 2.10).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "gae-aja",
@@ -8968,8 +9416,33 @@
         "name": "Ajax Amsterdam",
         "short": "Ajax"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Go Ahead Eagles (10th, 20 pts) host Ajax (2nd, 35). Team news from Sports Mole (20 Dec). Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Go Ahead Eagles 10th (20 pts, 27-37 in 16), Ajax 2nd (35 pts, 42-17).",
+          "src": "ESPN Eredivisie table (20 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Saathof. Doubts: James, Margaret, Meulensteen.",
+          "src": "Sports Mole: Go Ahead Eagles v Ajax preview"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Blind, Dolberg, Edvardsen, Mokio, Wijndal.",
+          "src": "Sports Mole: Go Ahead Eagles v Ajax preview"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Four of the last five meetings were draws; Ajax have 17 away points, second only to PSV.",
+          "src": "Sports Mole: Go Ahead Eagles v Ajax preview"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -8983,6 +9456,14 @@
         {
           "title": "football-data.co.uk results and match stats (Go Ahead Eagles, Ajax: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Eredivisie table (20 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/ned.1"
+        },
+        {
+          "title": "Sports Mole: Go Ahead Eagles v Ajax preview",
+          "url": "https://www.sportsmole.co.uk/football/go-ahead-eagles/preview/go-ahead-eagles-vs-ajax-prediction-team-news-lineups_611449.html"
         }
       ],
       "form20": {
@@ -9101,7 +9582,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Go Ahead Eagles are 10th on 20 points (27-37 in 16); Ajax are 2nd on 35 (42-17), unbeaten in five, and have 17 away points. Eagles miss Saathof with three doubts; Ajax miss Blind, Dolberg, Edvardsen, Mokio and Wijndal. Four of the last five meetings were draws.",
+        "expect": "Ajax are 63% favourites and the model agrees; both teams to score is 68%, a Lean from 1.49, with 1-2 the likeliest score. Ignore the accumulator line below: it comes from a lopsided price on 0-0, not a real chance."
+      },
+      "preview": "Go Ahead Eagles are 10th on 20 points (27-37 in 16); Ajax are 2nd on 35 (42-17), unbeaten in five, and have 17 away points. Eagles miss Saathof with three doubts; Ajax miss Blind, Dolberg, Edvardsen, Mokio and Wijndal. Four of the last five meetings were draws.\nThe numbers: Pinnacle has Go Ahead Eagles 18%, draw 20%, Ajax 63% (5.48/4.89/1.543). The model's own view (the bar above) is 17%/18%/65%; anchored to the price, which is what the picks use, 17%/19%/63%. Expected goals 1.29 to 2.58; likeliest scores 1-2 (9%), 1-3 (8%), 0-2 (7%).\nGoals: over 2.5 70% (price 1.344, fair 1.44), under 3.5 48%, both teams to score 68% (price 1.444). Corners: about 11.3 expected (Go Ahead Eagles 6.1, Ajax 5.2), over 11.5 44%. Cards: about 3.6 expected, over 4.5 30%.\nWhat to expect: Ajax are 63% favourites and the model agrees; both teams to score is 68%, a Lean from 1.49, with 1-2 the likeliest score. Ignore the accumulator line below: it comes from a lopsided price on 0-0, not a real chance.\nWhat to aim for: lean both teams to score 68% (price 1.444; worth backing from 1.49); likeliest single pick for accumulators Under 0.5 goals 9% (price 25.73; worth backing from 11.57); long-shot bet builder Ajax to win + Over 1.5 goals + Both teams to score 40% (fair 2.51).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "ars-man",
@@ -10193,8 +10679,15 @@
         "name": "PAE PS Kalamata",
         "short": "Kalamata"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Not priced yet: Pinnacle had no prices for this game at the 10:55 UTC fetch; a second fetch for the Greek and Hungarian games is under way, so don't bet from them until the numbers appear. OFI (6th, 24 pts) host Kalamata (8th, 19). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: OFI 6th (24 pts, 19-16 in 14), Kalamata 8th (19 pts, 22-24).",
+          "src": "ESPN Greek Super League table (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -10208,6 +10701,10 @@
         {
           "title": "football-data.co.uk results and match stats (OFI Crete, Kalamata: last 20 and 14 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Greek Super League table (19 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/gre.1"
         }
       ],
       "form20": {
@@ -10249,7 +10746,12 @@
           "yellowsPg": 2.5,
           "redsPg": 0.21
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "OFI are 6th on 24 points (19-16 in 14); Kalamata are 8th on 19 (22-24). No team news was found this morning.",
+        "expect": "Two mid-table sides five points apart; expect a tight game with OFI slightly favoured at home."
+      },
+      "preview": "OFI are 6th on 24 points (19-16 in 14); Kalamata are 8th on 19 (22-24). No team news was found this morning.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Two mid-table sides five points apart; expect a tight game with OFI slightly favoured at home."
     },
     {
       "id": "pus-zte",
@@ -10263,8 +10765,15 @@
         "name": "Zalaegerszeg TE",
         "short": "Zalaegerszeg"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Not priced yet: Pinnacle had no prices for this game at the 10:55 UTC fetch; a second fetch for the Greek and Hungarian games is under way, so don't bet from them until the numbers appear. Puskas Akademia (7th, 25 pts) host Zalaegerszeg (8th, 18). No team news found; lineups pending. Form is season goals per game from the league table (football-data.co.uk has no files for this league). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Puskas 7th (25 pts, 24-25 in 17), ZTE 8th (18 pts, 21-27).",
+          "src": "Futbol24 NB I table (20 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -10274,7 +10783,29 @@
           "xi": []
         }
       },
-      "sources": []
+      "sources": [
+        {
+          "title": "Futbol24 NB I table (20 Dec)",
+          "url": "https://www.futbol24.com/national/hungary/nb-i/table"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.41,
+          "ga": 1.47,
+          "games": 17
+        },
+        "away": {
+          "gf": 1.24,
+          "ga": 1.59,
+          "games": 17
+        }
+      },
+      "previewNotes": {
+        "stakes": "Puskas Akademia are 7th on 25 points (24-25 in 17); Zalaegerszeg are 8th on 18 (21-27). No team news was found; form is season goals per game from the table.",
+        "expect": "Puskas should be favoured at home against a side seven points behind; expect a close game."
+      },
+      "preview": "Puskas Akademia are 7th on 25 points (24-25 in 17); Zalaegerszeg are 8th on 18 (21-27). No team news was found; form is season goals per game from the table.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: Puskas should be favoured at home against a side seven points behind; expect a close game."
     },
     {
       "id": "gen-udi",
@@ -12622,8 +13153,15 @@
         "name": "AEK Athens",
         "short": "AEK"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Not priced yet: Pinnacle had no prices for this game at the 10:55 UTC fetch; a second fetch for the Greek and Hungarian games is under way, so don't bet from them until the numbers appear. Aris (5th, 25 pts) host AEK (2nd, 32). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Aris 5th (25 pts, 19-22 in 14), AEK 2nd (32 pts, 34-8 in 13, the best defence).",
+          "src": "ESPN Greek Super League table (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -12637,6 +13175,10 @@
         {
           "title": "football-data.co.uk results and match stats (Aris, AEK: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Greek Super League table (19 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/gre.1"
         }
       ],
       "form20": {
@@ -12678,7 +13220,12 @@
           "yellowsPg": 2.2,
           "redsPg": 0.05
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Aris are 5th on 25 points (19-22 in 14); AEK are 2nd on 32 with the best defence in Greece (34-8 in 13). No team news was found this morning.",
+        "expect": "AEK’s defence (8 conceded in 13) makes them favourites even away; expect a low-scoring game."
+      },
+      "preview": "Aris are 5th on 25 points (19-22 in 14); AEK are 2nd on 32 with the best defence in Greece (34-8 in 13). No team news was found this morning.\nNot priced yet: the numbers and what to aim for follow once the evening odds run prices this game.\nWhat to expect: AEK’s defence (8 conceded in 13) makes them favourites even away; expect a low-scoring game."
     },
     {
       "id": "din-rap",
@@ -12692,7 +13239,7 @@
         "name": "Rapid Bucuresti 1923",
         "short": "Rapid"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "The Bucharest derby: Dinamo (3rd, 39 pts) host Rapid (2nd, 41). No team news found; lineups pending. Form is season goals per game from the league table (football-data.co.uk has no files for this league). Added from the user's Flashscore favourites.",
       "odds": {
         "h": 1.98,
         "d": 3.58,
@@ -12833,7 +13380,14 @@
           "text": "1X2 2.01/3.32/3.69, O/U 2.5 1.94/1.78"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Dinamo 3rd (39 pts, 38-15 in 19, the best defence), Rapid 2nd (41 pts, 35-17), one point behind leaders Craiova.",
+          "src": "Futbol24 Liga I table and results (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -12847,8 +13401,29 @@
         {
           "title": "OddsPapi odds snapshot 2026-12-20 01:53 UTC",
           "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "Futbol24 Liga I table and results (19 Dec)",
+          "url": "https://www.futbol24.com/national/romania/liga-i/table"
         }
-      ]
+      ],
+      "form20": {
+        "home": {
+          "gf": 2,
+          "ga": 0.79,
+          "games": 19
+        },
+        "away": {
+          "gf": 1.84,
+          "ga": 0.89,
+          "games": 19
+        }
+      },
+      "previewNotes": {
+        "stakes": "The Bucharest derby near the top: Rapid are 2nd on 41 points (35-17 in 19), Dinamo 3rd on 39 with the best defence (38-15). Dinamo won 2-0 at Voluntari last week; Rapid drew 2-2 with UTA. No team news was found; form is season goals per game from the table.",
+        "expect": "Dinamo are favourites (48%) and the model agrees; the derby should be tight, 1-1 or 1-0 the likeliest scores, with Dinamo draw no bet (64%) a Lean once it is priced."
+      },
+      "preview": "The Bucharest derby near the top: Rapid are 2nd on 41 points (35-17 in 19), Dinamo 3rd on 39 with the best defence (38-15). Dinamo won 2-0 at Voluntari last week; Rapid drew 2-2 with UTA. No team news was found; form is season goals per game from the table.\nThe numbers: Pinnacle has Dinamo Bucuresti 48%, draw 26%, Rapid 26% (1.98/3.58/3.63). The model's own view (the bar above) is 47%/27%/26%; anchored to the price, which is what the picks use, 47%/27%/26%. Expected goals 1.51 to 1.06; likeliest scores 1-1 (12%), 1-0 (12%), 2-1 (9%).\nGoals: over 2.5 48% (price 2, fair 2.09), under 3.5 71%, both teams to score 52% (price 1.81). Corners: about 10.4 expected (Dinamo Bucuresti 5.7, Rapid 4.7), over 10.5 44%. Cards: about 4.1 expected, over 4.5 39%.\nWhat to expect: Dinamo are favourites (48%) and the model agrees; the derby should be tight, 1-1 or 1-0 the likeliest scores, with Dinamo draw no bet (64%) a Lean once it is priced.\nWhat to aim for: lean Dinamo Bucuresti draw no bet 64% (no price yet, fair 1.55); likeliest single pick for accumulators Rapid +1 (Asian handicap) 52% (price 1.401; worth backing from 1.5); bet builder Over 1.5 goals + Both teams to score 52% (fair 1.94).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "wes-gen",
@@ -12862,7 +13437,7 @@
         "name": "KAA Gent",
         "short": "Gent"
       },
-      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "context": "Westerlo (14th, 14 pts) host Gent (3rd, 29). No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
       "odds": {
         "h": 3.05,
         "d": 3.56,
@@ -12915,7 +13490,14 @@
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Westerlo 14th (14 pts, 27-35 in 14), Gent 3rd (29 pts, 23-12).",
+          "src": "ESPN Belgian Pro League table (19 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -12933,6 +13515,10 @@
         {
           "title": "football-data.co.uk results and match stats (Westerlo, Gent: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Belgian Pro League table (19 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/bel.1"
         }
       ],
       "form20": {
@@ -12974,7 +13560,12 @@
           "yellowsPg": 2,
           "redsPg": 0.05
         }
-      }
+      },
+      "previewNotes": {
+        "stakes": "Westerlo are 14th on 14 points with a leaky 27-35 record in 14; Gent are 3rd on 29 (23-12). No team news was found this morning.",
+        "expect": "Gent are favourites (42%) and the model agrees; Westerlo concede plenty, so over 2.5 goals (56%) is the likeliest single pick. Expect 1-2 or 1-1."
+      },
+      "preview": "Westerlo are 14th on 14 points with a leaky 27-35 record in 14; Gent are 3rd on 29 (23-12). No team news was found this morning.\nThe numbers: Pinnacle has Westerlo 31%, draw 27%, Gent 42% (3.05/3.56/2.28). The model's own view (the bar above) is 31%/25%/44%; anchored to the price, which is what the picks use, 31%/26%/43%. Expected goals 1.38 to 1.69; likeliest scores 1-1 (11%), 1-2 (9%), 0-1 (8%).\nGoals: over 2.5 56% (price 1.689, fair 1.78), under 3.5 62%, both teams to score 62%. Corners: about 10.5 expected (Westerlo 5.2, Gent 5.4), over 10.5 46%. Cards: about 4.0 expected, over 4.5 37%.\nWhat to expect: Gent are favourites (42%) and the model agrees; Westerlo concede plenty, so over 2.5 goals (56%) is the likeliest single pick. Expect 1-2 or 1-1.\nWhat to aim for: likeliest single pick for accumulators Over 2.5 goals 56% (price 1.689; worth backing from 1.8); bet builder Over 2.5 goals + Both teams to score 50% (fair 2.00).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "sch-bmg",
@@ -13291,8 +13882,33 @@
         "name": "PEC Zwolle",
         "short": "Zwolle"
       },
-      "context": "Not priced yet: Pinnacle had no prices for this game in this morning's feed, so the numbers and picks below are placeholders until the odds run prices it; don't bet from them.",
-      "news": [],
+      "context": "Leaders PSV (1st, 38 pts) host Zwolle (14th, 17). Team news from Sports Mole (20 Dec). Form, corners, fouls and cards from football-data.co.uk (last 20 league games). Added from the user's Flashscore favourites.",
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: PSV 1st (38 pts, 54-18 in 16), Zwolle 14th (17 pts, 17-28).",
+          "src": "ESPN Eredivisie table (20 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Perisic, Mijnans, Mauro Junior, Schouten, Plea, Ouaissa, Nagalo. Doubt: Gasiorowski.",
+          "src": "Sports Mole: PSV v Zwolle preview"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Fichtinger. Doubt: Ryan Thomas.",
+          "src": "Sports Mole: PSV v Zwolle preview"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "PSV have won six league games in a row; Zwolle lost the last two meetings 4-0 and 6-1.",
+          "src": "Sports Mole: PSV v Zwolle preview"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -13306,6 +13922,14 @@
         {
           "title": "football-data.co.uk results and match stats (PSV Eindhoven, Zwolle: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN Eredivisie table (20 Dec)",
+          "url": "https://www.espn.com/soccer/standings/_/league/ned.1"
+        },
+        {
+          "title": "Sports Mole: PSV v Zwolle preview",
+          "url": "https://www.sportsmole.co.uk/football/psv-eindhoven/preview/psv-vs-pec-zwolle-prediction-team-news-lineups_611502.html"
         }
       ],
       "form20": {
@@ -13421,7 +14045,12 @@
           ]
         },
         "book": "Pinnacle via OddsPapi, 2026-12-20 10:55 UTC"
-      }
+      },
+      "previewNotes": {
+        "stakes": "Leaders PSV (38 points, 54-18 in 16) have won six league games in a row; Zwolle are 14th on 17 (17-28) and lost 2-0 at home to Excelsior last time. PSV are without Perisic, Mijnans, Mauro Junior, Schouten and Plea; Zwolle miss Fichtinger, with captain Ryan Thomas a doubt. PSV won the last two meetings 4-0 and 6-1.",
+        "expect": "PSV are 87% favourites and the model agrees, expecting about 3.7 goals from them; 3-0 and 4-0 are the likeliest scores, over 3.5 goals (63%) is the likeliest single pick, and PSV should win the corners (69%, a Lean)."
+      },
+      "preview": "Leaders PSV (38 points, 54-18 in 16) have won six league games in a row; Zwolle are 14th on 17 (17-28) and lost 2-0 at home to Excelsior last time. PSV are without Perisic, Mijnans, Mauro Junior, Schouten and Plea; Zwolle miss Fichtinger, with captain Ryan Thomas a doubt. PSV won the last two meetings 4-0 and 6-1.\nThe numbers: Pinnacle has PSV 87%, draw 8%, Zwolle 5% (1.107/12.17/20.22). The model's own view (the bar above) is 88%/8%/4%; anchored to the price, which is what the picks use, 88%/8%/5%. Expected goals 3.74 to 0.81; likeliest scores 3-0 (9%), 4-0 (9%), 3-1 (7%).\nGoals: over 2.5 78% (price 1.173, fair 1.28), under 3.5 37%, both teams to score 53% (price 1.826). Corners: about 12.4 expected (PSV 7.7, Zwolle 4.7), over 11.5 52%. Cards: about 3.2 expected, over 4.5 24%.\nWhat to expect: PSV are 87% favourites and the model agrees, expecting about 3.7 goals from them; 3-0 and 4-0 are the likeliest scores, over 3.5 goals (63%) is the likeliest single pick, and PSV should win the corners (69%, a Lean).\nWhat to aim for: lean most corners: PSV 69% (no price yet, fair 1.44); likeliest single pick for accumulators Over 3.5 goals 63% (price 1.492; worth backing from 1.61); bet builder PSV to win + Over 1.5 goals + Both teams to score 45% (fair 2.23).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     },
     {
       "id": "ata-nap",
