@@ -198,6 +198,7 @@ footer p { margin: 0 0 8px; max-width: 65ch; }
 .livepick b { font-weight: 600; }
 .livepick .take { text-align: right; font-size: 12px; color: var(--muted); white-space: nowrap; }
 .livepick .take b { display: block; font: 700 18px var(--display); color: var(--ink); }
+.livepick.nextgoal { border-left-color: var(--warn); }
 .nobet { font-weight: 600; color: var(--warn); }
 .track td.r b { font-weight: 600; }
 @media (max-width: 860px) { .lout { grid-template-columns: minmax(0, 1fr); } }

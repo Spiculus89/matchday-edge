@@ -47,7 +47,7 @@
       <p><b>Value bet</b> appears only when a price beats the min odds after that anchoring, which is rare and usually follows late team news. <b>Most likely</b> is the safest outcome of each game at a fair price: useful for accumulators, but not an edge.</p>
       <p><b>Edge</b> compares the model's chance with the odds on offer: Strong (clear edge), Lean (small edge), Fair price (about even) or Thin (the bookmaker's price is short).</p>
       <p><b>Verdict</b>: Bet (the price beats the model), Lean (about fair, 55%+ chance) or Skip (the price is too short, or the chance is too low to back). Build slips from Bet and Lean rows only.</p>
-      <p><b>Live mode</b> opens on each match once it kicks off. It pulls the score from a free feed where it can, or takes what you type, and re-prices every market for the minutes left.</p>
+      <p><b>Live mode</b> opens on each match once it kicks off. It pulls the score from a free feed where it can, or takes what you type, and re-prices every market for the minutes left. Its <b>Next goal tip</b> names the likeliest of the three outcomes (either side scores next, or no more goals) with the price worth taking; when the sides are within a few points it says so instead of tipping.</p>
       <p>Lineups say <b>Predicted</b> until the official team sheets are out, about an hour before kick-off. Then they switch to <b>Confirmed</b> and the numbers are re-run.</p>
     </div>
     <div>
@@ -315,7 +315,12 @@
       return '<div class="livepick"><div><b>' + esc(p.label) + '</b><br><span class="market">' + esc(p.group) + " · chance " + pct(p.p) + '</span></div><div class="take num">take at<b>' + odd(p.takeAt) + "</b>or better</div></div>";
     }).join("") : '<p class="nobet">Nothing between 60% and 90% right now. Wait for the next event.</p>';
     var overs = Object.keys(mk.over).slice(0, 4).map(function (k) { return "<tr><td>Over " + k + '</td><td class="r num">' + pct(mk.over[k]) + '</td><td class="r num">' + odd(1 / mk.over[k]) + '</td><td class="r num">' + odd(1 / (1 - mk.over[k])) + "</td></tr>"; }).join("");
-    out.innerHTML = '<div><h4>Live picks · ' + L.minute + "' · " + L.score.join("-") + "</h4>" + picks +
+    var T = L.nextGoalTip, ng = mk.nextGoal, three = esc(H) + " " + pct(ng.home) + " · no more goals " + pct(ng.none) + " · " + esc(A) + " " + pct(ng.away);
+    var tip = !T ? "" : T.grade === "Close"
+      ? '<h4>Next goal</h4><p class="nobet">Too close to call: ' + three + ". Skip the next-goal market until the game turns.</p>"
+      : '<h4>Next goal tip</h4><div class="livepick nextgoal"><div><b>' + esc(T.label) + '</b><br><span class="market">' + (T.grade === "Clear" ? "Clear favourite" : "Slight edge") + " · chance " + pct(T.p) + " · fair " + odd(T.fair) +
+        '</span></div><div class="take num">take at<b>' + odd(T.takeAt) + '</b>or better</div></div><p class="refnote">' + three + ". Re-priced from the minutes left, the score, red cards and shots on target.</p>";
+    out.innerHTML = '<div>' + tip + '<h4>Live picks · ' + L.minute + "' · " + L.score.join("-") + "</h4>" + picks +
       '<p class="refnote">Only take a pick when the bookmaker pays at least the “take at” price (fair odds plus 5%). Live prices move every few seconds. After a goal or a red card, update and check again.</p></div>' +
       '<div><h4>Now</h4><div class="tablewrap"><table><tbody>' +
       '<tr><td>' + esc(H) + ' win · draw · ' + esc(A) + ' win</td><td class="r num" colspan="3">' + pct(mk.home) + " · " + pct(mk.draw) + " · " + pct(mk.away) + "</td></tr>" +

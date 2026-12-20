@@ -33,5 +33,6 @@ for (const m of day.matches) {
     cornersHome: h.corners, cornersAway: a.corners, yellowsHome: h.yellow, yellowsAway: a.yellow, finished: F.finished });
   const k = L.markets, pct = (x) => Math.round(x * 100) + "%";
   console.log(`   model: 1X2 ${pct(k.home)}/${pct(k.draw)}/${pct(k.away)}, next goal ${pct(k.nextGoal.home)}/${pct(k.nextGoal.away)}/none ${pct(k.nextGoal.none)}, BTTS ${pct(k.btts)}, remaining xG ${L.remainingXg.home.toFixed(2)}-${L.remainingXg.away.toFixed(2)}, form ${L.form.home.toFixed(2)}/${L.form.away.toFixed(2)}`);
+  if (L.nextGoalTip) console.log(`   next goal tip: ${L.nextGoalTip.label} (${L.nextGoalTip.grade}) ${pct(L.nextGoalTip.p)}, take at ${L.nextGoalTip.takeAt}+`);
   for (const p of (L.picks || []).slice(0, 4)) console.log(`   pick: ${p.label} (${p.group}) ${pct(p.p)}, take at ${p.takeAt}+`);
 }

@@ -81,6 +81,23 @@ test("live: kick-off matches pre-match, full time is settled", () => {
   late.picks.forEach(p => assert.ok(p.p >= 0.6 && p.p <= 0.9 && p.takeAt > 1));
 });
 
+test("live: next goal tip names the likeliest outcome and says when it is too close", () => {
+  const early = E.live(base, { minute: 10, home: 0, away: 0 });
+  const ng = early.markets.nextGoal;
+  assert.ok(Math.abs(ng.home + ng.away + ng.none - 1) < 1e-9);
+  assert.equal(early.nextGoalTip.side, "home"); // the 1.80 favourite
+  assert.equal(early.nextGoalTip.p, ng.home);
+  assert.ok(early.nextGoalTip.takeAt > early.nextGoalTip.fair && early.nextGoalTip.fair > 1);
+  const late = E.live(base, { minute: 88, home: 1, away: 1 });
+  assert.equal(late.nextGoalTip.side, "none");
+  assert.equal(late.nextGoalTip.label, "No more goals");
+  const red = E.live(base, { minute: 30, home: 0, away: 0, redHome: 1 });
+  assert.ok(red.markets.nextGoal.away > early.markets.nextGoal.away);
+  const even = { ...base, odds: { h: 2.7, d: 3.3, a: 2.7, ou: { "2.5": [1.9, 1.9] } } };
+  assert.equal(E.live(even, { minute: 20, home: 0, away: 0 }).nextGoalTip.grade, "Close");
+  assert.equal(E.live(base, { minute: 95, home: 2, away: 1, finished: true }).nextGoalTip, null);
+});
+
 test("track record nudges a market that keeps missing", () => {
   const before = E.analyse(base).picks.all.filter(x => x.group === "Goals").map(x => Math.abs(x.p - 0.5));
   const legs = Array.from({ length: 40 }, (_, i) => ({ group: "Goals", p: 0.65, won: i % 2 === 0 }));

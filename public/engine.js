@@ -690,6 +690,17 @@
     mk.noMoreGoals = M[0][0];
     var tot = rh + ra;
     mk.nextGoal = { home: tot > 0 ? rh / tot * (1 - M[0][0]) : 0, away: tot > 0 ? ra / tot * (1 - M[0][0]) : 0, none: M[0][0] };
+    // Next goal tip (user request, 20 Dec): the likeliest of the three outcomes bookmakers offer
+    // (home / no more goals / away), how clear it is, and the price worth taking (fair + 5%).
+    var nextGoalTip = null;
+    if (!st.finished) {
+      var ng = [{ side: "home", label: names.home + " to score next", p: mk.nextGoal.home },
+        { side: "none", label: "No more goals", p: mk.nextGoal.none },
+        { side: "away", label: names.away + " to score next", p: mk.nextGoal.away }].sort(function (x, y) { return y.p - x.p; });
+      var gap = ng[0].p - ng[1].p;
+      nextGoalTip = { side: ng[0].side, label: ng[0].label, p: ng[0].p, fair: round(1 / ng[0].p, 2), takeAt: round(1.05 / ng[0].p, 2),
+        grade: ng[0].p >= 0.5 && gap >= 0.15 ? "Clear" : gap >= 0.08 ? "Slight" : "Close", gap: gap };
+    }
     mk.btts = P(function (h, a) { return h > 0 && a > 0; });
     var now = hg + ag; mk.over = {};
     [0.5, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5].forEach(function (L) { if (L > now) mk.over[L] = P(function (h, a) { return h + a > L; }); });
@@ -715,12 +726,12 @@
     add("Result", names.home + " or draw", mk.home + mk.draw); add("Result", names.away + " or draw", mk.away + mk.draw);
     Object.keys(mk.over).forEach(function (L) { add("Goals", "Over " + L + " goals", mk.over[L]); add("Goals", "Under " + L + " goals", 1 - mk.over[L]); });
     add("BTTS", "Both teams to score", mk.btts); add("BTTS", "Both teams to score: No", 1 - mk.btts);
-    if (rem > 0.08) { add("Next goal", names.home + " next goal", mk.nextGoal.home); add("Next goal", names.away + " next goal", mk.nextGoal.away); }
+    // next goal has its own tip (nextGoalTip), so it is not repeated among these picks
     if (st.cornersHome != null && st.cornersAway != null) Object.keys(corners.over).forEach(function (L) { add("Corners", "Over " + L + " corners", modelOnly(corners.over[L])); add("Corners", "Under " + L + " corners", modelOnly(1 - corners.over[L])); });
     if (st.yellowsHome != null && st.yellowsAway != null) Object.keys(cards.over).forEach(function (L) { add("Cards", "Over " + L + " cards", modelOnly(cards.over[L])); add("Cards", "Under " + L + " cards", modelOnly(1 - cards.over[L])); });
     var groups = {}; opts.forEach(function (o) { var g = groups[o.group]; if (!g || Math.abs(o.p - 0.72) < Math.abs(g.p - 0.72)) groups[o.group] = o; });
     var picks = Object.keys(groups).map(function (k) { return groups[k]; }).sort(function (a, b) { return b.p - a.p; });
-    return { pre: pre, minute: t, score: [hg, ag], remainingXg: { home: rh, away: ra }, form: form, markets: mk, corners: corners, cards: cards, picks: picks, finished: !!st.finished };
+    return { pre: pre, minute: t, score: [hg, ag], remainingXg: { home: rh, away: ra }, form: form, markets: mk, nextGoalTip: nextGoalTip, corners: corners, cards: cards, picks: picks, finished: !!st.finished };
   }
 
   return { analyse: analyse, live: live, devig: devig, scoreMatrix: scoreMatrix, fair: fair, round: round,
