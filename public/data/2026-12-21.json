@@ -1,8 +1,7 @@
 {
   "date": "2026-12-21",
-  "updated": "2026-12-20T10:55:10.330Z",
-  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
-  "skeleton": true,
+  "updated": "2026-12-21T08:54:03.414Z",
+  "updateNote": "6 games: Chelsea-Aston Villa (Premier League), Athletic-Betis (LaLiga), Trabzonspor-Kocaelispor (Super Lig), U Craiova-Otelul (Superliga) and two Saudi Pro League games, all priced from Pinnacle. Predicted XIs from Rotowire for the Premier League and LaLiga games. No value bet. Leans: Al-Riyadh-Al Hilal: most corners: Al Hilal (Lean, 65%); Al-Riyadh-Al Hilal: Over 2.5 cards (Lean, 64%); U Craiova-Otelul: most corners: U Craiova (Lean, 66%); Chelsea-Aston Villa: both teams to score (Lean, 67%, 1.51+). Each pick shows the minimum price worth backing; Meridian often pays 5-10% less than Pinnacle, so keep stakes small.",
   "matches": [
     {
       "id": "alr-alh",
@@ -10,13 +9,13 @@
       "kickoff": "2026-12-21T14:45:00.000Z",
       "home": {
         "name": "Al-Riyadh SC",
-        "short": "Al-Riyadh SC"
+        "short": "Al-Riyadh"
       },
       "away": {
         "name": "Al Hilal SFC",
         "short": "Al Hilal"
       },
-      "context": "Priced from Pinnacle's odds only (automatic fallback: the research run hasn't added form, team news or lineups yet). Fair prices and the most likely outcome; no value bet without that information.",
+      "context": "Leaders Al-Hilal (2.86 scored, 0.86 conceded a game) visit Al-Riyadh, who have lost four of six (0.93 and 2.29). No team news found; lineups pending. Form is season goals per game from RatingBet's preview (football-data.co.uk has no files for this league).",
       "odds": {
         "h": 22.94,
         "d": 12.92,
@@ -161,7 +160,14 @@
           "text": "1X2 23.5/9.45/1.09, O/U 2.5 1.28/3.42"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Al-Riyadh lost four of their last six; Al-Hilal have dropped league points only against Neom and Al-Kholood. Two of the last three meetings were draws.",
+          "src": "RatingBet preview (21 Dec)"
+        }
+      ],
       "lineups": {
         "status": "pending",
         "home": {
@@ -179,6 +185,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "RatingBet: Al-Riyadh v Al-Hilal preview",
+          "url": "https://ratingbet.com/predictions/al-riyadh-vs-al-hilal-prediction-teams-form-analysis-possible-lineups-on-december-21-2026/"
         }
       ],
       "players": {
@@ -638,7 +648,2623 @@
           "goals": 39,
           "assists": 23
         }
-      }
+      },
+      "form20": {
+        "home": {
+          "gf": 0.93,
+          "ga": 2.29,
+          "games": 14
+        },
+        "away": {
+          "gf": 2.86,
+          "ga": 0.86,
+          "games": 14
+        }
+      },
+      "previewNotes": {
+        "stakes": "Leaders Al-Hilal score 2.86 and concede 0.86 a game and have dropped league points only against Neom and Al-Kholood; Al-Riyadh have lost four of their last six and concede 2.29 a game. Two of the last three meetings were draws. No team news or referee found.",
+        "expect": "Al-Hilal are 88% favourites and should control it, with 0-3 or 0-2 the likeliest scores and most of the corners theirs (about 7 of 11.6). The result price is short and holds no edge."
+      },
+      "preview": "Leaders Al-Hilal score 2.86 and concede 0.86 a game and have dropped league points only against Neom and Al-Kholood; Al-Riyadh have lost four of their last six and concede 2.29 a game. Two of the last three meetings were draws. No team news or referee found.\nThe numbers: Pinnacle has Al-Riyadh 4%, draw 7%, Al Hilal 88% (22.94/12.92/1.084). The model's own view (the bar above) is 3%/9%/88%; anchored to the price, which is what the picks use, 4%/8%/88%. Expected goals 0.59 to 3.35; likeliest scores 0-3 (12%), 0-2 (11%), 0-4 (10%).\nGoals: over 2.5 71% (price 1.288, fair 1.41), under 3.5 47%, both teams to score 40% (price 2.38). Corners: about 11.6 expected (Al-Riyadh 4.6, Al Hilal 7.0), over 11.5 46%. Cards: about 3.7 expected, over 4.5 32%.\nWhat to expect: Al-Hilal are 88% favourites and should control it, with 0-3 or 0-2 the likeliest scores and most of the corners theirs (about 7 of 11.6). The result price is short and holds no edge.\nWhat to aim for: lean most corners: Al Hilal 65% (no price yet, fair 1.53); lean Over 2.5 cards 64% (no price yet, fair 1.56); likeliest single pick for accumulators Over 9.5 corners 62% (price 1.512; worth backing from 1.63); bet builder Al Hilal to win + Over 1.5 goals + BTTS: No 47% (fair 2.12).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "tra-koc",
+      "competition": "Super Lig (Turkiye)",
+      "kickoff": "2026-12-21T17:00:00.000Z",
+      "home": {
+        "name": "Trabzonspor",
+        "short": "Trabzonspor"
+      },
+      "away": {
+        "name": "Kocaelispor",
+        "short": "Kocaelispor"
+      },
+      "context": "Trabzonspor have won 12 of their last 14 (2.13 scored, 0.73 conceded a game) but lost 1-3 at home to Fenerbahce last time; Kocaelispor have won six of nine. No team news found; lineups pending. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
+      "odds": {
+        "h": 1.48,
+        "d": 4.67,
+        "a": 6.1,
+        "ou": {
+          "1.5": [
+            1.191,
+            4.65
+          ],
+          "2.5": [
+            1.606,
+            2.34
+          ],
+          "3.5": [
+            2.53,
+            1.529
+          ],
+          "4.5": [
+            4.54,
+            1.198
+          ]
+        },
+        "btts": [
+          1.71,
+          2.04
+        ],
+        "ou1h": {
+          "1.5": [
+            2.39,
+            1.555
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.14,
+            5
+          ],
+          "1.5": [
+            1.78,
+            1.94
+          ],
+          "2.5": [
+            3.59,
+            1.25
+          ]
+        },
+        "ah": [
+          {
+            "line": -1.5,
+            "home": 2.33,
+            "away": 1.628
+          },
+          {
+            "line": -1,
+            "home": 1.775,
+            "away": 2.09
+          },
+          {
+            "line": -0.5,
+            "home": 1.467,
+            "away": 2.71
+          }
+        ],
+        "corners": {
+          "8.5": [
+            1.51,
+            2.43
+          ],
+          "9.5": [
+            1.892,
+            1.909
+          ],
+          "10.5": [
+            2.38,
+            1.534
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-21 02:00 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 1.48,
+          "d": 4.55,
+          "a": 6,
+          "ou": {
+            "1.5": [
+              1.16,
+              4.75
+            ],
+            "2.5": [
+              1.56,
+              2.3
+            ],
+            "3.5": [
+              2.47,
+              1.49
+            ],
+            "4.5": [
+              4.5,
+              1.17
+            ],
+            "5.5": [
+              9.1,
+              1.03
+            ]
+          },
+          "btts": [
+            1.71,
+            2.04
+          ],
+          "ou1h": {
+            "0.5": [
+              1.28,
+              3.45
+            ],
+            "1.5": [
+              2.37,
+              1.52
+            ],
+            "2.5": [
+              5.85,
+              1.1
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.14,
+              5
+            ],
+            "1.5": [
+              1.78,
+              1.94
+            ],
+            "2.5": [
+              3.59,
+              1.25
+            ]
+          },
+          "text": "1X2 1.48/4.55/6, O/U 2.5 1.56/2.3"
+        }
+      },
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Trabzonspor won 12 of their last 14 and the last four meetings; Kocaelispor won six of their last nine, beating Genclerbirligi 2-1 last round.",
+          "src": "RatingBet preview (21 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-21 02:00 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Trabzonspor, Kocaelispor: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "RatingBet: Trabzonspor v Kocaelispor preview",
+          "url": "https://ratingbet.com/predictions/trabzonspor-vs-kocaelispor-prediction-team-news-lineups-expert-analysis-december-21-2026/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.85,
+          "ga": 0.95,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.1,
+          "ga": 0.95,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2.13,
+          "ga": 0.73,
+          "corners": 5.18,
+          "fouls": 10.4,
+          "shots": 14.65,
+          "sot": 5.7
+        },
+        "away": {
+          "gf": 1.33,
+          "ga": 0.93,
+          "corners": 3.86,
+          "fouls": 13.85,
+          "shots": 12.2,
+          "sot": 3.85
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.6,
+          "redsPg": 0.1
+        },
+        "away": {
+          "yellowsPg": 2.5,
+          "redsPg": 0.05
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "André Onana",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.07,
+            "mins": 1350
+          },
+          {
+            "name": "Stefan Savic",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 8,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.57,
+            "sot90": 0.29,
+            "fouls90": 1.14,
+            "tackles90": 0.86,
+            "mins": 1259
+          },
+          {
+            "name": "Wagner Pina",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 5,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 0.38,
+            "sot90": 0.15,
+            "fouls90": 1.06,
+            "tackles90": 1.59,
+            "mins": 1189
+          },
+          {
+            "name": "Chibuike Nwaiwu",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 10,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.72,
+            "sot90": 0.29,
+            "fouls90": 0.86,
+            "tackles90": 1.72,
+            "mins": 1253
+          },
+          {
+            "name": "Fabinho",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.43,
+            "sot90": 0.09,
+            "fouls90": 1.71,
+            "tackles90": 2.74,
+            "mins": 1051
+          },
+          {
+            "name": "Ernest Muçi",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 43,
+            "goals": 4,
+            "assists": 6,
+            "shots90": 3.75,
+            "sot90": 1.57,
+            "fouls90": 0.7,
+            "tackles90": 1.66,
+            "mins": 1031
+          },
+          {
+            "name": "Mohamed Salah",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 38,
+            "goals": 11,
+            "assists": 4,
+            "shots90": 2.78,
+            "sot90": 1.46,
+            "fouls90": 0.73,
+            "tackles90": 0.37,
+            "mins": 1232
+          },
+          {
+            "name": "Paul Onuachu",
+            "pos": "FW",
+            "start": 0.72,
+            "shots": 25,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 2.6,
+            "sot90": 0.63,
+            "fouls90": 1.35,
+            "tackles90": 0.63,
+            "mins": 864
+          },
+          {
+            "name": "Mustafa Eskihellac",
+            "pos": "DF",
+            "start": 0.65,
+            "shots": 11,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.23,
+            "sot90": 0.34,
+            "fouls90": 1.12,
+            "tackles90": 1.57,
+            "mins": 805
+          },
+          {
+            "name": "Noah Saviolo",
+            "pos": "FW",
+            "start": 0.65,
+            "shots": 20,
+            "goals": 2,
+            "assists": 2,
+            "shots90": 2.43,
+            "sot90": 1.34,
+            "fouls90": 0.73,
+            "tackles90": 0.61,
+            "mins": 741
+          },
+          {
+            "name": "Sidny Lopes Cabral",
+            "pos": "DF",
+            "start": 0.58,
+            "shots": 15,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.58,
+            "sot90": 0.32,
+            "fouls90": 1.05,
+            "tackles90": 1.89,
+            "mins": 856
+          },
+          {
+            "name": "Ozan Tufan",
+            "pos": "MF",
+            "start": 0.58,
+            "shots": 16,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 1.93,
+            "sot90": 0.6,
+            "fouls90": 0.72,
+            "tackles90": 1.93,
+            "mins": 745
+          },
+          {
+            "name": "Aral Simsir",
+            "pos": "MF",
+            "start": 0.52,
+            "shots": 8,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.24,
+            "sot90": 0.62,
+            "fouls90": 0.16,
+            "tackles90": 0.93,
+            "mins": 580
+          },
+          {
+            "name": "Melih Kabasakal",
+            "pos": "MF",
+            "start": 0.45,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0.17,
+            "fouls90": 1.49,
+            "tackles90": 3.32,
+            "mins": 542
+          },
+          {
+            "name": "Franculino Djú",
+            "pos": "FW",
+            "start": 0.32,
+            "shots": 12,
+            "goals": 4,
+            "assists": 2,
+            "shots90": 2.88,
+            "sot90": 2.16,
+            "fouls90": 1.2,
+            "tackles90": 0.72,
+            "mins": 375
+          },
+          {
+            "name": "Metehan Mimaroglu",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "mins": 122
+          },
+          {
+            "name": "Ali Habesoglu",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 3,
+            "goals": 1,
+            "assists": 0,
+            "mins": 94
+          }
+        ],
+        "away": [
+          {
+            "name": "Serhat Öztasdelen",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.07,
+            "mins": 1260
+          },
+          {
+            "name": "Anfernee Dijksteel",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.15,
+            "sot90": 0.08,
+            "fouls90": 0.62,
+            "tackles90": 2.38,
+            "mins": 1170
+          },
+          {
+            "name": "Berkan Kutlu",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 30,
+            "goals": 6,
+            "assists": 2,
+            "shots90": 2.27,
+            "sot90": 0.91,
+            "fouls90": 0.83,
+            "tackles90": 1.82,
+            "mins": 1188
+          },
+          {
+            "name": "Gonçalo Santos Sousa",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 14,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.29,
+            "sot90": 0.46,
+            "fouls90": 0.74,
+            "tackles90": 2.21,
+            "mins": 976
+          },
+          {
+            "name": "Ugur Kaan Yildiz",
+            "pos": "DF",
+            "start": 0.84,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.46,
+            "sot90": 0.18,
+            "fouls90": 1.11,
+            "tackles90": 1.2,
+            "mins": 976
+          },
+          {
+            "name": "Show",
+            "pos": "MF",
+            "start": 0.84,
+            "shots": 10,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.99,
+            "sot90": 0.1,
+            "fouls90": 3.18,
+            "tackles90": 2.09,
+            "mins": 906
+          },
+          {
+            "name": "Mahamadou Susoho",
+            "pos": "MF",
+            "start": 0.84,
+            "shots": 14,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.38,
+            "sot90": 0.3,
+            "fouls90": 1.48,
+            "tackles90": 2.07,
+            "mins": 914
+          },
+          {
+            "name": "Daniel Agyei",
+            "pos": "FW",
+            "start": 0.76,
+            "shots": 19,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.15,
+            "sot90": 1.36,
+            "fouls90": 1.36,
+            "tackles90": 1.36,
+            "mins": 794
+          },
+          {
+            "name": "Makana Baku",
+            "pos": "MF",
+            "start": 0.69,
+            "shots": 18,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.07,
+            "sot90": 0.81,
+            "fouls90": 0.81,
+            "tackles90": 0.92,
+            "mins": 782
+          },
+          {
+            "name": "Emir Ortakaya",
+            "pos": "DF",
+            "start": 0.62,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.47,
+            "sot90": 0.24,
+            "fouls90": 0.83,
+            "tackles90": 1.54,
+            "mins": 761
+          },
+          {
+            "name": "Florian Ayé",
+            "pos": "FW",
+            "start": 0.55,
+            "shots": 15,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 2.1,
+            "sot90": 0.56,
+            "fouls90": 0.98,
+            "tackles90": 0.7,
+            "mins": 644
+          },
+          {
+            "name": "Rigoberto Rivas",
+            "pos": "FW",
+            "start": 0.55,
+            "shots": 10,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.39,
+            "sot90": 0.56,
+            "fouls90": 2.23,
+            "tackles90": 2.37,
+            "mins": 646
+          },
+          {
+            "name": "Massadio Haidara",
+            "pos": "DF",
+            "start": 0.48,
+            "shots": 5,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.95,
+            "sot90": 0.38,
+            "fouls90": 0.76,
+            "tackles90": 2.09,
+            "mins": 474
+          },
+          {
+            "name": "Matej Maglica",
+            "pos": "DF",
+            "start": 0.48,
+            "shots": 7,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.1,
+            "sot90": 0.31,
+            "fouls90": 1.88,
+            "tackles90": 1.73,
+            "mins": 573
+          },
+          {
+            "name": "Tayfur Bingöl",
+            "pos": "DF",
+            "start": 0.41,
+            "shots": 9,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.77,
+            "sot90": 0.2,
+            "fouls90": 1.18,
+            "tackles90": 1.57,
+            "mins": 458
+          },
+          {
+            "name": "Tanguy Zoukrou",
+            "pos": "DF",
+            "start": 0.41,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.22,
+            "sot90": 0,
+            "fouls90": 1.73,
+            "tackles90": 1.3,
+            "mins": 416
+          },
+          {
+            "name": "Metehan Altunbas",
+            "pos": "FW",
+            "start": 0.26,
+            "shots": 12,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.45,
+            "sot90": 1.22,
+            "fouls90": 1.84,
+            "tackles90": 1.22,
+            "mins": 441
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 228,
+          "goals": 32,
+          "assists": 26
+        },
+        "away": {
+          "shots": 182,
+          "goals": 18,
+          "assists": 10
+        }
+      },
+      "previewNotes": {
+        "stakes": "Trabzonspor have won 12 of their last 14 (2.13 scored, 0.73 conceded a game) and the last four meetings, though Fenerbahce won 3-1 in Trabzon last round. Kocaelispor have won six of nine and beat Genclerbirligi 2-1 last time; only a third of Trabzonspor's games have had both teams scoring. No team news or referee found.",
+        "expect": "Trabzonspor are 63% favourites and should win at home, most likely 1-0 or 2-0; Kocaelispor’s good run keeps over 2.5 goals only a little better than even (57%)."
+      },
+      "preview": "Trabzonspor have won 12 of their last 14 (2.13 scored, 0.73 conceded a game) and the last four meetings, though Fenerbahce won 3-1 in Trabzon last round. Kocaelispor have won six of nine and beat Genclerbirligi 2-1 last time; only a third of Trabzonspor's games have had both teams scoring. No team news or referee found.\nThe numbers: Pinnacle has Trabzonspor 64%, draw 20%, Kocaelispor 16% (1.48/4.67/6.1). The model's own view (the bar above) is 61%/23%/16%; anchored to the price, which is what the picks use, 63%/21%/16%. Expected goals 1.96 to 0.91; likeliest scores 1-0 (11%), 2-0 (11%), 1-1 (10%).\nGoals: over 2.5 57% (price 1.606, fair 1.74), under 3.5 62%, both teams to score 54% (price 1.71). Corners: about 10.1 expected (Trabzonspor 5.8, Kocaelispor 4.2), over 10.5 42%. Cards: about 4.1 expected, over 4.5 39%.\nWhat to expect: Trabzonspor are 63% favourites and should win at home, most likely 1-0 or 2-0; Kocaelispor’s good run keeps over 2.5 goals only a little better than even (57%).\nWhat to aim for: likeliest single pick for accumulators Trabzonspor to win 63% (price 1.48; worth backing from 1.6); bet builder Trabzonspor to win + Over 1.5 goals 51% (fair 1.97).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "ali-als",
+      "competition": "Saudi Pro League (Saudi Arabia)",
+      "kickoff": "2026-12-21T17:00:00.000Z",
+      "home": {
+        "name": "Al-Ittihad Club",
+        "short": "Al-Ittihad"
+      },
+      "away": {
+        "name": "Al-Shabab FC (SA)",
+        "short": "Al-Shabab"
+      },
+      "context": "Fifth-placed Al-Ittihad are winless in three; Al-Shabab have won five of six. No team news found; lineups pending. Form is season goals per game from RatingBet's preview (football-data.co.uk has no files for this league).",
+      "odds": {
+        "h": 2.13,
+        "d": 3.9,
+        "a": 3.06,
+        "ou": {
+          "0.5": [
+            1.039,
+            13.36
+          ],
+          "1.5": [
+            1.145,
+            5.42
+          ],
+          "2.5": [
+            1.49,
+            2.58
+          ],
+          "3.5": [
+            2.22,
+            1.662
+          ],
+          "4.5": [
+            3.68,
+            1.269
+          ],
+          "5.5": [
+            6.77,
+            1.102
+          ]
+        },
+        "btts": [
+          1.438,
+          2.77
+        ],
+        "ou1h": {
+          "0.5": [
+            1.232,
+            3.96
+          ],
+          "1.5": [
+            2.18,
+            1.649
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.12,
+            5.6
+          ],
+          "1.5": [
+            1.67,
+            2.12
+          ],
+          "2.5": [
+            3.19,
+            1.32
+          ]
+        },
+        "ah": [
+          {
+            "line": -0.5,
+            "home": 2.12,
+            "away": 1.735
+          },
+          {
+            "line": 0,
+            "home": 1.613,
+            "away": 2.34
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.625,
+            2.24
+          ],
+          "10.5": [
+            1.97,
+            1.819
+          ],
+          "11.5": [
+            2.47,
+            1.518
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-21 02:00 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 2.12,
+          "d": 3.79,
+          "a": 2.99,
+          "ou": {
+            "1.5": [
+              1.12,
+              5.6
+            ],
+            "2.5": [
+              1.46,
+              2.61
+            ],
+            "3.5": [
+              2.2,
+              1.63
+            ],
+            "4.5": [
+              3.77,
+              1.24
+            ],
+            "5.5": [
+              7.3,
+              1.07
+            ]
+          },
+          "btts": [
+            1.44,
+            2.7
+          ],
+          "ou1h": {
+            "0.5": [
+              1.25,
+              3.8
+            ],
+            "1.5": [
+              2.2,
+              1.62
+            ],
+            "2.5": [
+              5.1,
+              1.13
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.12,
+              5.6
+            ],
+            "1.5": [
+              1.67,
+              2.12
+            ],
+            "2.5": [
+              3.19,
+              1.32
+            ]
+          },
+          "text": "1X2 2.12/3.79/2.99, O/U 2.5 1.46/2.61"
+        }
+      },
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Al-Ittihad drew with Al-Khaleej and Al-Ahli and lost to Al-Wasl in the AFC Champions League; Al-Shabab won five of six. Al-Shabab won 3-2 in Jeddah in May after five straight Ittihad wins.",
+          "src": "RatingBet preview (21 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-21 02:00 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "RatingBet: Al-Ittihad v Al-Shabab preview",
+          "url": "https://ratingbet.com/predictions/al-ittihad-vs-al-shabab-prediction-team-news-lineups-expert-analysis-december-21-2026/"
+        }
+      ],
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Predrag Rajkovic",
+            "pos": "GK",
+            "start": 0.9,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1080
+          },
+          {
+            "name": "Danilo Pereira",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 12,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.03,
+            "sot90": 0.09,
+            "fouls90": 0.52,
+            "tackles90": 0.69,
+            "mins": 1048
+          },
+          {
+            "name": "Abdi Faris",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 10,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.82,
+            "sot90": 0.41,
+            "fouls90": 1.98,
+            "tackles90": 2.06,
+            "mins": 1091
+          },
+          {
+            "name": "Houssem Aouar",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 24,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 2.07,
+            "sot90": 0.77,
+            "fouls90": 1.29,
+            "tackles90": 1.38,
+            "mins": 1046
+          },
+          {
+            "name": "Steven Bergwijn",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 31,
+            "goals": 6,
+            "assists": 1,
+            "shots90": 3.11,
+            "sot90": 1.61,
+            "fouls90": 0.9,
+            "tackles90": 0.6,
+            "mins": 897
+          },
+          {
+            "name": "Dion Lopy",
+            "pos": "MF",
+            "start": 0.76,
+            "shots": 12,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.26,
+            "sot90": 0.42,
+            "fouls90": 1.68,
+            "tackles90": 2.42,
+            "mins": 857
+          },
+          {
+            "name": "Muhannad Al-Shanqiti",
+            "pos": "DF",
+            "start": 0.62,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.41,
+            "sot90": 0,
+            "fouls90": 1.1,
+            "tackles90": 2.6,
+            "mins": 657
+          },
+          {
+            "name": "Mukhtar Ali",
+            "pos": "MF",
+            "start": 0.62,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.58,
+            "sot90": 0.14,
+            "fouls90": 0.87,
+            "tackles90": 2.75,
+            "mins": 621
+          },
+          {
+            "name": "Youssef En-Nesyri",
+            "pos": "FW",
+            "start": 0.62,
+            "shots": 33,
+            "goals": 10,
+            "assists": 0,
+            "shots90": 3.83,
+            "sot90": 1.51,
+            "fouls90": 0.58,
+            "tackles90": 1.04,
+            "mins": 776
+          },
+          {
+            "name": "George Ilenikhena",
+            "pos": "FW",
+            "start": 0.62,
+            "shots": 23,
+            "goals": 6,
+            "assists": 4,
+            "shots90": 3.7,
+            "sot90": 1.77,
+            "fouls90": 0.96,
+            "tackles90": 0.16,
+            "mins": 560
+          },
+          {
+            "name": "Ahmed Al Ghamdi",
+            "pos": "FW",
+            "start": 0.55,
+            "shots": 7,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.88,
+            "sot90": 0.13,
+            "fouls90": 1.39,
+            "tackles90": 2.65,
+            "mins": 712
+          },
+          {
+            "name": "Marwan Al-Sahafi",
+            "pos": "FW",
+            "start": 0.48,
+            "shots": 10,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.72,
+            "sot90": 0.17,
+            "fouls90": 0.86,
+            "tackles90": 0.86,
+            "mins": 522
+          },
+          {
+            "name": "Hassan Kadish",
+            "pos": "DF",
+            "start": 0.41,
+            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.17,
+            "sot90": 0,
+            "fouls90": 0.69,
+            "tackles90": 1.21,
+            "mins": 522
+          },
+          {
+            "name": "Jan-Carlo Simic",
+            "pos": "DF",
+            "start": 0.41,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.82,
+            "sot90": 0,
+            "fouls90": 1.22,
+            "tackles90": 2.24,
+            "mins": 441
+          },
+          {
+            "name": "Richard Ríos",
+            "pos": "MF",
+            "start": 0.41,
+            "shots": 7,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 2.13,
+            "sot90": 0.3,
+            "fouls90": 2.13,
+            "tackles90": 1.82,
+            "mins": 296
+          },
+          {
+            "name": "Saad Al Mosa",
+            "pos": "DF",
+            "start": 0.34,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.74,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 2.21,
+            "mins": 244
+          },
+          {
+            "name": "Georginio Wijnaldum",
+            "pos": "MF",
+            "start": 0.34,
+            "shots": 7,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.69,
+            "sot90": 0.24,
+            "fouls90": 0.24,
+            "tackles90": 0.97,
+            "mins": 372
+          },
+          {
+            "name": "Ahmed Al-Julaydan",
+            "pos": "DF",
+            "start": 0.26,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.31,
+            "sot90": 0,
+            "fouls90": 0.62,
+            "tackles90": 2.47,
+            "mins": 292
+          }
+        ],
+        "away": [
+          {
+            "name": "Tin Jedvaj",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.28,
+            "sot90": 0.09,
+            "fouls90": 0.37,
+            "tackles90": 0.94,
+            "mins": 962
+          },
+          {
+            "name": "Mohammed Al Thani",
+            "pos": "DF",
+            "start": 0.9,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.3,
+            "sot90": 0,
+            "fouls90": 0.71,
+            "tackles90": 2.44,
+            "mins": 886
+          },
+          {
+            "name": "Josh Brownhill",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 23,
+            "goals": 4,
+            "assists": 2,
+            "shots90": 1.79,
+            "sot90": 0.7,
+            "fouls90": 1.32,
+            "tackles90": 2.02,
+            "mins": 1156
+          },
+          {
+            "name": "Yacine Adli",
+            "pos": "MF",
+            "start": 0.9,
+            "shots": 22,
+            "goals": 0,
+            "assists": 3,
+            "shots90": 1.74,
+            "sot90": 0.24,
+            "fouls90": 0.79,
+            "tackles90": 1.43,
+            "mins": 1136
+          },
+          {
+            "name": "Roger Martínez",
+            "pos": "FW",
+            "start": 0.9,
+            "shots": 35,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 3.4,
+            "sot90": 1.46,
+            "fouls90": 0.58,
+            "tackles90": 0.87,
+            "mins": 927
+          },
+          {
+            "name": "Mory Diaw",
+            "pos": "GK",
+            "start": 0.82,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 900
+          },
+          {
+            "name": "Dhari Al Anazi",
+            "pos": "DF",
+            "start": 0.82,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.2,
+            "sot90": 0,
+            "fouls90": 1.69,
+            "tackles90": 1.4,
+            "mins": 903
+          },
+          {
+            "name": "Yannick Carrasco",
+            "pos": "MF",
+            "start": 0.82,
+            "shots": 37,
+            "goals": 7,
+            "assists": 1,
+            "shots90": 3.7,
+            "sot90": 1.9,
+            "fouls90": 0.9,
+            "tackles90": 0.2,
+            "mins": 900
+          },
+          {
+            "name": "Mamadou Barry",
+            "pos": "DF",
+            "start": 0.74,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.87,
+            "sot90": 0.11,
+            "fouls90": 0.76,
+            "tackles90": 1.09,
+            "mins": 829
+          },
+          {
+            "name": "Daniel Podence",
+            "pos": "FW",
+            "start": 0.67,
+            "shots": 7,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.4,
+            "sot90": 0.6,
+            "fouls90": 1.8,
+            "tackles90": 0.4,
+            "mins": 451
+          },
+          {
+            "name": "Ricardo Mathias",
+            "pos": "FW",
+            "start": 0.59,
+            "shots": 20,
+            "goals": 4,
+            "assists": 1,
+            "shots90": 2.87,
+            "sot90": 1.29,
+            "fouls90": 1.15,
+            "tackles90": 0.43,
+            "mins": 628
+          },
+          {
+            "name": "Hammam Al-Hammami",
+            "pos": "FW",
+            "start": 0.51,
+            "shots": 14,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.18,
+            "sot90": 0.78,
+            "fouls90": 0.62,
+            "tackles90": 1.71,
+            "mins": 579
+          },
+          {
+            "name": "Ali Al-Bulayhi",
+            "pos": "DF",
+            "start": 0.43,
+            "shots": 4,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 0.89,
+            "sot90": 0.44,
+            "fouls90": 1.33,
+            "tackles90": 0,
+            "mins": 405
+          },
+          {
+            "name": "Mohammed Al Mahasna",
+            "pos": "GK",
+            "start": 0.28,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.33,
+            "mins": 270
+          },
+          {
+            "name": "Abdullah Saeed",
+            "pos": "FW",
+            "start": 0.28,
+            "shots": 8,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.84,
+            "sot90": 0.92,
+            "fouls90": 1.38,
+            "tackles90": 2.98,
+            "mins": 392
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 197,
+          "goals": 25,
+          "assists": 15
+        },
+        "away": {
+          "shots": 200,
+          "goals": 22,
+          "assists": 10
+        }
+      },
+      "form20": {
+        "home": {
+          "gf": 1.79,
+          "ga": 1,
+          "games": 14
+        },
+        "away": {
+          "gf": 1.64,
+          "ga": 1.21,
+          "games": 14
+        }
+      },
+      "previewNotes": {
+        "stakes": "Fifth-placed Al-Ittihad are winless in three (draws with Al-Khaleej and Al-Ahli, a defeat to Al-Wasl in Asia); Al-Shabab have won five of their last six. Both teams scored in 71% of Ittihad's games. Shabab ended a run of five straight Ittihad wins in the fixture with a 3-2 win in Jeddah in May. No team news or referee found.",
+        "expect": "An open game between two sides who both score: both teams to score is 66% and 1-1 or 2-1 the likeliest scores. Ittihad’s poor run and Shabab’s good one are already in a near-even price."
+      },
+      "preview": "Fifth-placed Al-Ittihad are winless in three (draws with Al-Khaleej and Al-Ahli, a defeat to Al-Wasl in Asia); Al-Shabab have won five of their last six. Both teams scored in 71% of Ittihad's games. Shabab ended a run of five straight Ittihad wins in the fixture with a 3-2 win in Jeddah in May. No team news or referee found.\nThe numbers: Pinnacle has Al-Ittihad 45%, draw 24%, Al-Shabab 31% (2.13/3.9/3.06). The model's own view (the bar above) is 46%/24%/30%; anchored to the price, which is what the picks use, 45%/24%/31%. Expected goals 1.77 to 1.40; likeliest scores 1-1 (10%), 2-1 (9%), 1-0 (7%).\nGoals: over 2.5 61% (price 1.49, fair 1.63), under 3.5 57%, both teams to score 66% (price 1.438). Corners: about 11.0 expected (Al-Ittihad 6.0, Al-Shabab 5.0), over 11.5 42%. Cards: about 4.1 expected, over 4.5 39%.\nWhat to expect: An open game between two sides who both score: both teams to score is 66% and 1-1 or 2-1 the likeliest scores. Ittihad’s poor run and Shabab’s good one are already in a near-even price.\nWhat to aim for: likeliest single pick for accumulators Both teams to score 66% (price 1.438; worth backing from 1.53); bet builder Over 2.5 goals + Both teams to score 52% (fair 1.92).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "csu-asc",
+      "competition": "Superliga (Romania)",
+      "kickoff": "2026-12-21T18:00:00.000Z",
+      "home": {
+        "name": "CS Universitatea Craiova",
+        "short": "U Craiova"
+      },
+      "away": {
+        "name": "ASC Otelul Galati",
+        "short": "Otelul"
+      },
+      "context": "Champions Craiova, among the leaders (2.44 scored, 0.77 conceded a game), host Otelul (1.11 and 1.61). No team news found; lineups pending. Form is season goals per game from RatingBet's preview (football-data.co.uk has no files for this league).",
+      "odds": {
+        "h": 1.277,
+        "d": 5.51,
+        "a": 9.83,
+        "ou": {
+          "0.5": [
+            1.038,
+            13.51
+          ],
+          "1.5": [
+            1.226,
+            4.1
+          ],
+          "2.5": [
+            1.74,
+            2.09
+          ],
+          "3.5": [
+            2.91,
+            1.398
+          ],
+          "4.5": [
+            5.6,
+            1.137
+          ]
+        },
+        "btts": [
+          2.32,
+          1.598
+        ],
+        "ou1h": {
+          "0.5": [
+            1.324,
+            3.25
+          ],
+          "1.5": [
+            2.64,
+            1.458
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.18,
+            4.25
+          ],
+          "1.5": [
+            1.98,
+            1.74
+          ],
+          "2.5": [
+            4.35,
+            1.18
+          ]
+        },
+        "ah": [
+          {
+            "line": -2,
+            "home": 2.62,
+            "away": 1.495
+          },
+          {
+            "line": -1.5,
+            "home": 1.877,
+            "away": 1.961
+          },
+          {
+            "line": -1,
+            "home": 1.42,
+            "away": 2.89
+          }
+        ],
+        "corners": {
+          "8.5": [
+            1.694,
+            2.08
+          ],
+          "9.5": [
+            2.12,
+            1.666
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-21 02:00 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 1.44,
+          "d": 4.2,
+          "a": 7,
+          "ou": {
+            "0.5": [
+              1.01,
+              12.2
+            ],
+            "1.5": [
+              1.22,
+              3.81
+            ],
+            "2.5": [
+              1.77,
+              1.95
+            ],
+            "3.5": [
+              3.03,
+              1.33
+            ],
+            "4.5": [
+              5.95,
+              1.09
+            ]
+          },
+          "btts": [
+            2.05,
+            1.68
+          ],
+          "ou1h": {
+            "0.5": [
+              1.35,
+              3.01
+            ],
+            "1.5": [
+              2.72,
+              1.4
+            ],
+            "2.5": [
+              7.35,
+              1.05
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.18,
+              4.25
+            ],
+            "1.5": [
+              1.98,
+              1.74
+            ],
+            "2.5": [
+              4.35,
+              1.18
+            ]
+          },
+          "text": "1X2 1.44/4.2/7, O/U 2.5 1.77/1.95"
+        }
+      },
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Craiova have lost only once in their last eleven rounds; Otelul have won twice since the autumn, both in their last three rounds.",
+          "src": "RatingBet preview (21 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-21 02:00 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "RatingBet: Universitatea Craiova v Otelul preview",
+          "url": "https://ratingbet.com/predictions/universitatea-craiova-vs-oelul-prediction-team-news-lineups-expert-analysis-december-21-2026/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 2.44,
+          "ga": 0.77,
+          "games": 18
+        },
+        "away": {
+          "gf": 1.11,
+          "ga": 1.61,
+          "games": 18
+        }
+      },
+      "previewNotes": {
+        "stakes": "Champions Craiova are among the leaders, scoring 2.44 and conceding 0.77 a game, and have lost only once in eleven rounds. Otelul (1.11 scored, 1.61 conceded) have won twice since the autumn, both in their last three rounds; both teams scored in 61% of their games. No team news or referee found.",
+        "expect": "Craiova are 74% favourites and should win comfortably, most likely 2-0 or 1-0, and take most of the corners; a Craiova clean sheet is likelier than both teams scoring (41%)."
+      },
+      "preview": "Champions Craiova are among the leaders, scoring 2.44 and conceding 0.77 a game, and have lost only once in eleven rounds. Otelul (1.11 scored, 1.61 conceded) have won twice since the autumn, both in their last three rounds; both teams scored in 61% of their games. No team news or referee found.\nThe numbers: Pinnacle has U Craiova 73%, draw 17%, Otelul 10% (1.277/5.51/9.83). The model's own view (the bar above) is 75%/17%/8%; anchored to the price, which is what the picks use, 74%/17%/9%. Expected goals 2.35 to 0.64; likeliest scores 2-0 (14%), 1-0 (12%), 3-0 (11%).\nGoals: over 2.5 55% (price 1.74, fair 1.83), under 3.5 65%, both teams to score 41% (price 2.32). Corners: about 9.4 expected (U Craiova 5.8, Otelul 3.6), over 9.5 44%. Cards: about 3.8 expected, over 4.5 34%.\nWhat to expect: Craiova are 74% favourites and should win comfortably, most likely 2-0 or 1-0, and take most of the corners; a Craiova clean sheet is likelier than both teams scoring (41%).\nWhat to aim for: lean most corners: U Craiova 66% (no price yet, fair 1.51); likeliest single pick for accumulators U Craiova to win 74% (price 1.277; worth backing from 1.37); bet builder U Craiova to win + Over 2.5 goals 50% (fair 2.00).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "ath-rea",
+      "competition": "LaLiga (Spain)",
+      "kickoff": "2026-12-21T20:00:00.000Z",
+      "home": {
+        "name": "Athletic Bilbao",
+        "short": "Athletic"
+      },
+      "away": {
+        "name": "Real Betis Seville",
+        "short": "Betis"
+      },
+      "context": "Athletic (8th, 24 pts, 26-17 in 16) host fourth-placed Betis (31 pts, 28-23). Predicted XIs and absences from Rotowire (21 Dec); referee Jesús Gil Manzano (first official listed by LaLiga). Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
+      "odds": {
+        "h": 1.917,
+        "d": 3.96,
+        "a": 3.87,
+        "ou": {
+          "0.5": [
+            1.045,
+            14.66
+          ],
+          "2.5": [
+            1.714,
+            2.22
+          ],
+          "3.5": [
+            2.81,
+            1.46
+          ]
+        },
+        "btts": [
+          1.641,
+          2.33
+        ],
+        "corners": {
+          "9.5": [
+            1.598,
+            2.29
+          ],
+          "10.5": [
+            1.99,
+            1.84
+          ],
+          "11.5": [
+            2.51,
+            1.502
+          ]
+        },
+        "ou1h": {
+          "0.5": [
+            1.319,
+            3.45
+          ],
+          "1.5": [
+            2.56,
+            1.52
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.18,
+            4.8
+          ],
+          "1.5": [
+            1.89,
+            1.91
+          ],
+          "2.5": [
+            3.92,
+            1.25
+          ]
+        },
+        "ah": [
+          {
+            "line": -1,
+            "home": 2.71,
+            "away": 1.51
+          },
+          {
+            "line": -0.5,
+            "home": 1.925,
+            "away": 1.98
+          },
+          {
+            "line": 0,
+            "home": 1.448,
+            "away": 2.93
+          }
+        ],
+        "book": "Pinnacle via OddsPapi, 2026-12-21 02:00 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 1.91,
+          "d": 3.79,
+          "a": 3.79,
+          "ou": {
+            "0.5": [
+              1.02,
+              14.5
+            ],
+            "1.5": [
+              1.21,
+              4.45
+            ],
+            "2.5": [
+              1.68,
+              2.2
+            ],
+            "3.5": [
+              2.74,
+              1.46
+            ],
+            "4.5": [
+              5.1,
+              1.17
+            ],
+            "5.5": [
+              10.6,
+              1.05
+            ]
+          },
+          "btts": [
+            1.64,
+            2.3
+          ],
+          "corners": {
+            "10.5": [
+              1.88,
+              1.76
+            ]
+          },
+          "ou1h": {
+            "0.5": [
+              1.35,
+              3.33
+            ],
+            "1.5": [
+              2.55,
+              1.5
+            ],
+            "2.5": [
+              6.6,
+              1.1
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.18,
+              4.8
+            ],
+            "1.5": [
+              1.89,
+              1.91
+            ],
+            "2.5": [
+              3.92,
+              1.25
+            ]
+          },
+          "text": "1X2 1.91/3.79/3.79, O/U 2.5 1.68/2.2"
+        }
+      },
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Athletic 8th (24 pts, 6-6-4, 26-17), Betis 4th (31 pts, 9-4-3, 28-23).",
+          "src": "laliga.com match page"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Yeray Alvarez, Unai Egiluz, Gorka Guruzeta.",
+          "src": "Rotowire La Liga lineups (21 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Ceballos, Antony, Fornals, Lo Celso, V. Gomez.",
+          "src": "Rotowire La Liga lineups (21 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "predicted",
+        "source": "Rotowire predicted lineups (21 Dec)",
+        "home": {
+          "xi": [
+            "Unai Simon",
+            "Jesus Areso",
+            "Aitor Paredes",
+            "Aymeric Laporte",
+            "Yuri Berchiche",
+            "Mikel Ruiz de Galarreta",
+            "Benat Gerenabarrena",
+            "Alex Berenguer",
+            "Oihan Sancet",
+            "Nico Williams",
+            "Inaki Williams"
+          ]
+        },
+        "away": {
+          "xi": [
+            "Alvaro Valles",
+            "Hector Bellerin",
+            "Marc Bartra",
+            "Natan",
+            "Fran Garcia",
+            "Marc Roca",
+            "N. Deossa",
+            "Rodrigo Riquelme",
+            "Isco",
+            "Abde Ezzalzouli",
+            "Cucho Hernandez"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-21 02:00 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Ath Bilbao, Betis: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
+          "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "Rotowire La Liga predicted lineups (21 Dec)",
+          "url": "https://www.rotowire.com/soccer/lineups.php?league=LIGA"
+        },
+        {
+          "title": "LaLiga: Athletic Club v Real Betis match page",
+          "url": "https://www.laliga.com/en-CO/match/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.45,
+          "ga": 1.25,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.75,
+          "ga": 1.5,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1.63,
+          "ga": 1.06,
+          "corners": 6.75,
+          "fouls": 13.1,
+          "shots": 15.4,
+          "sot": 4.65
+        },
+        "away": {
+          "gf": 1.75,
+          "ga": 1.44,
+          "corners": 3.95,
+          "fouls": 9.9,
+          "shots": 15.8,
+          "sot": 6
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.95,
+          "redsPg": 0.1
+        },
+        "away": {
+          "yellowsPg": 1.7,
+          "redsPg": 0.1
+        }
+      },
+      "players": {
+        "source": "ESPN season stats",
+        "home": [
+          {
+            "name": "Unai Simón",
+            "pos": "GK",
+            "start": 0.85,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 1440
+          },
+          {
+            "name": "Yuri Berchiche",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 27,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.19,
+            "sot90": 0.24,
+            "fouls90": 0.65,
+            "tackles90": 1.87,
+            "mins": 1108
+          },
+          {
+            "name": "Aymeric Laporte",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 10,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 0.72,
+            "sot90": 0.14,
+            "fouls90": 0.65,
+            "tackles90": 1.23,
+            "mins": 1245
+          },
+          {
+            "name": "Jesús Areso",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 2,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0.17,
+            "fouls90": 1,
+            "tackles90": 1.51,
+            "mins": 538
+          },
+          {
+            "name": "Aitor Paredes",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 3,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0.22,
+            "fouls90": 0.99,
+            "tackles90": 1.43,
+            "mins": 821
+          },
+          {
+            "name": "Oihan Sancet",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 30,
+            "goals": 3,
+            "assists": 1,
+            "pens": true,
+            "shots90": 3.06,
+            "sot90": 1.12,
+            "fouls90": 0.92,
+            "tackles90": 0.31,
+            "mins": 883
+          },
+          {
+            "name": "Beñat Gerenabarrena",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.43,
+            "sot90": 0.32,
+            "fouls90": 2.24,
+            "tackles90": 2.88,
+            "mins": 843
+          },
+          {
+            "name": "Álex Berenguer",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 32,
+            "goals": 6,
+            "assists": 6,
+            "pens": true,
+            "shots90": 2.49,
+            "sot90": 0.78,
+            "fouls90": 1.71,
+            "tackles90": 1.48,
+            "mins": 1157
+          },
+          {
+            "name": "Iñaki Williams",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 35,
+            "goals": 3,
+            "assists": 4,
+            "shots90": 2.64,
+            "sot90": 1.06,
+            "fouls90": 1.13,
+            "tackles90": 0.68,
+            "mins": 1193
+          },
+          {
+            "name": "Nico Williams",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 35,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 3.13,
+            "sot90": 0.81,
+            "fouls90": 1.34,
+            "tackles90": 0.98,
+            "mins": 1006
+          },
+          {
+            "name": "Yeray",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 5,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.86,
+            "sot90": 0,
+            "fouls90": 0.52,
+            "tackles90": 1.21,
+            "mins": 522
+          },
+          {
+            "name": "Hugo Rincón",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 5,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.58,
+            "sot90": 0.12,
+            "fouls90": 1.5,
+            "tackles90": 1.5,
+            "mins": 782
+          },
+          {
+            "name": "Iñigo Ruiz de Galarreta",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 11,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.39,
+            "sot90": 0.38,
+            "fouls90": 2.27,
+            "tackles90": 1.39,
+            "mins": 713
+          },
+          {
+            "name": "Robert Navarro",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 16,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.82,
+            "sot90": 1.02,
+            "fouls90": 0.8,
+            "tackles90": 1.7,
+            "mins": 792
+          },
+          {
+            "name": "Alejandro Rego",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 0,
+            "goals": 0,
+            "assists": 1,
+            "mins": 138
+          },
+          {
+            "name": "Nico Serrano",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "mins": 13
+          }
+        ],
+        "away": [
+          {
+            "name": "Álvaro Valles",
+            "pos": "GK",
+            "start": 0.85,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.06,
+            "mins": 1440
+          },
+          {
+            "name": "Marc Bartra",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 12,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 1.21,
+            "sot90": 0.6,
+            "fouls90": 0.4,
+            "tackles90": 2.31,
+            "mins": 895
+          },
+          {
+            "name": "Héctor Bellerín",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 8,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.65,
+            "sot90": 0.33,
+            "fouls90": 0.73,
+            "tackles90": 1.54,
+            "mins": 1107
+          },
+          {
+            "name": "Fran García",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.47,
+            "sot90": 0.08,
+            "fouls90": 0.47,
+            "tackles90": 3.11,
+            "mins": 1156
+          },
+          {
+            "name": "Natan",
+            "pos": "DF",
+            "start": 0.85,
+            "shots": 7,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.54,
+            "sot90": 0.15,
+            "fouls90": 0.31,
+            "tackles90": 1.38,
+            "mins": 1170
+          },
+          {
+            "name": "Rodrigo Riquelme",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 14,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 2.29,
+            "sot90": 0.82,
+            "fouls90": 0.82,
+            "tackles90": 1.47,
+            "mins": 550
+          },
+          {
+            "name": "Isco",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 31,
+            "goals": 4,
+            "assists": 2,
+            "pens": true,
+            "shots90": 2.96,
+            "sot90": 1.72,
+            "fouls90": 1.05,
+            "tackles90": 1.15,
+            "mins": 942
+          },
+          {
+            "name": "Marc Roca",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.48,
+            "sot90": 0,
+            "fouls90": 2.06,
+            "tackles90": 2.46,
+            "mins": 1136
+          },
+          {
+            "name": "Nelson Deossa",
+            "pos": "MF",
+            "start": 0.85,
+            "shots": 26,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 3.62,
+            "sot90": 1.11,
+            "fouls90": 2.09,
+            "tackles90": 2.79,
+            "mins": 646
+          },
+          {
+            "name": "Abde Ezzalzouli",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 26,
+            "goals": 5,
+            "assists": 0,
+            "shots90": 2.29,
+            "sot90": 1.06,
+            "fouls90": 0.7,
+            "tackles90": 1.23,
+            "mins": 1022
+          },
+          {
+            "name": "Cucho Hernández",
+            "pos": "FW",
+            "start": 0.85,
+            "shots": 28,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 3.15,
+            "sot90": 1.24,
+            "fouls90": 0.9,
+            "tackles90": 0.56,
+            "mins": 801
+          },
+          {
+            "name": "Valentín Gómez",
+            "pos": "DF",
+            "start": 0.15,
+            "shots": 1,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.21,
+            "sot90": 0.21,
+            "fouls90": 1.03,
+            "tackles90": 1.44,
+            "mins": 438
+          },
+          {
+            "name": "Dani Ceballos",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 1,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.31,
+            "sot90": 0,
+            "fouls90": 0.93,
+            "tackles90": 3.41,
+            "mins": 290
+          },
+          {
+            "name": "Giovani Lo Celso",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 0,
+            "goals": 0,
+            "assists": 1,
+            "mins": 92
+          },
+          {
+            "name": "Pablo Fornals",
+            "pos": "MF",
+            "start": 0.15,
+            "shots": 24,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 2.1,
+            "sot90": 0.35,
+            "fouls90": 0.96,
+            "tackles90": 1.05,
+            "mins": 1027
+          },
+          {
+            "name": "Aitor Ruibal",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "mins": 155
+          },
+          {
+            "name": "Troy Parrott",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 12,
+            "goals": 2,
+            "assists": 1,
+            "shots90": 2.28,
+            "sot90": 0.76,
+            "fouls90": 0.95,
+            "tackles90": 1.33,
+            "mins": 473
+          },
+          {
+            "name": "Antony",
+            "pos": "FW",
+            "start": 0.15,
+            "shots": 41,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 4.29,
+            "sot90": 1.78,
+            "fouls90": 0.84,
+            "tackles90": 1.36,
+            "mins": 861
+          }
+        ]
+      },
+      "teamTotals": {
+        "source": "ESPN season stats",
+        "home": {
+          "shots": 248,
+          "goals": 25,
+          "assists": 17
+        },
+        "away": {
+          "shots": 257,
+          "goals": 26,
+          "assists": 19
+        }
+      },
+      "referee": {
+        "name": "Jesús Gil Manzano",
+        "country": "ESP",
+        "note": "First official listed on laliga.com's match page; no card rates attached"
+      },
+      "previewNotes": {
+        "stakes": "Athletic are 8th on 24 points (26-17 in 16), Betis 4th on 31 (28-23). Athletic miss Guruzeta, Yeray Alvarez and Egiluz; Betis are without Antony, Lo Celso, Fornals, Ceballos and V. Gomez, so Isco and Abde carry the attack. Referee Jesús Gil Manzano.",
+        "expect": "A close game at San Mamés: Athletic are slight favourites (50%) and 1-1 or 2-1 the likeliest scores. Betis’s long absence list is already in the price; under 3.5 goals (64%) is the steadiest line."
+      },
+      "preview": "Athletic are 8th on 24 points (26-17 in 16), Betis 4th on 31 (28-23). Athletic miss Guruzeta, Yeray Alvarez and Egiluz; Betis are without Antony, Lo Celso, Fornals, Ceballos and V. Gomez, so Isco and Abde carry the attack. Referee Jesús Gil Manzano.\nThe numbers: Pinnacle has Athletic 51%, draw 24%, Betis 25% (1.917/3.96/3.87). The model's own view (the bar above) is 49%/25%/27%; anchored to the price, which is what the picks use, 50%/25%/25%. Expected goals 1.75 to 1.25; likeliest scores 1-1 (11%), 2-1 (10%), 1-0 (9%).\nGoals: over 2.5 56% (price 1.714, fair 1.79), under 3.5 64%, both teams to score 60% (price 1.641). Corners: about 11.1 expected (Athletic 6.5, Betis 4.6), over 11.5 43%. Cards: about 4.0 expected, over 4.5 37%.\nWhat to expect: A close game at San Mamés: Athletic are slight favourites (50%) and 1-1 or 2-1 the likeliest scores. Betis’s long absence list is already in the price; under 3.5 goals (64%) is the steadiest line.\nWhat to aim for: likeliest single pick for accumulators Under 3.5 goals 64% (price 1.46; worth backing from 1.58); bet builder Over 2.5 goals + Both teams to score 48% (fair 2.08).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
+    },
+    {
+      "id": "che-ast",
+      "competition": "Premier League (England)",
+      "kickoff": "2026-12-21T20:00:00.000Z",
+      "home": {
+        "name": "Chelsea FC",
+        "short": "Chelsea"
+      },
+      "away": {
+        "name": "Aston Villa",
+        "short": "Aston Villa"
+      },
+      "context": "Chelsea (8th, 23 pts, 30-27 in 15) host Aston Villa (9th, 22 pts, 27-23), one point apart. Predicted XIs and absences from Rotowire (21 Dec); referee John Brooks. Form, corners, fouls and cards from football-data.co.uk (last 20 league games).",
+      "odds": {
+        "h": 2.1,
+        "d": 3.88,
+        "a": 3.37,
+        "ou": {
+          "0.5": [
+            1.035,
+            17.5
+          ],
+          "2.5": [
+            1.543,
+            2.57
+          ],
+          "3.5": [
+            2.33,
+            1.649
+          ]
+        },
+        "btts": [
+          1.485,
+          2.74
+        ],
+        "corners": {
+          "9.5": [
+            1.632,
+            2.25
+          ],
+          "10.5": [
+            2.02,
+            1.793
+          ]
+        },
+        "cards": {
+          "4.5": [
+            1.51,
+            2.46
+          ],
+          "5.5": [
+            2.04,
+            1.775
+          ],
+          "6.5": [
+            3.04,
+            1.348
+          ]
+        },
+        "ou1h": {
+          "0.5": [
+            1.278,
+            3.77
+          ],
+          "1.5": [
+            2.29,
+            1.636
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.14,
+            5.7
+          ],
+          "1.5": [
+            1.71,
+            2.15
+          ],
+          "2.5": [
+            3.27,
+            1.34
+          ]
+        },
+        "ah": [
+          {
+            "line": -1,
+            "home": 2.97,
+            "away": 1.438
+          },
+          {
+            "line": -0.5,
+            "home": 2.1,
+            "away": 1.819
+          },
+          {
+            "line": 0,
+            "home": 1.571,
+            "away": 2.53
+          }
+        ],
+        "book": "Pinnacle via OddsPapi, 2026-12-21 02:00 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 2.11,
+          "d": 3.85,
+          "a": 3.15,
+          "ou": {
+            "1.5": [
+              1.15,
+              5.65
+            ],
+            "2.5": [
+              1.49,
+              2.64
+            ],
+            "3.5": [
+              2.25,
+              1.65
+            ],
+            "4.5": [
+              3.88,
+              1.26
+            ],
+            "5.5": [
+              7.5,
+              1.09
+            ]
+          },
+          "btts": [
+            1.48,
+            2.72
+          ],
+          "corners": {
+            "10.5": [
+              1.95,
+              1.71
+            ]
+          },
+          "cards": {
+            "5.5": [
+              1.9,
+              1.74
+            ]
+          },
+          "ou1h": {
+            "0.5": [
+              1.28,
+              3.85
+            ],
+            "1.5": [
+              2.25,
+              1.64
+            ],
+            "2.5": [
+              5.25,
+              1.15
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.14,
+              5.7
+            ],
+            "1.5": [
+              1.71,
+              2.15
+            ],
+            "2.5": [
+              3.27,
+              1.34
+            ]
+          },
+          "text": "1X2 2.11/3.85/3.15, O/U 2.5 1.49/2.64"
+        }
+      },
+      "news": [
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Table: Chelsea 8th (23 pts, 30-27 in 15), Villa 9th (22 pts, 27-23).",
+          "src": "Squawka preview (20 Dec)"
+        },
+        {
+          "team": "home",
+          "tag": "out",
+          "text": "Out: Reece James, Hato, Anselmino, Emegha. Doubts: Caicedo, Joao Pedro, Gittens.",
+          "src": "Rotowire lineups (21 Dec)"
+        },
+        {
+          "team": "away",
+          "tag": "out",
+          "text": "Out: Onana, Goretzka, Lindelof, Garnacho. Doubt: Ruggeri.",
+          "src": "Rotowire lineups (21 Dec)"
+        },
+        {
+          "team": "both",
+          "tag": "info",
+          "text": "Chelsea: D 3-3 at Man City, W 3-0 v Liverpool, W 2-1 v Palace, L 2-3 at Forest, L 1-4 v Leeds. Villa unbeaten in five (W 6-0 at Coventry, D 3-3 v Palace).",
+          "src": "Squawka preview (20 Dec)"
+        }
+      ],
+      "lineups": {
+        "status": "predicted",
+        "source": "Rotowire predicted lineups (21 Dec)",
+        "home": {
+          "xi": [
+            "E. Martinez",
+            "M. Palestra",
+            "M. Lacroix",
+            "Levi Colwill",
+            "J. Acheampong",
+            "Pep Chavarria",
+            "Moises Caicedo",
+            "Romeo Lavia",
+            "Morgan Rogers",
+            "Cole Palmer",
+            "Pedro Neto"
+          ]
+        },
+        "away": {
+          "xi": [
+            "Zion Suzuki",
+            "Matty Cash",
+            "Pau Torres",
+            "T. Harwood-Bellis",
+            "Ian Maatsen",
+            "Boubacar Kamara",
+            "Joao Gomes",
+            "I. Mbaye",
+            "John McGinn",
+            "J. Manzambi",
+            "Nicolas Jackson"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-21 02:00 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Chelsea, Aston Villa: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "Rotowire predicted lineups (21 Dec)",
+          "url": "https://www.rotowire.com/soccer/lineups.php"
+        },
+        {
+          "title": "Squawka: Chelsea v Aston Villa preview",
+          "url": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
+        },
+        {
+          "title": "SoccerGraph: Premier League matchweek 16 referee appointments",
+          "url": "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.75,
+          "ga": 1.85,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.8,
+          "ga": 1.55,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2,
+          "ga": 1.8,
+          "corners": 5.7,
+          "fouls": 10.1,
+          "shots": 13.25,
+          "sot": 4.95
+        },
+        "away": {
+          "gf": 1.8,
+          "ga": 1.53,
+          "corners": 4.25,
+          "fouls": 10.7,
+          "shots": 13.55,
+          "sot": 4.5
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.45,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 2.05,
+          "redsPg": 0.05
+        }
+      },
+      "referee": {
+        "name": "John Brooks",
+        "country": "ENG",
+        "games": 26,
+        "yellowsPg": 4.5,
+        "redsPg": 0.31,
+        "foulsPg": 22.69,
+        "note": "football-data.co.uk: 26 league games as J Brooks, last two seasons"
+      },
+      "previewNotes": {
+        "stakes": "Chelsea (8th, 23 pts, 30-27) and Villa (9th, 22 pts, 27-23) are a point apart. Chelsea drew 3-3 at Man City after beating Liverpool 3-0; Villa are unbeaten in five, including 6-0 at Coventry. Chelsea miss Reece James and Hato with Caicedo and Joao Pedro doubtful; Villa miss Onana, Goretzka, Lindelof and Garnacho. Referee John Brooks averages 4.5 yellows a game.",
+        "expect": "Two sides who have traded goals all season: both teams to score is 67% and 1-1 or 2-1 the likeliest scores, with Chelsea slight favourites. Brooks points to plenty of cards (about 5.7 expected)."
+      },
+      "preview": "Chelsea (8th, 23 pts, 30-27) and Villa (9th, 22 pts, 27-23) are a point apart. Chelsea drew 3-3 at Man City after beating Liverpool 3-0; Villa are unbeaten in five, including 6-0 at Coventry. Chelsea miss Reece James and Hato with Caicedo and Joao Pedro doubtful; Villa miss Onana, Goretzka, Lindelof and Garnacho. Referee John Brooks averages 4.5 yellows a game.\nThe numbers: Pinnacle has Chelsea 46%, draw 25%, Aston Villa 29% (2.1/3.88/3.37). The model's own view (the bar above) is 45%/23%/32%; anchored to the price, which is what the picks use, 46%/25%/30%. Expected goals 1.87 to 1.56; likeliest scores 1-1 (9%), 2-1 (9%), 1-2 (7%).\nGoals: over 2.5 62% (price 1.543, fair 1.62), under 3.5 57%, both teams to score 67% (price 1.485). Corners: about 11.0 expected (Chelsea 6.1, Aston Villa 4.9), over 10.5 50%. Cards: about 5.7 expected, over 4.5 62% (price 1.51).\nWhat to expect: Two sides who have traded goals all season: both teams to score is 67% and 1-1 or 2-1 the likeliest scores, with Chelsea slight favourites. Brooks points to plenty of cards (about 5.7 expected).\nWhat to aim for: lean both teams to score 67% (price 1.485; worth backing from 1.51); likeliest single pick for accumulators Both teams to score 67% (price 1.485; worth backing from 1.51).\nNo value bet: no price beats the model by the 1% the site requires, so keep stakes small."
     }
   ]
 }
