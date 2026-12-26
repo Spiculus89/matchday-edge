@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T16:50:29.900Z",
+  "updated": "2026-12-26T18:25:54.684Z",
   "updateNote": "Automatic fallback from Pinnacle odds, plus every Championship, League One and League Two game priced on Boxing Day afternoon (user request): form and season stats from football-data.co.uk, confirmed XIs from ESPN where out; no previews today.",
   "skeleton": true,
   "matches": [
@@ -18772,6 +18772,204 @@
         "away": {
           "yellowsPg": 2.65,
           "redsPg": 0.05
+        }
+      }
+    },
+    {
+      "id": "ohl-wes",
+      "competition": "Pro League (Belgium)",
+      "kickoff": "2026-12-26T17:15:00.000Z",
+      "home": {
+        "name": "Oud-Heverlee Leuven",
+        "short": "OH Leuven"
+      },
+      "away": {
+        "name": "KVC Westerlo",
+        "short": "Westerlo"
+      },
+      "context": "Added after kick-off at the user's request, with Pinnacle's last pre-match prices (no team news or preview). Fair prices and the most likely outcome; no value bet without that information.",
+      "odds": {
+        "h": 1.961,
+        "d": 3.95,
+        "a": 3.72,
+        "ou": {
+          "0.5": [
+            1.038,
+            16.48
+          ],
+          "1.5": [
+            1.172,
+            5.34
+          ],
+          "2.5": [
+            1.568,
+            2.51
+          ],
+          "3.5": [
+            2.37,
+            1.628
+          ],
+          "4.5": [
+            4.05,
+            1.259
+          ],
+          "5.5": [
+            7.78,
+            1.1
+          ]
+        },
+        "btts": [
+          1.518,
+          2.63
+        ],
+        "ou1h": {
+          "0.5": [
+            1.265,
+            3.9
+          ],
+          "1.5": [
+            2.3,
+            1.632
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.14,
+            5.5
+          ],
+          "1.5": [
+            1.71,
+            2.09
+          ],
+          "2.5": [
+            3.33,
+            1.31
+          ]
+        },
+        "ah": [
+          {
+            "line": -1,
+            "home": 2.66,
+            "away": 1.523
+          },
+          {
+            "line": -0.5,
+            "home": 1.97,
+            "away": 1.934
+          },
+          {
+            "line": 0,
+            "home": 1.478,
+            "away": 2.81
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.495,
+            2.53
+          ],
+          "10.5": [
+            1.847,
+            1.952
+          ],
+          "11.5": [
+            2.26,
+            1.617
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-26 14:25 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 1.94,
+          "d": 4,
+          "a": 3.51,
+          "ou": {
+            "1.5": [
+              1.14,
+              5.4
+            ],
+            "2.5": [
+              1.5,
+              2.54
+            ],
+            "3.5": [
+              2.29,
+              1.6
+            ],
+            "4.5": [
+              3.98,
+              1.23
+            ],
+            "5.5": [
+              7.8,
+              1.07
+            ]
+          },
+          "btts": [
+            1.49,
+            2.61
+          ],
+          "ou1h": {
+            "0.5": [
+              1.27,
+              3.74
+            ],
+            "1.5": [
+              2.27,
+              1.61
+            ],
+            "2.5": [
+              5.35,
+              1.14
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.14,
+              5.5
+            ],
+            "1.5": [
+              1.71,
+              2.09
+            ],
+            "2.5": [
+              3.33,
+              1.31
+            ]
+          },
+          "text": "1X2 1.94/4/3.51, O/U 2.5 1.5/2.54"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-26 14:25 UTC (Pinnacle, fetched 2026-12-26 14:25 UTC)",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results (OH Leuven, Westerlo: last 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1.2,
+          "ga": 1.45,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.75,
+          "ga": 2.35,
+          "games": 20
         }
       }
     },
