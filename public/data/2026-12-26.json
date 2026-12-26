@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T14:24:28.934Z",
+  "updated": "2026-12-26T16:50:29.900Z",
   "updateNote": "Automatic fallback from Pinnacle odds, plus every Championship, League One and League Two game priced on Boxing Day afternoon (user request): form and season stats from football-data.co.uk, confirmed XIs from ESPN where out; no previews today.",
   "skeleton": true,
   "matches": [
@@ -18952,13 +18952,40 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
         "home": {
-          "xi": []
+          "formation": "5-3-2",
+          "xi": [
+            "Konstantinos Tzolakis",
+            "Brooke Norton-Cuffy",
+            "Sorba Thomas",
+            "Nobel Mendy",
+            "John Egan",
+            "Semi Ajayi",
+            "Matt Crooks",
+            "Lucas Gourna-Douath",
+            "Ilyas Ansah",
+            "Mohamed Belloumi",
+            "Regan Slater"
+          ]
         },
         "away": {
-          "xi": []
-        }
+          "formation": "4-3-3",
+          "xi": [
+            "Alisson Becker",
+            "Jeremie Frimpong",
+            "Milos Kerkez",
+            "Trey Nyoni",
+            "Joe Gomez",
+            "Jérémy Jacquet",
+            "Dominik Szoboszlai",
+            "Alexis Mac Allister",
+            "Alexander Isak",
+            "Víctor Muñoz",
+            "Rio Ngumoha"
+          ]
+        },
+        "source": "ESPN confirmed lineups, read 16:50 UTC"
       },
       "sources": [
         {
@@ -18972,6 +18999,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401878733"
         }
       ],
       "form20": {
@@ -19020,7 +19051,7 @@
           {
             "name": "Konstantinos Tzolakis",
             "pos": "GK",
-            "start": 0.9,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -19033,7 +19064,7 @@
           {
             "name": "John Egan",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 7,
             "goals": 0,
             "assists": 0,
@@ -19046,7 +19077,7 @@
           {
             "name": "Semi Ajayi",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 9,
             "goals": 1,
             "assists": 0,
@@ -19057,22 +19088,48 @@
             "mins": 1393
           },
           {
-            "name": "Lewie Coyle",
+            "name": "Brooke Norton-Cuffy",
             "pos": "DF",
-            "start": 0.9,
-            "shots": 7,
+            "start": 1,
+            "shots": 3,
             "goals": 0,
             "assists": 0,
-            "shots90": 0.61,
-            "sot90": 0.17,
-            "fouls90": 0.61,
-            "tackles90": 1.3,
-            "mins": 1036
+            "shots90": 0.59,
+            "sot90": 0.2,
+            "fouls90": 1.59,
+            "tackles90": 2.78,
+            "mins": 454
+          },
+          {
+            "name": "Nobel Mendy",
+            "pos": "DF",
+            "start": 1,
+            "shots": 9,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.76,
+            "sot90": 0.34,
+            "fouls90": 1.44,
+            "tackles90": 1.86,
+            "mins": 1063
+          },
+          {
+            "name": "Matt Crooks",
+            "pos": "MF",
+            "start": 1,
+            "shots": 4,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.46,
+            "sot90": 0.12,
+            "fouls90": 2.44,
+            "tackles90": 2.44,
+            "mins": 775
           },
           {
             "name": "Regan Slater",
             "pos": "MF",
-            "start": 0.9,
+            "start": 1,
             "shots": 13,
             "goals": 1,
             "assists": 2,
@@ -19083,9 +19140,96 @@
             "mins": 1394
           },
           {
+            "name": "Lucas Gourna-Douath",
+            "pos": "MF",
+            "start": 1,
+            "shots": 3,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.44,
+            "sot90": 0.15,
+            "fouls90": 1.31,
+            "tackles90": 2.78,
+            "mins": 616
+          },
+          {
+            "name": "Sorba Thomas",
+            "pos": "FW",
+            "start": 1,
+            "shots": 11,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 1.48,
+            "sot90": 0.67,
+            "fouls90": 1.21,
+            "tackles90": 0.94,
+            "mins": 671
+          },
+          {
+            "name": "Mohamed Belloumi",
+            "pos": "FW",
+            "start": 1,
+            "shots": 38,
+            "goals": 4,
+            "assists": 3,
+            "shots90": 3.17,
+            "sot90": 1.17,
+            "fouls90": 1.17,
+            "tackles90": 2.42,
+            "mins": 1078
+          },
+          {
+            "name": "Ilyas Ansah",
+            "pos": "FW",
+            "start": 1,
+            "shots": 2,
+            "goals": 1,
+            "assists": 0,
+            "mins": 104
+          },
+          {
+            "name": "Ryan Giles",
+            "pos": "DF",
+            "start": 0.12,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.1,
+            "sot90": 0,
+            "fouls90": 0.29,
+            "tackles90": 1.44,
+            "mins": 939
+          },
+          {
+            "name": "Tim Iroegbunam",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 6,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.34,
+            "sot90": 0.22,
+            "fouls90": 2,
+            "tackles90": 3.79,
+            "mins": 404
+          },
+          {
+            "name": "Elliot Stroud",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 6,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.76,
+            "sot90": 0.25,
+            "fouls90": 1.27,
+            "tackles90": 2.04,
+            "mins": 706
+          },
+          {
             "name": "Oliver McBurnie",
             "pos": "FW",
-            "start": 0.9,
+            "start": 0.12,
             "shots": 20,
             "goals": 7,
             "assists": 3,
@@ -19097,139 +19241,18 @@
             "mins": 1208
           },
           {
-            "name": "Nobel Mendy",
-            "pos": "DF",
-            "start": 0.86,
+            "name": "Joe Gelhardt",
+            "pos": "FW",
+            "start": 0.12,
             "shots": 9,
             "goals": 1,
             "assists": 0,
-            "shots90": 0.76,
-            "sot90": 0.34,
-            "fouls90": 1.44,
-            "tackles90": 1.86,
-            "mins": 1063
-          },
-          {
-            "name": "Mohamed Belloumi",
-            "pos": "FW",
-            "start": 0.8,
-            "shots": 38,
-            "goals": 4,
-            "assists": 3,
-            "shots90": 3.17,
-            "sot90": 1.17,
-            "fouls90": 1.17,
-            "tackles90": 2.42,
-            "mins": 1078
-          },
-          {
-            "name": "Ryan Giles",
-            "pos": "DF",
-            "start": 0.68,
-            "shots": 1,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.1,
-            "sot90": 0,
-            "fouls90": 0.29,
-            "tackles90": 1.44,
-            "mins": 939
-          },
-          {
-            "name": "Matt Crooks",
-            "pos": "MF",
-            "start": 0.68,
-            "shots": 4,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.46,
-            "sot90": 0.12,
-            "fouls90": 2.44,
-            "tackles90": 2.44,
-            "mins": 775
-          },
-          {
-            "name": "Elliot Stroud",
-            "pos": "MF",
-            "start": 0.68,
-            "shots": 6,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.76,
-            "sot90": 0.25,
-            "fouls90": 1.27,
-            "tackles90": 2.04,
-            "mins": 706
-          },
-          {
-            "name": "Sorba Thomas",
-            "pos": "FW",
-            "start": 0.55,
-            "shots": 11,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 1.48,
-            "sot90": 0.67,
-            "fouls90": 1.21,
-            "tackles90": 0.94,
-            "mins": 671
-          },
-          {
-            "name": "Lucas Gourna-Douath",
-            "pos": "MF",
-            "start": 0.43,
-            "shots": 3,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 0.44,
-            "sot90": 0.15,
-            "fouls90": 1.31,
-            "tackles90": 2.78,
-            "mins": 616
-          },
-          {
-            "name": "Brooke Norton-Cuffy",
-            "pos": "DF",
-            "start": 0.3,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.59,
-            "sot90": 0.2,
-            "fouls90": 1.59,
-            "tackles90": 2.78,
-            "mins": 454
-          },
-          {
-            "name": "Lucas Herrington",
-            "pos": "DF",
-            "start": 0.3,
-            "shots": 1,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.18,
-            "sot90": 0,
-            "fouls90": 0.72,
-            "tackles90": 1.62,
-            "mins": 500
-          },
-          {
-            "name": "Tim Iroegbunam",
-            "pos": "MF",
-            "start": 0.3,
-            "shots": 6,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 1.34,
-            "sot90": 0.22,
-            "fouls90": 2,
-            "tackles90": 3.79,
-            "mins": 404
+            "mins": 135
           },
           {
             "name": "Mohamed-Ali Cho",
             "pos": "FW",
-            "start": 0.24,
+            "start": 0.12,
             "shots": 9,
             "goals": 1,
             "assists": 0,
@@ -19238,22 +19261,13 @@
             "fouls90": 0.81,
             "tackles90": 0.81,
             "mins": 332
-          },
-          {
-            "name": "Joe Gelhardt",
-            "pos": "FW",
-            "start": 0.11,
-            "shots": 9,
-            "goals": 1,
-            "assists": 0,
-            "mins": 135
           }
         ],
         "away": [
           {
             "name": "Alisson Becker",
             "pos": "GK",
-            "start": 0.9,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -19264,22 +19278,31 @@
             "mins": 1440
           },
           {
-            "name": "Virgil van Dijk",
+            "name": "Joe Gomez",
             "pos": "DF",
-            "start": 0.9,
-            "shots": 11,
+            "start": 1,
+            "shots": 1,
             "goals": 0,
             "assists": 0,
-            "shots90": 0.79,
-            "sot90": 0.21,
-            "fouls90": 0.57,
-            "tackles90": 0.79,
-            "mins": 1260
+            "mins": 108
+          },
+          {
+            "name": "Jeremie Frimpong",
+            "pos": "DF",
+            "start": 1,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.86,
+            "sot90": 0,
+            "fouls90": 1.72,
+            "tackles90": 2.01,
+            "mins": 314
           },
           {
             "name": "Milos Kerkez",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 6,
             "goals": 0,
             "assists": 0,
@@ -19292,7 +19315,7 @@
           {
             "name": "Jérémy Jacquet",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 9,
             "goals": 0,
             "assists": 0,
@@ -19303,48 +19326,22 @@
             "mins": 1405
           },
           {
-            "name": "Florian Wirtz",
+            "name": "Alexis Mac Allister",
             "pos": "MF",
-            "start": 0.9,
-            "shots": 39,
-            "goals": 3,
-            "assists": 6,
-            "shots90": 2.65,
-            "sot90": 0.95,
-            "fouls90": 1.83,
-            "tackles90": 1.43,
-            "mins": 1326
-          },
-          {
-            "name": "Alexander Isak",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 42,
-            "goals": 7,
+            "start": 1,
+            "shots": 28,
+            "goals": 1,
             "assists": 0,
-            "shots90": 3.06,
-            "sot90": 1.31,
-            "fouls90": 0.36,
-            "tackles90": 0.36,
-            "mins": 1236
-          },
-          {
-            "name": "Ronald Araujo",
-            "pos": "DF",
-            "start": 0.86,
-            "shots": 10,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.81,
-            "sot90": 0.24,
-            "fouls90": 0.97,
-            "tackles90": 1.37,
-            "mins": 1114
+            "shots90": 2.29,
+            "sot90": 0.57,
+            "fouls90": 1.55,
+            "tackles90": 2.45,
+            "mins": 1101
           },
           {
             "name": "Dominik Szoboszlai",
             "pos": "MF",
-            "start": 0.86,
+            "start": 1,
             "shots": 35,
             "goals": 3,
             "assists": 1,
@@ -19356,48 +19353,48 @@
             "mins": 1100
           },
           {
-            "name": "Alexis Mac Allister",
+            "name": "Trey Nyoni",
             "pos": "MF",
-            "start": 0.8,
-            "shots": 28,
-            "goals": 1,
+            "start": 1,
+            "shots": 9,
+            "goals": 0,
             "assists": 0,
-            "shots90": 2.29,
-            "sot90": 0.57,
-            "fouls90": 1.55,
-            "tackles90": 2.45,
-            "mins": 1101
+            "shots90": 1.49,
+            "sot90": 0,
+            "fouls90": 1.66,
+            "tackles90": 2.82,
+            "mins": 543
           },
           {
-            "name": "Bradley Barcola",
+            "name": "Alexander Isak",
             "pos": "FW",
-            "start": 0.74,
-            "shots": 22,
+            "start": 1,
+            "shots": 42,
+            "goals": 7,
+            "assists": 0,
+            "shots90": 3.06,
+            "sot90": 1.31,
+            "fouls90": 0.36,
+            "tackles90": 0.36,
+            "mins": 1236
+          },
+          {
+            "name": "Rio Ngumoha",
+            "pos": "FW",
+            "start": 1,
+            "shots": 12,
             "goals": 1,
-            "assists": 5,
-            "shots90": 2.19,
-            "sot90": 0.2,
-            "fouls90": 1.59,
-            "tackles90": 2.09,
-            "mins": 905
-          },
-          {
-            "name": "Cody Gakpo",
-            "pos": "FW",
-            "start": 0.61,
-            "shots": 26,
-            "goals": 3,
-            "assists": 3,
-            "shots90": 2.99,
-            "sot90": 0.58,
-            "fouls90": 1.5,
-            "tackles90": 1.38,
-            "mins": 782
+            "assists": 1,
+            "shots90": 2.46,
+            "sot90": 0.41,
+            "fouls90": 1.03,
+            "tackles90": 0.41,
+            "mins": 439
           },
           {
             "name": "Víctor Muñoz",
             "pos": "FW",
-            "start": 0.55,
+            "start": 1,
             "shots": 19,
             "goals": 3,
             "assists": 1,
@@ -19410,7 +19407,7 @@
           {
             "name": "Ryan Gravenberch",
             "pos": "MF",
-            "start": 0.3,
+            "start": 0.12,
             "shots": 5,
             "goals": 0,
             "assists": 1,
@@ -19421,30 +19418,43 @@
             "mins": 344
           },
           {
-            "name": "Trey Nyoni",
+            "name": "Florian Wirtz",
             "pos": "MF",
-            "start": 0.3,
-            "shots": 9,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.49,
-            "sot90": 0,
-            "fouls90": 1.66,
-            "tackles90": 2.82,
-            "mins": 543
+            "start": 0.12,
+            "shots": 39,
+            "goals": 3,
+            "assists": 6,
+            "shots90": 2.65,
+            "sot90": 0.95,
+            "fouls90": 1.83,
+            "tackles90": 1.43,
+            "mins": 1326
           },
           {
-            "name": "Rio Ngumoha",
+            "name": "Cody Gakpo",
             "pos": "FW",
-            "start": 0.3,
-            "shots": 12,
+            "start": 0.12,
+            "shots": 26,
+            "goals": 3,
+            "assists": 3,
+            "shots90": 2.99,
+            "sot90": 0.58,
+            "fouls90": 1.5,
+            "tackles90": 1.38,
+            "mins": 782
+          },
+          {
+            "name": "Bradley Barcola",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 22,
             "goals": 1,
-            "assists": 1,
-            "shots90": 2.46,
-            "sot90": 0.41,
-            "fouls90": 1.03,
-            "tackles90": 0.41,
-            "mins": 439
+            "assists": 5,
+            "shots90": 2.19,
+            "sot90": 0.2,
+            "fouls90": 1.59,
+            "tackles90": 2.09,
+            "mins": 905
           }
         ]
       },
