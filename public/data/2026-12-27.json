@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-26T14:20:28.782Z",
+  "updated": "2026-12-27T15:57:13.447Z",
   "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
   "skeleton": true,
   "matches": [
@@ -3224,13 +3224,40 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
         "home": {
-          "xi": []
+          "formation": "4-2-3-1",
+          "xi": [
+            "Senne Lammens",
+            "Noussair Mazraoui",
+            "Patrick Dorgu",
+            "Youri Tielemans",
+            "Harry Maguire",
+            "Luke Shaw",
+            "Bryan Mbeumo",
+            "Kobbie Mainoo",
+            "Marcus Rashford",
+            "Bruno Fernandes",
+            "Mason Mount"
+          ]
         },
         "away": {
-          "xi": []
-        }
+          "formation": "3-4-2-1",
+          "xi": [
+            "Matz Sels",
+            "Daniel Muñoz",
+            "Luca Netz",
+            "Ousmane Diomande",
+            "Murillo",
+            "Jair Cunha",
+            "Ibrahim Sangaré",
+            "Xaver Schlager",
+            "Liam Delap",
+            "Dan Ndoye",
+            "Morgan Gibbs-White"
+          ]
+        },
+        "source": "ESPN confirmed lineups, read 15:57 UTC"
       },
       "sources": [
         {
@@ -3244,6 +3271,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879195"
         }
       ],
       "form20": {
@@ -3292,7 +3323,7 @@
           {
             "name": "Senne Lammens",
             "pos": "GK",
-            "start": 0.9,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -3305,7 +3336,7 @@
           {
             "name": "Harry Maguire",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 22,
             "goals": 0,
             "assists": 0,
@@ -3316,9 +3347,48 @@
             "mins": 1269
           },
           {
+            "name": "Luke Shaw",
+            "pos": "MF",
+            "start": 1,
+            "shots": 4,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.46,
+            "sot90": 0.11,
+            "fouls90": 0.69,
+            "tackles90": 1.61,
+            "mins": 785
+          },
+          {
+            "name": "Noussair Mazraoui",
+            "pos": "DF",
+            "start": 1,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.5,
+            "sot90": 0,
+            "fouls90": 1.5,
+            "tackles90": 2.24,
+            "mins": 361
+          },
+          {
+            "name": "Patrick Dorgu",
+            "pos": "DF",
+            "start": 1,
+            "shots": 11,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 2.12,
+            "sot90": 0.77,
+            "fouls90": 2.5,
+            "tackles90": 2.69,
+            "mins": 468
+          },
+          {
             "name": "Bruno Fernandes",
             "pos": "MF",
-            "start": 0.9,
+            "start": 1,
             "shots": 55,
             "goals": 7,
             "assists": 4,
@@ -3332,7 +3402,7 @@
           {
             "name": "Youri Tielemans",
             "pos": "MF",
-            "start": 0.9,
+            "start": 1,
             "shots": 16,
             "goals": 1,
             "assists": 1,
@@ -3343,9 +3413,48 @@
             "mins": 1058
           },
           {
+            "name": "Mason Mount",
+            "pos": "MF",
+            "start": 1,
+            "shots": 16,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 3.42,
+            "sot90": 0.86,
+            "fouls90": 1.71,
+            "tackles90": 2.99,
+            "mins": 421
+          },
+          {
+            "name": "Kobbie Mainoo",
+            "pos": "MF",
+            "start": 1,
+            "shots": 13,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 1.24,
+            "sot90": 0.1,
+            "fouls90": 0.76,
+            "tackles90": 2.39,
+            "mins": 942
+          },
+          {
+            "name": "Marcus Rashford",
+            "pos": "FW",
+            "start": 1,
+            "shots": 19,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 3.48,
+            "sot90": 0.92,
+            "fouls90": 0.73,
+            "tackles90": 0.73,
+            "mins": 491
+          },
+          {
             "name": "Bryan Mbeumo",
             "pos": "FW",
-            "start": 0.9,
+            "start": 1,
             "shots": 43,
             "goals": 5,
             "assists": 1,
@@ -3358,7 +3467,7 @@
           {
             "name": "Diogo Dalot",
             "pos": "DF",
-            "start": 0.86,
+            "start": 0.12,
             "shots": 14,
             "goals": 0,
             "assists": 1,
@@ -3369,35 +3478,9 @@
             "mins": 1177
           },
           {
-            "name": "Lisandro Martínez",
-            "pos": "DF",
-            "start": 0.68,
-            "shots": 9,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.02,
-            "sot90": 0.34,
-            "fouls90": 1.13,
-            "tackles90": 0.91,
-            "mins": 793
-          },
-          {
-            "name": "Kobbie Mainoo",
-            "pos": "MF",
-            "start": 0.68,
-            "shots": 13,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 1.24,
-            "sot90": 0.1,
-            "fouls90": 0.76,
-            "tackles90": 2.39,
-            "mins": 942
-          },
-          {
             "name": "Matheus Cunha",
             "pos": "FW",
-            "start": 0.68,
+            "start": 0.12,
             "shots": 26,
             "goals": 3,
             "assists": 2,
@@ -3408,113 +3491,9 @@
             "mins": 887
           },
           {
-            "name": "Luke Shaw",
-            "pos": "MF",
-            "start": 0.61,
-            "shots": 4,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 0.46,
-            "sot90": 0.11,
-            "fouls90": 0.69,
-            "tackles90": 1.61,
-            "mins": 785
-          },
-          {
-            "name": "Leny Yoro",
-            "pos": "DF",
-            "start": 0.61,
-            "shots": 2,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.28,
-            "sot90": 0,
-            "fouls90": 1.28,
-            "tackles90": 3.41,
-            "mins": 633
-          },
-          {
-            "name": "Andrey Santos",
-            "pos": "MF",
-            "start": 0.49,
-            "shots": 4,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.63,
-            "sot90": 0.31,
-            "fouls90": 1.57,
-            "tackles90": 2.97,
-            "mins": 575
-          },
-          {
-            "name": "Amad Diallo",
-            "pos": "FW",
-            "start": 0.49,
-            "shots": 15,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 2.82,
-            "sot90": 0.94,
-            "fouls90": 0.75,
-            "tackles90": 2.25,
-            "mins": 479
-          },
-          {
-            "name": "Patrick Dorgu",
-            "pos": "DF",
-            "start": 0.36,
-            "shots": 11,
-            "goals": 1,
-            "assists": 2,
-            "shots90": 2.12,
-            "sot90": 0.77,
-            "fouls90": 2.5,
-            "tackles90": 2.69,
-            "mins": 468
-          },
-          {
-            "name": "Marcus Rashford",
-            "pos": "FW",
-            "start": 0.36,
-            "shots": 19,
-            "goals": 0,
-            "assists": 2,
-            "shots90": 3.48,
-            "sot90": 0.92,
-            "fouls90": 0.73,
-            "tackles90": 0.73,
-            "mins": 491
-          },
-          {
-            "name": "Mason Mount",
-            "pos": "MF",
-            "start": 0.3,
-            "shots": 16,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 3.42,
-            "sot90": 0.86,
-            "fouls90": 1.71,
-            "tackles90": 2.99,
-            "mins": 421
-          },
-          {
-            "name": "Noussair Mazraoui",
-            "pos": "DF",
-            "start": 0.24,
-            "shots": 2,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.5,
-            "sot90": 0,
-            "fouls90": 1.5,
-            "tackles90": 2.24,
-            "mins": 361
-          },
-          {
             "name": "Joshua Zirkzee",
             "pos": "FW",
-            "start": 0.24,
+            "start": 0.12,
             "shots": 15,
             "goals": 1,
             "assists": 0,
@@ -3523,13 +3502,22 @@
             "fouls90": 3.11,
             "tackles90": 0.26,
             "mins": 347
+          },
+          {
+            "name": "Benjamin Sesko",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 4,
+            "goals": 1,
+            "assists": 0,
+            "mins": 76
           }
         ],
         "away": [
           {
             "name": "Matz Sels",
             "pos": "GK",
-            "start": 0.9,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -3540,22 +3528,35 @@
             "mins": 1440
           },
           {
-            "name": "Neco Williams",
+            "name": "Daniel Muñoz",
             "pos": "DF",
-            "start": 0.9,
-            "shots": 16,
-            "goals": 1,
+            "start": 1,
+            "shots": 9,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 0.73,
+            "sot90": 0.08,
+            "fouls90": 1.61,
+            "tackles90": 3.06,
+            "mins": 1116
+          },
+          {
+            "name": "Luca Netz",
+            "pos": "DF",
+            "start": 1,
+            "shots": 1,
+            "goals": 0,
             "assists": 0,
-            "shots90": 1.1,
-            "sot90": 0.21,
-            "fouls90": 1.1,
-            "tackles90": 2.06,
-            "mins": 1311
+            "shots90": 0.5,
+            "sot90": 0.5,
+            "fouls90": 1.99,
+            "tackles90": 1.49,
+            "mins": 181
           },
           {
             "name": "Jair Cunha",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 7,
             "goals": 1,
             "assists": 0,
@@ -3568,7 +3569,7 @@
           {
             "name": "Murillo",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 20,
             "goals": 0,
             "assists": 1,
@@ -3579,9 +3580,35 @@
             "mins": 1348
           },
           {
+            "name": "Ousmane Diomande",
+            "pos": "DF",
+            "start": 1,
+            "shots": 6,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.77,
+            "sot90": 0,
+            "fouls90": 1.15,
+            "tackles90": 1.15,
+            "mins": 704
+          },
+          {
+            "name": "Ibrahim Sangaré",
+            "pos": "MF",
+            "start": 1,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.84,
+            "sot90": 0,
+            "fouls90": 2.24,
+            "tackles90": 3.08,
+            "mins": 321
+          },
+          {
             "name": "Xaver Schlager",
             "pos": "MF",
-            "start": 0.9,
+            "start": 1,
             "shots": 16,
             "goals": 0,
             "assists": 2,
@@ -3594,7 +3621,7 @@
           {
             "name": "Morgan Gibbs-White",
             "pos": "MF",
-            "start": 0.9,
+            "start": 1,
             "shots": 35,
             "goals": 3,
             "assists": 4,
@@ -3606,22 +3633,9 @@
             "mins": 1350
           },
           {
-            "name": "James McAtee",
-            "pos": "MF",
-            "start": 0.86,
-            "shots": 22,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.98,
-            "sot90": 0.63,
-            "fouls90": 1.08,
-            "tackles90": 2.61,
-            "mins": 999
-          },
-          {
             "name": "Dan Ndoye",
             "pos": "FW",
-            "start": 0.86,
+            "start": 1,
             "shots": 31,
             "goals": 4,
             "assists": 1,
@@ -3634,7 +3648,7 @@
           {
             "name": "Liam Delap",
             "pos": "FW",
-            "start": 0.86,
+            "start": 1,
             "shots": 38,
             "goals": 5,
             "assists": 0,
@@ -3645,22 +3659,9 @@
             "mins": 1066
           },
           {
-            "name": "Daniel Muñoz",
-            "pos": "DF",
-            "start": 0.8,
-            "shots": 9,
-            "goals": 0,
-            "assists": 2,
-            "shots90": 0.73,
-            "sot90": 0.08,
-            "fouls90": 1.61,
-            "tackles90": 3.06,
-            "mins": 1116
-          },
-          {
             "name": "Nikola Milenkovic",
             "pos": "DF",
-            "start": 0.61,
+            "start": 0.12,
             "shots": 4,
             "goals": 0,
             "assists": 1,
@@ -3671,35 +3672,22 @@
             "mins": 810
           },
           {
-            "name": "Ousmane Diomande",
+            "name": "Neco Williams",
             "pos": "DF",
-            "start": 0.55,
-            "shots": 6,
-            "goals": 0,
+            "start": 0.12,
+            "shots": 16,
+            "goals": 1,
             "assists": 0,
-            "shots90": 0.77,
-            "sot90": 0,
-            "fouls90": 1.15,
-            "tackles90": 1.15,
-            "mins": 704
-          },
-          {
-            "name": "Ola Aina",
-            "pos": "DF",
-            "start": 0.43,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.61,
-            "sot90": 0.2,
-            "fouls90": 1.21,
-            "tackles90": 2.83,
-            "mins": 445
+            "shots90": 1.1,
+            "sot90": 0.21,
+            "fouls90": 1.1,
+            "tackles90": 2.06,
+            "mins": 1311
           },
           {
             "name": "Ryan Yates",
             "pos": "MF",
-            "start": 0.36,
+            "start": 0.12,
             "shots": 7,
             "goals": 1,
             "assists": 0,
@@ -3712,7 +3700,7 @@
           {
             "name": "Igor Jesus",
             "pos": "FW",
-            "start": 0.36,
+            "start": 0.12,
             "shots": 17,
             "goals": 2,
             "assists": 0,
@@ -3721,19 +3709,6 @@
             "fouls90": 2.45,
             "tackles90": 1.31,
             "mins": 550
-          },
-          {
-            "name": "Ibrahim Sangaré",
-            "pos": "MF",
-            "start": 0.18,
-            "shots": 3,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.84,
-            "sot90": 0,
-            "fouls90": 2.24,
-            "tackles90": 3.08,
-            "mins": 321
           }
         ]
       },
