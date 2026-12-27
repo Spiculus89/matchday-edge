@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T15:58:17.842Z",
+  "updated": "2026-12-27T17:21:25.835Z",
   "updateNote": "Automatic fallback from Pinnacle odds (no morning research run today). Man Utd v Forest: confirmed XIs from ESPN, preview from Sports Mole team news; no value bet, likeliest pick both teams to score. Leans: none.",
   "skeleton": true,
   "matches": [
@@ -3898,13 +3898,40 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
         "home": {
-          "xi": []
+          "formation": "3-4-2-1",
+          "xi": [
+            "Davy Roef",
+            "Hyllarion Goore",
+            "Tiago Araújo",
+            "Siebe van der Heyden",
+            "Matisse Samoise",
+            "Maksim Paskotši",
+            "Leo Da Silva Lopes",
+            "Mathias Delorge-Knieper",
+            "Josué Yamir Vergara Ortega",
+            "Aime Omgba",
+            "Momodou Sonko"
+          ]
         },
         "away": {
-          "xi": []
-        }
+          "formation": "4-2-3-1",
+          "xi": [
+            "Taishi Nozawa",
+            "Semm Renders",
+            "Aaron Ibrahim",
+            "Xander Dierckx",
+            "Yuto Tsunashima",
+            "Álvaro Cortés",
+            "Carlos Daniel Mejia Klinger",
+            "Bahmed Deuff",
+            "Luis Narh",
+            "Thibo Somers",
+            "Mauricio Benitez"
+          ]
+        },
+        "source": "ESPN confirmed lineups, read 17:21 UTC"
       },
       "sources": [
         {
@@ -3918,6 +3945,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401878904"
         }
       ],
       "form20": {
@@ -3966,7 +3997,7 @@
           {
             "name": "Davy Roef",
             "pos": "GK",
-            "start": 0.9,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -3979,7 +4010,7 @@
           {
             "name": "Siebe van der Heyden",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 6,
             "goals": 0,
             "assists": 1,
@@ -3990,9 +4021,22 @@
             "mins": 1247
           },
           {
+            "name": "Maksim Paskotši",
+            "pos": "DF",
+            "start": 1,
+            "shots": 3,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.33,
+            "sot90": 0,
+            "fouls90": 0.87,
+            "tackles90": 1.96,
+            "mins": 828
+          },
+          {
             "name": "Tiago Araújo",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 18,
             "goals": 2,
             "assists": 7,
@@ -4003,35 +4047,9 @@
             "mins": 1303
           },
           {
-            "name": "Mathias Delorge-Knieper",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 11,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.99,
-            "sot90": 0.27,
-            "fouls90": 0.72,
-            "tackles90": 2.71,
-            "mins": 995
-          },
-          {
-            "name": "Momodou Sonko",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 33,
-            "goals": 3,
-            "assists": 2,
-            "shots90": 2.38,
-            "sot90": 1.08,
-            "fouls90": 0.22,
-            "tackles90": 1.8,
-            "mins": 1250
-          },
-          {
             "name": "Leo Da Silva Lopes",
             "pos": "MF",
-            "start": 0.72,
+            "start": 1,
             "shots": 5,
             "goals": 0,
             "assists": 0,
@@ -4042,9 +4060,87 @@
             "mins": 963
           },
           {
+            "name": "Matisse Samoise",
+            "pos": "MF",
+            "start": 1,
+            "shots": 2,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.83,
+            "sot90": 0,
+            "fouls90": 1.66,
+            "tackles90": 3.32,
+            "mins": 217
+          },
+          {
+            "name": "Mathias Delorge-Knieper",
+            "pos": "MF",
+            "start": 1,
+            "shots": 11,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.99,
+            "sot90": 0.27,
+            "fouls90": 0.72,
+            "tackles90": 2.71,
+            "mins": 995
+          },
+          {
+            "name": "Aime Omgba",
+            "pos": "MF",
+            "start": 1,
+            "shots": 4,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 1.49,
+            "sot90": 1.12,
+            "fouls90": 1.49,
+            "tackles90": 2.98,
+            "mins": 242
+          },
+          {
+            "name": "Momodou Sonko",
+            "pos": "FW",
+            "start": 1,
+            "shots": 33,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 2.38,
+            "sot90": 1.08,
+            "fouls90": 0.22,
+            "tackles90": 1.8,
+            "mins": 1250
+          },
+          {
+            "name": "Hyllarion Goore",
+            "pos": "FW",
+            "start": 1,
+            "shots": 9,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.48,
+            "sot90": 0.66,
+            "fouls90": 1.15,
+            "tackles90": 2.3,
+            "mins": 547
+          },
+          {
+            "name": "Josué Yamir Vergara Ortega",
+            "pos": "FW",
+            "start": 1,
+            "shots": 37,
+            "goals": 6,
+            "assists": 0,
+            "shots90": 3.86,
+            "sot90": 1.67,
+            "fouls90": 0.94,
+            "tackles90": 0.42,
+            "mins": 863
+          },
+          {
             "name": "Christian Burgess",
             "pos": "DF",
-            "start": 0.65,
+            "start": 0.12,
             "shots": 2,
             "goals": 1,
             "assists": 0,
@@ -4057,7 +4153,7 @@
           {
             "name": "Matties Volckaert",
             "pos": "DF",
-            "start": 0.65,
+            "start": 0.12,
             "shots": 9,
             "goals": 1,
             "assists": 2,
@@ -4068,35 +4164,9 @@
             "mins": 868
           },
           {
-            "name": "Josué Yamir Vergara Ortega",
-            "pos": "FW",
-            "start": 0.65,
-            "shots": 37,
-            "goals": 6,
-            "assists": 0,
-            "shots90": 3.86,
-            "sot90": 1.67,
-            "fouls90": 0.94,
-            "tackles90": 0.42,
-            "mins": 863
-          },
-          {
-            "name": "Maksim Paskotši",
-            "pos": "DF",
-            "start": 0.58,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.33,
-            "sot90": 0,
-            "fouls90": 0.87,
-            "tackles90": 1.96,
-            "mins": 828
-          },
-          {
             "name": "Abdelkahar Kadri",
             "pos": "MF",
-            "start": 0.58,
+            "start": 0.12,
             "shots": 8,
             "goals": 2,
             "assists": 0,
@@ -4107,22 +4177,9 @@
             "mins": 553
           },
           {
-            "name": "Mouhamed Ngom",
-            "pos": "DF",
-            "start": 0.52,
-            "shots": 7,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.11,
-            "sot90": 0,
-            "fouls90": 2.06,
-            "tackles90": 2.22,
-            "mins": 567
-          },
-          {
             "name": "Tibe De Vlieger",
             "pos": "MF",
-            "start": 0.45,
+            "start": 0.12,
             "shots": 5,
             "goals": 1,
             "assists": 2,
@@ -4133,35 +4190,18 @@
             "mins": 632
           },
           {
-            "name": "Hyllarion Goore",
+            "name": "El Hadji Seck",
             "pos": "FW",
-            "start": 0.45,
-            "shots": 9,
-            "goals": 0,
+            "start": 0.12,
+            "shots": 6,
+            "goals": 1,
             "assists": 0,
-            "shots90": 1.48,
-            "sot90": 0.66,
-            "fouls90": 1.15,
-            "tackles90": 2.3,
-            "mins": 547
-          },
-          {
-            "name": "Ibrahima Cisse",
-            "pos": "FW",
-            "start": 0.38,
-            "shots": 8,
-            "goals": 4,
-            "assists": 0,
-            "shots90": 1.83,
-            "sot90": 1.37,
-            "fouls90": 2.74,
-            "tackles90": 0.69,
-            "mins": 394
+            "mins": 171
           },
           {
             "name": "Michel-Ange Balikwisha",
             "pos": "FW",
-            "start": 0.32,
+            "start": 0.12,
             "shots": 1,
             "goals": 1,
             "assists": 0,
@@ -4172,33 +4212,20 @@
             "mins": 361
           },
           {
-            "name": "Matisse Samoise",
-            "pos": "MF",
-            "start": 0.25,
-            "shots": 2,
+            "name": "Max Dean",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 12,
             "goals": 0,
             "assists": 1,
-            "shots90": 0.83,
-            "sot90": 0,
-            "fouls90": 1.66,
-            "tackles90": 3.32,
-            "mins": 217
-          },
-          {
-            "name": "Kyrell Wilson",
-            "pos": "FW",
-            "start": 0.25,
-            "shots": 4,
-            "goals": 0,
-            "assists": 0,
-            "mins": 168
+            "mins": 166
           }
         ],
         "away": [
           {
             "name": "Taishi Nozawa",
             "pos": "GK",
-            "start": 0.9,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 1,
@@ -4209,22 +4236,9 @@
             "mins": 1350
           },
           {
-            "name": "Yuto Tsunashima",
-            "pos": "MF",
-            "start": 0.78,
-            "shots": 5,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.46,
-            "sot90": 0,
-            "fouls90": 1.66,
-            "tackles90": 1.57,
-            "mins": 977
-          },
-          {
             "name": "Álvaro Cortés",
             "pos": "DF",
-            "start": 0.72,
+            "start": 1,
             "shots": 8,
             "goals": 0,
             "assists": 0,
@@ -4237,7 +4251,7 @@
           {
             "name": "Semm Renders",
             "pos": "DF",
-            "start": 0.72,
+            "start": 1,
             "shots": 2,
             "goals": 0,
             "assists": 1,
@@ -4248,48 +4262,48 @@
             "mins": 759
           },
           {
-            "name": "Arthur Vermeeren",
-            "pos": "MF",
-            "start": 0.72,
-            "shots": 6,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.6,
-            "sot90": 0.2,
-            "fouls90": 1.3,
-            "tackles90": 1.5,
-            "mins": 900
-          },
-          {
-            "name": "Ibrahim Salah",
-            "pos": "FW",
-            "start": 0.72,
-            "shots": 25,
-            "goals": 2,
-            "assists": 1,
-            "shots90": 2.65,
-            "sot90": 0.74,
-            "fouls90": 0.74,
-            "tackles90": 1.48,
-            "mins": 849
-          },
-          {
-            "name": "Rein Van Helden",
+            "name": "Aaron Ibrahim",
             "pos": "DF",
-            "start": 0.65,
-            "shots": 6,
-            "goals": 2,
+            "start": 1,
+            "shots": 2,
+            "goals": 0,
             "assists": 0,
-            "shots90": 0.64,
-            "sot90": 0.21,
-            "fouls90": 1.07,
-            "tackles90": 2.24,
-            "mins": 842
+            "shots90": 0.91,
+            "sot90": 0,
+            "fouls90": 0.46,
+            "tackles90": 4.11,
+            "mins": 197
+          },
+          {
+            "name": "Mauricio Benitez",
+            "pos": "MF",
+            "start": 1,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.36,
+            "sot90": 0.27,
+            "fouls90": 0.82,
+            "tackles90": 4.09,
+            "mins": 330
+          },
+          {
+            "name": "Yuto Tsunashima",
+            "pos": "MF",
+            "start": 1,
+            "shots": 5,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0.46,
+            "sot90": 0,
+            "fouls90": 1.66,
+            "tackles90": 1.57,
+            "mins": 977
           },
           {
             "name": "Bahmed Deuff",
             "pos": "MF",
-            "start": 0.65,
+            "start": 1,
             "shots": 23,
             "goals": 0,
             "assists": 1,
@@ -4300,61 +4314,9 @@
             "mins": 707
           },
           {
-            "name": "Modibo Fofana",
-            "pos": "MF",
-            "start": 0.65,
-            "shots": 13,
-            "goals": 3,
-            "assists": 0,
-            "shots90": 1.48,
-            "sot90": 0.57,
-            "fouls90": 1.14,
-            "tackles90": 2.51,
-            "mins": 790
-          },
-          {
-            "name": "Thibo Somers",
-            "pos": "FW",
-            "start": 0.65,
-            "shots": 10,
-            "goals": 1,
-            "assists": 2,
-            "shots90": 1.24,
-            "sot90": 0.87,
-            "fouls90": 0.87,
-            "tackles90": 1.49,
-            "mins": 726
-          },
-          {
-            "name": "Michael Frey",
-            "pos": "FW",
-            "start": 0.58,
-            "shots": 29,
-            "goals": 5,
-            "assists": 1,
-            "shots90": 3.25,
-            "sot90": 1.12,
-            "fouls90": 1.8,
-            "tackles90": 0.9,
-            "mins": 802
-          },
-          {
-            "name": "Snayder Porozo",
-            "pos": "MF",
-            "start": 0.52,
-            "shots": 21,
-            "goals": 4,
-            "assists": 0,
-            "shots90": 2.96,
-            "sot90": 0.99,
-            "fouls90": 2.12,
-            "tackles90": 0.42,
-            "mins": 638
-          },
-          {
             "name": "Xander Dierckx",
             "pos": "MF",
-            "start": 0.52,
+            "start": 1,
             "shots": 1,
             "goals": 0,
             "assists": 1,
@@ -4365,22 +4327,22 @@
             "mins": 587
           },
           {
-            "name": "Daam Foulon",
-            "pos": "DF",
-            "start": 0.45,
-            "shots": 2,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.36,
-            "sot90": 0.18,
-            "fouls90": 1.97,
-            "tackles90": 2.69,
-            "mins": 502
+            "name": "Thibo Somers",
+            "pos": "FW",
+            "start": 1,
+            "shots": 10,
+            "goals": 1,
+            "assists": 2,
+            "shots90": 1.24,
+            "sot90": 0.87,
+            "fouls90": 0.87,
+            "tackles90": 1.49,
+            "mins": 726
           },
           {
             "name": "Carlos Daniel Mejia Klinger",
             "pos": "FW",
-            "start": 0.45,
+            "start": 1,
             "shots": 12,
             "goals": 0,
             "assists": 1,
@@ -4391,9 +4353,22 @@
             "mins": 599
           },
           {
+            "name": "Luis Narh",
+            "pos": "FW",
+            "start": 1,
+            "shots": 8,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 2.69,
+            "sot90": 2.01,
+            "fouls90": 4.03,
+            "tackles90": 2.01,
+            "mins": 268
+          },
+          {
             "name": "Maxime Busi",
             "pos": "DF",
-            "start": 0.32,
+            "start": 0.12,
             "shots": 0,
             "goals": 0,
             "assists": 1,
@@ -4404,9 +4379,22 @@
             "mins": 407
           },
           {
+            "name": "Rein Van Helden",
+            "pos": "DF",
+            "start": 0.12,
+            "shots": 6,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 0.64,
+            "sot90": 0.21,
+            "fouls90": 1.07,
+            "tackles90": 2.24,
+            "mins": 842
+          },
+          {
             "name": "Eran Tuypens",
             "pos": "DF",
-            "start": 0.32,
+            "start": 0.12,
             "shots": 3,
             "goals": 1,
             "assists": 1,
@@ -4417,17 +4405,56 @@
             "mins": 307
           },
           {
-            "name": "Luca Schelfhout",
-            "pos": "DF",
-            "start": 0.32,
-            "shots": 3,
+            "name": "Christopher Scott",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 13,
             "goals": 0,
+            "assists": 1,
+            "shots90": 2.14,
+            "sot90": 0.49,
+            "fouls90": 1.81,
+            "tackles90": 1.31,
+            "mins": 548
+          },
+          {
+            "name": "Arthur Vermeeren",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 6,
+            "goals": 1,
             "assists": 0,
-            "shots90": 0.75,
-            "sot90": 0.25,
-            "fouls90": 2.26,
-            "tackles90": 5.28,
-            "mins": 358
+            "shots90": 0.6,
+            "sot90": 0.2,
+            "fouls90": 1.3,
+            "tackles90": 1.5,
+            "mins": 900
+          },
+          {
+            "name": "Snayder Porozo",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 21,
+            "goals": 4,
+            "assists": 0,
+            "shots90": 2.96,
+            "sot90": 0.99,
+            "fouls90": 2.12,
+            "tackles90": 0.42,
+            "mins": 638
+          },
+          {
+            "name": "Modibo Fofana",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 13,
+            "goals": 3,
+            "assists": 0,
+            "shots90": 1.48,
+            "sot90": 0.57,
+            "fouls90": 1.14,
+            "tackles90": 2.51,
+            "mins": 790
           }
         ]
       },
