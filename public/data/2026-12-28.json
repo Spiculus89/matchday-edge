@@ -1,0 +1,665 @@
+{
+  "date": "2026-12-28",
+  "updated": "2026-12-27T14:45:51.399Z",
+  "updateNote": "Automatic fallback from Pinnacle odds; the research run adds form, news and lineups.",
+  "skeleton": true,
+  "matches": [
+    {
+      "id": "mar-bra",
+      "competition": "Liga Portugal (Portugal)",
+      "kickoff": "2026-12-28T18:00:00.000Z",
+      "home": {
+        "name": "Maritimo Madeira",
+        "short": "Maritimo Madeira"
+      },
+      "away": {
+        "name": "SC Braga",
+        "short": "Braga"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 5.21,
+        "d": 3.94,
+        "a": 1.649,
+        "ou": {
+          "0.5": [
+            1.056,
+            11.4
+          ],
+          "1.5": [
+            1.293,
+            3.61
+          ],
+          "2.5": [
+            1.892,
+            1.961
+          ],
+          "3.5": [
+            3.18,
+            1.359
+          ],
+          "4.5": [
+            6.39,
+            1.122
+          ]
+        },
+        "btts": [
+          1.892,
+          1.925
+        ],
+        "ou1h": {
+          "0.5": [
+            1.363,
+            3.07
+          ],
+          "1.5": [
+            2.82,
+            1.418
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.21,
+            4.2
+          ],
+          "1.5": [
+            2.06,
+            1.73
+          ],
+          "2.5": [
+            4.6,
+            1.19
+          ]
+        },
+        "ah": [
+          {
+            "line": 0.5,
+            "home": 2.31,
+            "away": 1.653
+          },
+          {
+            "line": 1,
+            "home": 1.724,
+            "away": 2.18
+          },
+          {
+            "line": 1.5,
+            "home": 1.429,
+            "away": 2.89
+          }
+        ],
+        "corners": {
+          "7.5": [
+            1.452,
+            2.58
+          ],
+          "8.5": [
+            1.819,
+            1.97
+          ],
+          "9.5": [
+            2.22,
+            1.613
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-27 14:45 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 4.85,
+          "d": 4.2,
+          "a": 1.65,
+          "ou": {
+            "0.5": [
+              1.02,
+              11.9
+            ],
+            "1.5": [
+              1.26,
+              3.73
+            ],
+            "2.5": [
+              1.85,
+              1.93
+            ],
+            "3.5": [
+              3.22,
+              1.33
+            ],
+            "4.5": [
+              6.4,
+              1.1
+            ],
+            "5.5": [
+              14,
+              1.01
+            ]
+          },
+          "btts": [
+            1.88,
+            1.91
+          ],
+          "ou1h": {
+            "0.5": [
+              1.38,
+              3
+            ],
+            "1.5": [
+              2.84,
+              1.41
+            ],
+            "2.5": [
+              7.8,
+              1.07
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.21,
+              4.2
+            ],
+            "1.5": [
+              2.06,
+              1.73
+            ],
+            "2.5": [
+              4.6,
+              1.19
+            ]
+          },
+          "text": "1X2 4.85/4.2/1.65, O/U 2.5 1.85/1.93"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-27 14:45 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Maritimo, Sp Braga: last 14 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 1,
+          "ga": 2.07,
+          "games": 14
+        },
+        "away": {
+          "gf": 1.45,
+          "ga": 1.3,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1,
+          "ga": 2.07,
+          "corners": 4.59,
+          "fouls": 15.36,
+          "shots": 11.57,
+          "sot": 3.5
+        },
+        "away": {
+          "gf": 1.47,
+          "ga": 1.27,
+          "corners": 4.47,
+          "fouls": 13.45,
+          "shots": 13.5,
+          "sot": 4
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2.71,
+          "redsPg": 0.07
+        },
+        "away": {
+          "yellowsPg": 2.35,
+          "redsPg": 0.1
+        }
+      }
+    },
+    {
+      "id": "gil-aro",
+      "competition": "Liga Portugal (Portugal)",
+      "kickoff": "2026-12-28T18:45:00.000Z",
+      "home": {
+        "name": "Gil Vicente Barcelos",
+        "short": "Gil Vicente"
+      },
+      "away": {
+        "name": "FC Arouca",
+        "short": "Arouca"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 2.09,
+        "d": 3.31,
+        "a": 3.73,
+        "ou": {
+          "0.5": [
+            1.074,
+            9.36
+          ],
+          "1.5": [
+            1.354,
+            3.21
+          ],
+          "2.5": [
+            2.14,
+            1.74
+          ],
+          "3.5": [
+            3.8,
+            1.269
+          ]
+        },
+        "btts": [
+          1.884,
+          1.934
+        ],
+        "ou1h": {
+          "0.5": [
+            1.421,
+            2.81
+          ],
+          "1.5": [
+            3.13,
+            1.352
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.26,
+            3.72
+          ],
+          "1.5": [
+            2.28,
+            1.6
+          ],
+          "2.5": [
+            5.5,
+            1.14
+          ]
+        },
+        "ah": [
+          {
+            "line": -0.5,
+            "home": 2.1,
+            "away": 1.781
+          },
+          {
+            "line": 0,
+            "home": 1.497,
+            "away": 2.7
+          }
+        ],
+        "corners": {
+          "8.5": [
+            1.621,
+            2.22
+          ],
+          "9.5": [
+            2.03,
+            1.751
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-27 14:45 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 2.15,
+          "d": 3.25,
+          "a": 3.6,
+          "ou": {
+            "0.5": [
+              1.04,
+              9.9
+            ],
+            "1.5": [
+              1.34,
+              3.21
+            ],
+            "2.5": [
+              2.06,
+              1.74
+            ],
+            "3.5": [
+              3.8,
+              1.25
+            ],
+            "4.5": [
+              8.05,
+              1.06
+            ]
+          },
+          "btts": [
+            1.9,
+            1.86
+          ],
+          "ou1h": {
+            "0.5": [
+              1.43,
+              2.76
+            ],
+            "1.5": [
+              3.13,
+              1.35
+            ],
+            "2.5": [
+              9.15,
+              1.04
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.26,
+              3.72
+            ],
+            "1.5": [
+              2.28,
+              1.6
+            ],
+            "2.5": [
+              5.5,
+              1.14
+            ]
+          },
+          "text": "1X2 2.15/3.25/3.6, O/U 2.5 2.06/1.74"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-27 14:45 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Gil Vicente, Arouca: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 0.9,
+          "ga": 1.1,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.35,
+          "ga": 0.95,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 1,
+          "ga": 0.93,
+          "corners": 5.73,
+          "fouls": 13.8,
+          "shots": 13.1,
+          "sot": 3.6
+        },
+        "away": {
+          "gf": 1.13,
+          "ga": 0.87,
+          "corners": 3.07,
+          "fouls": 12.05,
+          "shots": 11.95,
+          "sot": 3.8
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 2,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 2.75,
+          "redsPg": 0.1
+        }
+      }
+    },
+    {
+      "id": "por-nac",
+      "competition": "Liga Portugal (Portugal)",
+      "kickoff": "2026-12-28T20:45:00.000Z",
+      "home": {
+        "name": "FC Porto",
+        "short": "Porto"
+      },
+      "away": {
+        "name": "Nacional da Madeira",
+        "short": "Nacional da"
+      },
+      "context": "Pinnacle odds with automatic form, corners and cards from football-data.co.uk (last 20 league games); the research run adds team news and lineups.",
+      "odds": {
+        "h": 1.112,
+        "d": 9.93,
+        "a": 18.84,
+        "ou": {
+          "1.5": [
+            1.109,
+            6.56
+          ],
+          "2.5": [
+            1.343,
+            3.19
+          ],
+          "3.5": [
+            1.925,
+            1.909
+          ],
+          "4.5": [
+            3.07,
+            1.366
+          ],
+          "5.5": [
+            5.47,
+            1.145
+          ]
+        },
+        "btts": [
+          2.39,
+          1.578
+        ],
+        "ou1h": {
+          "0.5": [
+            1.183,
+            4.69
+          ],
+          "1.5": [
+            1.943,
+            1.847
+          ]
+        },
+        "ou2h": {
+          "0.5": [
+            1.09,
+            6.7
+          ],
+          "1.5": [
+            1.53,
+            2.41
+          ],
+          "2.5": [
+            2.73,
+            1.43
+          ]
+        },
+        "ah": [
+          {
+            "line": -3,
+            "home": 2.67,
+            "away": 1.485
+          },
+          {
+            "line": -2.5,
+            "home": 1.99,
+            "away": 1.869
+          },
+          {
+            "line": -2,
+            "home": 1.561,
+            "away": 2.46
+          }
+        ],
+        "corners": {
+          "9.5": [
+            1.49,
+            2.27
+          ],
+          "10.5": [
+            1.892,
+            1.826
+          ],
+          "11.5": [
+            2.35,
+            1.456
+          ]
+        },
+        "book": "Pinnacle via OddsPapi, 2026-12-27 14:45 UTC; lines Pinnacle lacks are AdmiralBet BA",
+        "local": {
+          "book": "AdmiralBet BA",
+          "h": 1.11,
+          "d": 9.55,
+          "a": 23,
+          "ou": {
+            "1.5": [
+              1.08,
+              7.2
+            ],
+            "2.5": [
+              1.33,
+              3.17
+            ],
+            "3.5": [
+              1.88,
+              1.87
+            ],
+            "4.5": [
+              3.02,
+              1.36
+            ],
+            "5.5": [
+              5.45,
+              1.14
+            ]
+          },
+          "btts": [
+            2.39,
+            1.53
+          ],
+          "ou1h": {
+            "0.5": [
+              1.2,
+              4.35
+            ],
+            "1.5": [
+              1.98,
+              1.76
+            ],
+            "2.5": [
+              4.25,
+              1.19
+            ]
+          },
+          "ou2h": {
+            "0.5": [
+              1.09,
+              6.7
+            ],
+            "1.5": [
+              1.53,
+              2.41
+            ],
+            "2.5": [
+              2.73,
+              1.43
+            ]
+          },
+          "text": "1X2 1.11/9.55/23, O/U 2.5 1.33/3.17"
+        }
+      },
+      "news": [],
+      "lineups": {
+        "status": "pending",
+        "home": {
+          "xi": []
+        },
+        "away": {
+          "xi": []
+        }
+      },
+      "sources": [
+        {
+          "title": "OddsPapi odds snapshot 2026-12-27 14:45 UTC",
+          "url": "https://oddspapi.io/"
+        },
+        {
+          "title": "football-data.co.uk results and match stats (Porto, Nacional: last 20 and 20 league games)",
+          "url": "https://www.football-data.co.uk/"
+        }
+      ],
+      "form20": {
+        "home": {
+          "gf": 2.25,
+          "ga": 0.8,
+          "games": 20
+        },
+        "away": {
+          "gf": 1.05,
+          "ga": 1.45,
+          "games": 20
+        }
+      },
+      "season": {
+        "home": {
+          "gf": 2.53,
+          "ga": 0.8,
+          "corners": 6.95,
+          "fouls": 14.1,
+          "shots": 16.25,
+          "sot": 6.2
+        },
+        "away": {
+          "gf": 1,
+          "ga": 1.67,
+          "corners": 3.65,
+          "fouls": 12.85,
+          "shots": 11.45,
+          "sot": 3.5
+        }
+      },
+      "teamStats": {
+        "home": {
+          "yellowsPg": 1.95,
+          "redsPg": 0.05
+        },
+        "away": {
+          "yellowsPg": 2.2,
+          "redsPg": 0.1
+        }
+      }
+    }
+  ]
+}
