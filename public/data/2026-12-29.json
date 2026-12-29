@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T18:51:09.817Z",
+  "updated": "2026-12-29T19:00:22.361Z",
   "updateNote": "Every Premier League, Championship, League One and League Two game tonight (user request), priced from Pinnacle, with form and season stats from football-data.co.uk; no previews or team news yet. New: Hidden gems, the side markets where the site's record beats its own numbers. No value bet.",
   "skeleton": true,
   "matches": [
@@ -11292,13 +11292,40 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
         "home": {
-          "xi": []
+          "formation": "3-4-2-1",
+          "xi": [
+            "Jake Eastwood",
+            "Liam Bennett",
+            "Zak Bradshaw",
+            "Callum Perry",
+            "Cathal Heffernan",
+            "Kelland Watts",
+            "Dominic Ball",
+            "Shane McLoughlin",
+            "Gassan Ahadme",
+            "Ben Knight",
+            "Raees Bangura-Williams"
+          ]
         },
         "away": {
-          "xi": []
-        }
+          "formation": "3-4-2-1",
+          "xi": [
+            "Tommy Simkin",
+            "Jamie Sterry",
+            "Jack Senior",
+            "James Husband",
+            "Matty Pearson",
+            "Sean Grehan",
+            "Robbie Gotts",
+            "Owen Bailey",
+            "Brandon Hanlan",
+            "Jordan Thomas",
+            "Alfie May"
+          ]
+        },
+        "source": "ESPN confirmed lineups, read 19:00 UTC"
       },
       "sources": [
         {
@@ -11308,6 +11335,10 @@
         {
           "title": "football-data.co.uk results and match stats (Cambridge, Doncaster: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401880033"
         }
       ],
       "form20": {
