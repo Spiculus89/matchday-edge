@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T19:09:14.057Z",
+  "updated": "2026-12-29T19:11:16.799Z",
   "updateNote": "Every Premier League, Championship, League One and League Two game tonight (user request), priced from Pinnacle, with form and season stats from football-data.co.uk; no previews or team news yet. New: Hidden gems, the side markets where the site's record beats its own numbers. No value bet.",
   "skeleton": true,
   "matches": [
@@ -16989,12 +16989,37 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
+        "source": "ToffeeWeb confirmed team line-ups (both XIs) and CityXtra (City XI), read 19:13 UTC",
         "home": {
-          "xi": []
+          "xi": [
+            "Jordan Pickford",
+            "Jake O'Brien",
+            "James Tarkowski",
+            "Jarrad Branthwaite",
+            "Vitaliy Mykolenko",
+            "Harrison Armstrong",
+            "James Garner",
+            "Kiernan Dewsbury-Hall",
+            "Carlos Alcaraz",
+            "Tyrique George",
+            "Brennan Johnson"
+          ]
         },
         "away": {
-          "xi": []
+          "xi": [
+            "Gerónimo Rulli",
+            "Matheus Nunes",
+            "Rúben Dias",
+            "Marc Guéhi",
+            "Nico O'Reilly",
+            "Elliot Anderson",
+            "Ayyoub Bouaddi",
+            "Antoine Semenyo",
+            "Rayan Cherki",
+            "Jérémy Doku",
+            "Erling Haaland"
+          ]
         }
       },
       "sources": [
@@ -17057,7 +17082,7 @@
           {
             "name": "Jordan Pickford",
             "pos": "GK",
-            "start": 0.9,
+            "start": 1,
             "shots": 0,
             "goals": 0,
             "assists": 0,
@@ -17068,9 +17093,22 @@
             "mins": 1530
           },
           {
+            "name": "James Tarkowski",
+            "pos": "DF",
+            "start": 1,
+            "shots": 6,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.45,
+            "sot90": 0.15,
+            "fouls90": 0.67,
+            "tackles90": 1.56,
+            "mins": 1210
+          },
+          {
             "name": "Vitaliy Mykolenko",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 6,
             "goals": 0,
             "assists": 1,
@@ -17081,9 +17119,22 @@
             "mins": 1418
           },
           {
+            "name": "Jake O'Brien",
+            "pos": "DF",
+            "start": 1,
+            "shots": 5,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 0.78,
+            "sot90": 0.62,
+            "fouls90": 0.78,
+            "tackles90": 1.25,
+            "mins": 577
+          },
+          {
             "name": "Jarrad Branthwaite",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 11,
             "goals": 0,
             "assists": 0,
@@ -17096,7 +17147,7 @@
           {
             "name": "Kiernan Dewsbury-Hall",
             "pos": "MF",
-            "start": 0.9,
+            "start": 1,
             "shots": 41,
             "goals": 4,
             "assists": 1,
@@ -17109,7 +17160,7 @@
           {
             "name": "James Garner",
             "pos": "MF",
-            "start": 0.9,
+            "start": 1,
             "shots": 17,
             "goals": 0,
             "assists": 1,
@@ -17120,48 +17171,18 @@
             "mins": 1315
           },
           {
-            "name": "Thierno Barry",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 50,
-            "goals": 7,
-            "assists": 2,
-            "shots90": 3.15,
-            "sot90": 1.07,
-            "fouls90": 1.26,
-            "tackles90": 0.19,
-            "mins": 1428
-          },
-          {
-            "name": "James Tarkowski",
-            "pos": "DF",
-            "start": 0.87,
-            "shots": 6,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 0.45,
-            "sot90": 0.15,
-            "fouls90": 0.67,
-            "tackles90": 1.56,
-            "mins": 1210
-          },
-          {
-            "name": "Merlin Röhl",
+            "name": "Charly Alcaraz",
             "pos": "MF",
-            "start": 0.81,
-            "shots": 4,
+            "start": 1,
+            "shots": 8,
             "goals": 0,
-            "assists": 1,
-            "shots90": 0.35,
-            "sot90": 0.18,
-            "fouls90": 0.97,
-            "tackles90": 2.03,
-            "mins": 1020
+            "assists": 0,
+            "mins": 63
           },
           {
             "name": "Harrison Armstrong",
             "pos": "MF",
-            "start": 0.76,
+            "start": 1,
             "shots": 15,
             "goals": 1,
             "assists": 1,
@@ -17172,9 +17193,22 @@
             "mins": 1159
           },
           {
+            "name": "Brennan Johnson",
+            "pos": "FW",
+            "start": 1,
+            "shots": 8,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.6,
+            "sot90": 0.4,
+            "fouls90": 2.2,
+            "tackles90": 1.6,
+            "mins": 449
+          },
+          {
             "name": "Tyrique George",
             "pos": "FW",
-            "start": 0.58,
+            "start": 1,
             "shots": 21,
             "goals": 1,
             "assists": 0,
@@ -17185,61 +17219,9 @@
             "mins": 869
           },
           {
-            "name": "Jack Grealish",
-            "pos": "MF",
-            "start": 0.52,
-            "shots": 10,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1.11,
-            "sot90": 0.22,
-            "fouls90": 0.89,
-            "tackles90": 1,
-            "mins": 811
-          },
-          {
-            "name": "Hayden Hackney",
-            "pos": "MF",
-            "start": 0.46,
-            "shots": 7,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 1.02,
-            "sot90": 0.29,
-            "fouls90": 1.46,
-            "tackles90": 1.9,
-            "mins": 615
-          },
-          {
-            "name": "Tyler Dibling",
-            "pos": "FW",
-            "start": 0.4,
-            "shots": 12,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 2.35,
-            "sot90": 0.59,
-            "fouls90": 1.18,
-            "tackles90": 1.76,
-            "mins": 459
-          },
-          {
-            "name": "Jake O'Brien",
-            "pos": "DF",
-            "start": 0.34,
-            "shots": 5,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 0.78,
-            "sot90": 0.62,
-            "fouls90": 0.78,
-            "tackles90": 1.25,
-            "mins": 577
-          },
-          {
             "name": "Ainsley Maitland-Niles",
             "pos": "MF",
-            "start": 0.34,
+            "start": 0.12,
             "shots": 2,
             "goals": 1,
             "assists": 1,
@@ -17250,37 +17232,63 @@
             "mins": 377
           },
           {
-            "name": "Brennan Johnson",
-            "pos": "FW",
-            "start": 0.34,
-            "shots": 8,
+            "name": "Hayden Hackney",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 7,
             "goals": 0,
+            "assists": 1,
+            "shots90": 1.02,
+            "sot90": 0.29,
+            "fouls90": 1.46,
+            "tackles90": 1.9,
+            "mins": 615
+          },
+          {
+            "name": "Merlin Röhl",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.35,
+            "sot90": 0.18,
+            "fouls90": 0.97,
+            "tackles90": 2.03,
+            "mins": 1020
+          },
+          {
+            "name": "Thierno Barry",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 50,
+            "goals": 7,
+            "assists": 2,
+            "shots90": 3.15,
+            "sot90": 1.07,
+            "fouls90": 1.26,
+            "tackles90": 0.19,
+            "mins": 1428
+          },
+          {
+            "name": "Tyler Dibling",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 12,
+            "goals": 1,
             "assists": 0,
-            "shots90": 1.6,
-            "sot90": 0.4,
-            "fouls90": 2.2,
-            "tackles90": 1.6,
-            "mins": 449
+            "shots90": 2.35,
+            "sot90": 0.59,
+            "fouls90": 1.18,
+            "tackles90": 1.76,
+            "mins": 459
           }
         ],
         "away": [
           {
-            "name": "Gianluigi Donnarumma",
-            "pos": "GK",
-            "start": 0.9,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0,
-            "mins": 1530
-          },
-          {
             "name": "Rúben Dias",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 7,
             "goals": 0,
             "assists": 0,
@@ -17293,7 +17301,7 @@
           {
             "name": "Marc Guéhi",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 3,
             "goals": 1,
             "assists": 1,
@@ -17304,9 +17312,22 @@
             "mins": 1350
           },
           {
+            "name": "Nico O'Reilly",
+            "pos": "DF",
+            "start": 1,
+            "shots": 10,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 1.53,
+            "sot90": 0.15,
+            "fouls90": 2.45,
+            "tackles90": 1.84,
+            "mins": 587
+          },
+          {
             "name": "Elliot Anderson",
             "pos": "MF",
-            "start": 0.9,
+            "start": 1,
             "shots": 17,
             "goals": 1,
             "assists": 2,
@@ -17317,101 +17338,9 @@
             "mins": 1396
           },
           {
-            "name": "Erling Haaland",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 62,
-            "goals": 16,
-            "assists": 1,
-            "pens": true,
-            "shots90": 3.67,
-            "sot90": 1.78,
-            "fouls90": 0.77,
-            "tackles90": 0.18,
-            "mins": 1520
-          },
-          {
-            "name": "Josko Gvardiol",
-            "pos": "DF",
-            "start": 0.81,
-            "shots": 14,
-            "goals": 1,
-            "assists": 6,
-            "shots90": 1.06,
-            "sot90": 0.3,
-            "fouls90": 1.52,
-            "tackles90": 1.82,
-            "mins": 1188
-          },
-          {
-            "name": "Enzo Fernández",
-            "pos": "MF",
-            "start": 0.81,
-            "shots": 23,
-            "goals": 3,
-            "assists": 1,
-            "shots90": 1.97,
-            "sot90": 0.51,
-            "fouls90": 1.54,
-            "tackles90": 1.03,
-            "mins": 1052
-          },
-          {
-            "name": "Abdukodir Khusanov",
-            "pos": "DF",
-            "start": 0.76,
-            "shots": 4,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.33,
-            "sot90": 0.16,
-            "fouls90": 0.99,
-            "tackles90": 2.47,
-            "mins": 1093
-          },
-          {
-            "name": "Iliman Ndiaye",
-            "pos": "FW",
-            "start": 0.76,
-            "shots": 27,
-            "goals": 1,
-            "assists": 3,
-            "shots90": 2.4,
-            "sot90": 0.8,
-            "fouls90": 0.62,
-            "tackles90": 0.98,
-            "mins": 1013
-          },
-          {
-            "name": "Jérémy Doku",
-            "pos": "FW",
-            "start": 0.64,
-            "shots": 17,
-            "goals": 2,
-            "assists": 3,
-            "shots90": 1.66,
-            "sot90": 0.59,
-            "fouls90": 0.59,
-            "tackles90": 0.98,
-            "mins": 920
-          },
-          {
-            "name": "Antoine Semenyo",
-            "pos": "FW",
-            "start": 0.58,
-            "shots": 21,
-            "goals": 2,
-            "assists": 3,
-            "shots90": 2.46,
-            "sot90": 1.06,
-            "fouls90": 1.64,
-            "tackles90": 1.06,
-            "mins": 767
-          },
-          {
             "name": "Rayan Cherki",
             "pos": "MF",
-            "start": 0.52,
+            "start": 1,
             "shots": 25,
             "goals": 5,
             "assists": 2,
@@ -17424,7 +17353,7 @@
           {
             "name": "Matheus Nunes",
             "pos": "MF",
-            "start": 0.52,
+            "start": 1,
             "shots": 1,
             "goals": 0,
             "assists": 0,
@@ -17437,7 +17366,7 @@
           {
             "name": "Ayyoub Bouaddi",
             "pos": "MF",
-            "start": 0.46,
+            "start": 1,
             "shots": 9,
             "goals": 0,
             "assists": 1,
@@ -17448,22 +17377,71 @@
             "mins": 656
           },
           {
-            "name": "Nico O'Reilly",
+            "name": "Erling Haaland",
+            "pos": "FW",
+            "start": 1,
+            "shots": 62,
+            "goals": 16,
+            "assists": 1,
+            "pens": true,
+            "shots90": 3.67,
+            "sot90": 1.78,
+            "fouls90": 0.77,
+            "tackles90": 0.18,
+            "mins": 1520
+          },
+          {
+            "name": "Antoine Semenyo",
+            "pos": "FW",
+            "start": 1,
+            "shots": 21,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 2.46,
+            "sot90": 1.06,
+            "fouls90": 1.64,
+            "tackles90": 1.06,
+            "mins": 767
+          },
+          {
+            "name": "Jérémy Doku",
+            "pos": "FW",
+            "start": 1,
+            "shots": 17,
+            "goals": 2,
+            "assists": 3,
+            "shots90": 1.66,
+            "sot90": 0.59,
+            "fouls90": 0.59,
+            "tackles90": 0.98,
+            "mins": 920
+          },
+          {
+            "name": "Josko Gvardiol",
             "pos": "DF",
-            "start": 0.4,
-            "shots": 10,
+            "start": 0.12,
+            "shots": 14,
+            "goals": 1,
+            "assists": 6,
+            "shots90": 1.06,
+            "sot90": 0.3,
+            "fouls90": 1.52,
+            "tackles90": 1.82,
+            "mins": 1188
+          },
+          {
+            "name": "Mateo Kovacic",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 2,
             "goals": 0,
-            "assists": 0,
-            "shots90": 1.53,
-            "sot90": 0.15,
-            "fouls90": 2.45,
-            "tackles90": 1.84,
-            "mins": 587
+            "assists": 1,
+            "mins": 175
           },
           {
             "name": "Phil Foden",
             "pos": "MF",
-            "start": 0.34,
+            "start": 0.12,
             "shots": 15,
             "goals": 1,
             "assists": 2,
@@ -17474,13 +17452,30 @@
             "mins": 499
           },
           {
-            "name": "Mateo Kovacic",
+            "name": "Enzo Fernández",
             "pos": "MF",
-            "start": 0.17,
-            "shots": 2,
-            "goals": 0,
+            "start": 0.12,
+            "shots": 23,
+            "goals": 3,
             "assists": 1,
-            "mins": 175
+            "shots90": 1.97,
+            "sot90": 0.51,
+            "fouls90": 1.54,
+            "tackles90": 1.03,
+            "mins": 1052
+          },
+          {
+            "name": "Iliman Ndiaye",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 27,
+            "goals": 1,
+            "assists": 3,
+            "shots90": 2.4,
+            "sot90": 0.8,
+            "fouls90": 0.62,
+            "tackles90": 0.98,
+            "mins": 1013
           }
         ]
       },
