@@ -1,13 +1,7 @@
 {
  "month": "2026-12",
- "used": 114,
+ "used": 115,
  "log": [
-  {
-   "t": "2026-12-12T19:42:09.839Z",
-   "path": "/odds-by-tournaments",
-   "status": 200,
-   "hdr": {}
-  },
   {
    "t": "2026-12-12T23:20:06.493Z",
    "path": "/odds-by-tournaments",
@@ -361,6 +355,12 @@
    "path": "/odds-by-tournaments",
    "status": 200,
    "hdr": {}
+  },
+  {
+   "t": "2026-12-29T13:29:41.151Z",
+   "path": "/odds-by-tournaments",
+   "status": 200,
+   "hdr": {}
   }
  ],
  "daily": {
@@ -389,13 +389,13 @@
   "2026-12-26": 6,
   "2026-12-27": 4,
   "2026-12-28": 2,
-  "2026-12-29": 3
+  "2026-12-29": 4
  },
  "lastFetch": {
-  "at": "2026-12-29T04:38:11.447Z",
-  "kind": "late",
-  "fixtures": 131,
-  "updated": 0,
+  "at": "2026-12-29T13:29:39.421Z",
+  "kind": "manual",
+  "fixtures": 155,
+  "updated": 6,
   "unmatched": [],
   "noTournament": []
  }
