@@ -53,6 +53,7 @@ This is what each scheduled run does. Each match follows the schema of the exist
 
 - Every probability is anchored to its own price: the model keeps 30% of its disagreement with the bookmaker (60% when an `adjust` carries team news the price hasn't caught). Re-scoring all graded legs showed the price alone predicted better than the unanchored model.
 - The best bet is now a **Value bet** and needs +1% after anchoring, so most days have few or none. Each game also shows its **most likely** outcome with fair odds (for accumulators), and every pick has **min odds** (skip below it; Meridian often pays 5–10% less than Pinnacle).
+- **Hidden gems (29 Dec, user request):** a page section listing the day's slip picks (55%+) in the side markets whose graded record beats the model's own chances by 5+ points over 30+ legs (`BetEngine.hiddenGems`, built from `results.json`; on 29 Dec BTTS and Most corners). It needs no data work: grading keeps it current, and a market drops out when its record falls back in line. Min odds use the model's chance.
 - Odds refreshes retire an `adjust` (moved to `adjustPriced`), because the new price contains the news. Set a new `adjust` only for news after the latest refresh in `public/data/odds/latest.json` (`fetched` times per bookmaker).
 
 ## Fallback day files

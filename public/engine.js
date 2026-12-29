@@ -734,6 +734,32 @@
     return { pre: pre, minute: t, score: [hg, ag], remainingXg: { home: rh, away: ra }, form: form, markets: mk, nextGoalTip: nextGoalTip, corners: corners, cards: cards, picks: picks, finished: !!st.finished };
   }
 
+  // Hidden gems (29 Dec 2026, user request): the day's slip picks in the side markets where the graded
+  // record has beaten the model's own chances (30+ graded legs, won at least 5 points more often than
+  // predicted). The edge comes from results, not from the model disagreeing with the price: on 29 Dec the
+  // model's raw disagreement only found Under 0.5 and Over 4.5 goals in every game, a shape bias the goals
+  // record (52% won against 65% predicted) argues against. A market drops out once its record falls back
+  // in line. Picks under 55% stay out; min odds use the model's chance, as everywhere else on the page.
+  var GEM_MARKET = { "Both teams to score": "BTTS", "Most corners": "Most corners", "Cards": "Cards", "Corners": "Corners", "Total goals": "Goals", "Anytime scorer": "Scorer" };
+  function hiddenGems(items, legs, max) {
+    var st = trackStats(legs), hot = {};
+    Object.keys(st).forEach(function (k) {
+      var s = st[k];
+      if (!s.sub && s.n >= 30 && (s.wins - s.sumP) / s.n >= 0.05) hot[k] = { n: s.n, won: s.hit, predicted: s.meanP, roi: s.roi, priced: s.staked };
+    });
+    var out = [];
+    (items || []).forEach(function (x) {
+      var rows = (x.analysis && x.analysis.picks && x.analysis.picks.slip) || [];
+      rows.forEach(function (s) {
+        var g = GEM_MARKET[s.market];
+        if (!g || !hot[g] || !(s.p >= 0.55)) return;
+        out.push({ game: x.game, id: x.id, market: s.market, pick: s.pick, p: s.p, odds: s.odds || null, fair: 1 / s.p, takeAt: takeAt(s.p, s.push), group: g });
+      });
+    });
+    out.sort(function (a, b) { return b.p - a.p; });
+    return { markets: hot, picks: out.slice(0, max || 8) };
+  }
+
   return { analyse: analyse, live: live, devig: devig, scoreMatrix: scoreMatrix, fair: fair, round: round,
-    setCalibration: setCalibration, trackStats: trackStats, calibInfo: calibInfo, parseProp: parseProp };
+    setCalibration: setCalibration, trackStats: trackStats, calibInfo: calibInfo, parseProp: parseProp, hiddenGems: hiddenGems };
 });

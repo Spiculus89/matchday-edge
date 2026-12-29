@@ -142,3 +142,19 @@ test("goals by half: the halves add up to the match and a first-half price moves
   const hi = E.analyse({ ...base, odds: { ...base.odds, ou1h: { "0.5": [1.25, 4.0] } } }).markets.halves;
   assert.ok(hi.share > H.share && hi.share <= 0.52); assert.match(hi.source, /price/);
 });
+
+test("hidden gems list only side markets whose graded record beats their predicted rate", () => {
+  const legs = [];
+  for (let i = 0; i < 40; i++) legs.push({ group: "Most corners", p: 0.65, won: i < 34 }); // 85% won vs 65% predicted
+  for (let i = 0; i < 40; i++) legs.push({ group: "BTTS", p: 0.65, won: i < 25 });         // 62.5% won: no gem
+  for (let i = 0; i < 10; i++) legs.push({ group: "Cards", p: 0.6, won: true });            // too few graded
+  const r = E.analyse(base);
+  const g = E.hiddenGems([{ game: "Home v Away", id: "t", analysis: r }], legs, 8);
+  assert.deepEqual(Object.keys(g.markets), ["Most corners"]);
+  for (const x of g.picks) {
+    assert.equal(x.group, "Most corners");
+    assert.ok(x.p >= 0.55);
+    assert.ok(x.takeAt >= 1 / x.p);
+  }
+  assert.equal(E.hiddenGems([], [], 8).picks.length, 0);
+});

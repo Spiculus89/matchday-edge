@@ -112,6 +112,24 @@
     return '<div class="section-title"><h2>Most likely results</h2><p>The safest single outcomes today, at fair prices. These are not value bets. Fair is the break-even price: below it you are paying the bookmaker\'s margin, which adds up fast in an accumulator.' +
       (items.length >= 4 ? " The top four together land " + pct(p4) + " of the time." : "") + '</p></div><div class="tablewrap"><table><thead><tr><th>Pick</th><th class="r">Chance</th><th class="r">Pinnacle</th><th class="r">Fair</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
   }
+  // Hidden gems (29 Dec, user request): side-market picks where the graded record beats the model's
+  // own chances. Selection lives in BetEngine.hiddenGems so the check script and tests use the same rule.
+  function gemsSection(items) {
+    var G = E.hiddenGems(items, RECORD && RECORD.legs, 8), keys = Object.keys(G.markets);
+    if (!keys.length || !G.picks.length) return "";
+    var why = keys.map(function (k) {
+      var s = G.markets[k];
+      return esc(k) + " won " + pct(s.won) + " against " + pct(s.predicted) + " predicted over " + s.n + " graded picks" +
+        (s.priced >= 30 && s.roi != null ? " (" + (s.roi >= 0 ? "+" : "") + (s.roi * 100).toFixed(1) + "% return at the prices taken)" : "");
+    }).join("; ");
+    var rows = G.picks.map(function (x) {
+      return '<tr><td><a class="market" href="#' + esc(x.id) + '">' + esc(x.game) + " · " + esc(x.market) + '</a><br><span class="pickname">' + esc(x.market === "Both teams to score" ? "Both teams to score: " + x.pick : x.pick) + '</span></td><td class="r num">' + pct(x.p) +
+        '</td><td class="r num">' + odd(x.odds) + '</td><td class="r num"><b>' + odd(x.takeAt) + "</b></td></tr>";
+    }).join("");
+    return '<div class="section-title"><h2>Hidden gems</h2><p>Side markets where the site\'s graded record has beaten its own numbers: ' + why +
+      ". The chance shown is the model's; in these markets the real hit rate has run higher. Back them only at the min odds or better (Most corners has no feed price, so check your bookmaker). A market drops out of this list once its record falls back in line.</p></div>" +
+      '<div class="tablewrap"><table><thead><tr><th>Pick</th><th class="r">Chance</th><th class="r">Pinnacle</th><th class="r">Min odds</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
+  }
   function tile(m, r) {
     var t = r.picks.top;
     var st = status(m);
@@ -475,6 +493,7 @@
       ? '<div class="section-title"><h2>Today at a glance</h2><p>' + esc(day.updateNote || "") + "</p></div>" +
         '<div class="slipgrid">' + results.map(function (x) { return tile(x.m, x.r); }).join("") + "</div>" +
         likelySection(results.filter(function (x) { return !x.m.result && new Date(x.m.kickoff).getTime() > Date.now() - 600e3; }).map(function (x) { return { game: (x.m.home.short || x.m.home.name) + " v " + (x.m.away.short || x.m.away.name), l: x.r.picks.likely }; })) +
+        gemsSection(results.filter(function (x) { return !x.m.result && new Date(x.m.kickoff).getTime() > Date.now() - 600e3; }).map(function (x) { return { game: (x.m.home.short || x.m.home.name) + " v " + (x.m.away.short || x.m.away.name), id: x.m.id, analysis: x.r }; })) +
         '<div class="section-title"><h2>' + esc(day.title || "Matches") + "</h2><p>" + plural(results.length, "match", "matches") + "</p></div>" +
         results.map(function (x) { return matchCard(x.m, x.r); }).join("")
       : '<p class="err" style="background:var(--warn-bg);color:var(--warn)">No matches on this day yet. The morning update adds them; pick another day above in the meantime.</p>';
