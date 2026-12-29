@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T19:04:25.271Z",
+  "updated": "2026-12-29T19:09:14.057Z",
   "updateNote": "Every Premier League, Championship, League One and League Two game tonight (user request), priced from Pinnacle, with form and season stats from football-data.co.uk; no previews or team news yet. New: Hidden gems, the side markets where the site's record beats its own numbers. No value bet.",
   "skeleton": true,
   "matches": [
@@ -15768,13 +15768,40 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
         "home": {
-          "xi": []
+          "formation": "3-4-2-1",
+          "xi": [
+            "Alfie Mcnally",
+            "Joey Grey",
+            "Harry Boyes",
+            "Mark Kitching",
+            "Zak Johnson",
+            "Zech Medley",
+            "Alex Hunt",
+            "Hiram Boateng",
+            "Josh Stones",
+            "Oliver Banks",
+            "Ollie Pearce"
+          ]
         },
         "away": {
-          "xi": []
-        }
+          "formation": "3-1-4-2",
+          "xi": [
+            "Jay Lynch",
+            "Lewis McCann",
+            "Danny Andrew",
+            "Rhys Bennett",
+            "Shaun Rooney",
+            "Conor Haughey",
+            "Crispin Mclean",
+            "Adam Murphy",
+            "Ched Evans",
+            "Ronan Coughlan",
+            "Mark Helm"
+          ]
+        },
+        "source": "ESPN confirmed lineups, read 19:09 UTC"
       },
       "sources": [
         {
@@ -15784,6 +15811,10 @@
         {
           "title": "football-data.co.uk results and match stats (York, Fleetwood Town: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401880677"
         }
       ],
       "form20": {
