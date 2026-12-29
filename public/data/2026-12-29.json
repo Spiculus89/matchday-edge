@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T19:18:43.791Z",
+  "updated": "2026-12-29T19:23:27.181Z",
   "updateNote": "Every Premier League, Championship, League One and League Two game tonight (user request), priced from Pinnacle, with form and season stats from football-data.co.uk; no previews or team news yet. New: Hidden gems, the side markets where the site's record beats its own numbers. No value bet.",
   "skeleton": true,
   "matches": [
@@ -16693,13 +16693,40 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
         "home": {
-          "xi": []
+          "formation": "4-2-3-1",
+          "xi": [
+            "Joel Pereira",
+            "Udoka Godwin-Malife",
+            "Paddy Lane",
+            "Liam Fraser",
+            "Paudie O'Conner",
+            "Jeriel Dorsett",
+            "Kyreece Lisbie",
+            "Lewis Wing",
+            "Jacob Brown",
+            "George Earthy",
+            "Charlie Savage"
+          ]
         },
         "away": {
-          "xi": []
-        }
+          "formation": "4-2-3-1",
+          "xi": [
+            "Alex Bass",
+            "James Dornelly",
+            "Harley Mills",
+            "Ben Woods",
+            "Josh Feeney",
+            "Lucca Mendonça",
+            "Bolu Shofowoke",
+            "Harrison Jones",
+            "Harry Leonard",
+            "Harry Ashfield",
+            "Owura Edwards"
+          ]
+        },
+        "source": "ESPN confirmed lineups, read 19:23 UTC"
       },
       "sources": [
         {
@@ -16709,6 +16736,10 @@
         {
           "title": "football-data.co.uk results and match stats (Reading, Peterboro: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401880026"
         }
       ],
       "form20": {
