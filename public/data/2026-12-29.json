@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T19:23:27.181Z",
+  "updated": "2026-12-29T20:00:32.971Z",
   "updateNote": "Every Premier League, Championship, League One and League Two game tonight (user request), priced from Pinnacle, with form and season stats from football-data.co.uk; no previews or team news yet. New: Hidden gems, the side markets where the site's record beats its own numbers. No value bet.",
   "skeleton": true,
   "matches": [
@@ -18397,13 +18397,40 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
         "home": {
-          "xi": []
+          "formation": "4-2-3-1",
+          "xi": [
+            "Anatoliy Trubin",
+            "Alexander Bah",
+            "Samuel Dahl",
+            "João Palhinha",
+            "Tomás Araújo",
+            "Clément Lenglet",
+            "Andreas Schjelderup",
+            "Fredrik Aursnes",
+            "Vangelis Pavlidis",
+            "Claudio Echeverri",
+            "Gianluca Prestianni"
+          ]
         },
         "away": {
-          "xi": []
-        }
+          "formation": "4-2-3-1",
+          "xi": [
+            "Kaique",
+            "Iván Fresneda",
+            "Maxi Araújo",
+            "Silas Andersen",
+            "Eduardo Felicíssimo",
+            "Gonçalo Inácio",
+            "Luis Guilherme",
+            "Sergi Altimira",
+            "Luis Suárez",
+            "Rodrigo Zalazar",
+            "Issa Doumbia"
+          ]
+        },
+        "source": "ESPN confirmed lineups, read 20:00 UTC"
       },
       "sources": [
         {
@@ -18417,6 +18444,10 @@
         {
           "title": "ESPN squad and season player stats (shots, on target, goals, assists, fouls, tackles, minutes)",
           "url": "https://www.espn.com/soccer/"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401885350"
         }
       ],
       "form20": {
@@ -18463,9 +18494,22 @@
         "source": "ESPN season stats",
         "home": [
           {
+            "name": "Anatoliy Trubin",
+            "pos": "GK",
+            "start": 1,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0,
+            "mins": 360
+          },
+          {
             "name": "Clément Lenglet",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 13,
             "goals": 1,
             "assists": 2,
@@ -18478,7 +18522,7 @@
           {
             "name": "Alexander Bah",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 15,
             "goals": 2,
             "assists": 2,
@@ -18491,7 +18535,7 @@
           {
             "name": "Samuel Dahl",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 8,
             "goals": 1,
             "assists": 0,
@@ -18504,7 +18548,7 @@
           {
             "name": "Tomás Araújo",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 8,
             "goals": 0,
             "assists": 1,
@@ -18515,9 +18559,48 @@
             "mins": 1196
           },
           {
+            "name": "Fredrik Aursnes",
+            "pos": "MF",
+            "start": 1,
+            "shots": 6,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.97,
+            "sot90": 0.48,
+            "fouls90": 1.45,
+            "tackles90": 0.81,
+            "mins": 558
+          },
+          {
+            "name": "João Palhinha",
+            "pos": "MF",
+            "start": 1,
+            "shots": 21,
+            "goals": 1,
+            "assists": 0,
+            "shots90": 1.82,
+            "sot90": 0.43,
+            "fouls90": 1.64,
+            "tackles90": 3.46,
+            "mins": 1040
+          },
+          {
+            "name": "Claudio Echeverri",
+            "pos": "MF",
+            "start": 1,
+            "shots": 14,
+            "goals": 3,
+            "assists": 3,
+            "shots90": 2.92,
+            "sot90": 1.46,
+            "fouls90": 1.46,
+            "tackles90": 0.63,
+            "mins": 432
+          },
+          {
             "name": "Vangelis Pavlidis",
             "pos": "FW",
-            "start": 0.9,
+            "start": 1,
             "shots": 52,
             "goals": 18,
             "assists": 5,
@@ -18529,74 +18612,9 @@
             "mins": 1247
           },
           {
-            "name": "Gianluca Prestianni",
-            "pos": "FW",
-            "start": 0.9,
-            "shots": 48,
-            "goals": 8,
-            "assists": 4,
-            "shots90": 3.43,
-            "sot90": 1.36,
-            "fouls90": 0.36,
-            "tackles90": 1.14,
-            "mins": 1261
-          },
-          {
-            "name": "Samuel Soares",
-            "pos": "GK",
-            "start": 0.78,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0.09,
-            "mins": 990
-          },
-          {
-            "name": "João Palhinha",
-            "pos": "MF",
-            "start": 0.78,
-            "shots": 21,
-            "goals": 1,
-            "assists": 0,
-            "shots90": 1.82,
-            "sot90": 0.43,
-            "fouls90": 1.64,
-            "tackles90": 3.46,
-            "mins": 1040
-          },
-          {
-            "name": "Rafa Silva",
-            "pos": "MF",
-            "start": 0.72,
-            "shots": 20,
-            "goals": 2,
-            "assists": 0,
-            "shots90": 2.37,
-            "sot90": 0.71,
-            "fouls90": 0.71,
-            "tackles90": 1.07,
-            "mins": 758
-          },
-          {
-            "name": "Georgiy Sudakov",
-            "pos": "MF",
-            "start": 0.65,
-            "shots": 15,
-            "goals": 2,
-            "assists": 0,
-            "shots90": 2.04,
-            "sot90": 0.54,
-            "fouls90": 1.63,
-            "tackles90": 1.36,
-            "mins": 661
-          },
-          {
             "name": "Andreas Schjelderup",
             "pos": "FW",
-            "start": 0.58,
+            "start": 1,
             "shots": 23,
             "goals": 2,
             "assists": 5,
@@ -18607,9 +18625,35 @@
             "mins": 770
           },
           {
+            "name": "Gianluca Prestianni",
+            "pos": "FW",
+            "start": 1,
+            "shots": 48,
+            "goals": 8,
+            "assists": 4,
+            "shots90": 3.43,
+            "sot90": 1.36,
+            "fouls90": 0.36,
+            "tackles90": 1.14,
+            "mins": 1261
+          },
+          {
+            "name": "Rafa Silva",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 20,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.37,
+            "sot90": 0.71,
+            "fouls90": 0.71,
+            "tackles90": 1.07,
+            "mins": 758
+          },
+          {
             "name": "Leandro Barreiro",
             "pos": "MF",
-            "start": 0.52,
+            "start": 0.12,
             "shots": 11,
             "goals": 2,
             "assists": 1,
@@ -18620,48 +18664,9 @@
             "mins": 547
           },
           {
-            "name": "Fredrik Aursnes",
-            "pos": "MF",
-            "start": 0.38,
-            "shots": 6,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 0.97,
-            "sot90": 0.48,
-            "fouls90": 1.45,
-            "tackles90": 0.81,
-            "mins": 558
-          },
-          {
-            "name": "Claudio Echeverri",
-            "pos": "MF",
-            "start": 0.38,
-            "shots": 14,
-            "goals": 3,
-            "assists": 3,
-            "shots90": 2.92,
-            "sot90": 1.46,
-            "fouls90": 1.46,
-            "tackles90": 0.63,
-            "mins": 432
-          },
-          {
-            "name": "Anatoliy Trubin",
-            "pos": "GK",
-            "start": 0.32,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0,
-            "mins": 360
-          },
-          {
             "name": "Enzo Barrenechea",
             "pos": "MF",
-            "start": 0.32,
+            "start": 0.12,
             "shots": 1,
             "goals": 0,
             "assists": 1,
@@ -18672,9 +18677,22 @@
             "mins": 259
           },
           {
+            "name": "Georgiy Sudakov",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 15,
+            "goals": 2,
+            "assists": 0,
+            "shots90": 2.04,
+            "sot90": 0.54,
+            "fouls90": 1.63,
+            "tackles90": 1.36,
+            "mins": 661
+          },
+          {
             "name": "Manu Silva",
             "pos": "MF",
-            "start": 0.05,
+            "start": 0.12,
             "shots": 2,
             "goals": 0,
             "assists": 1,
@@ -18683,7 +18701,7 @@
           {
             "name": "Jhon Durán",
             "pos": "FW",
-            "start": 0.05,
+            "start": 0.12,
             "shots": 10,
             "goals": 1,
             "assists": 0,
@@ -18692,9 +18710,22 @@
         ],
         "away": [
           {
+            "name": "Kaique",
+            "pos": "GK",
+            "start": 1,
+            "shots": 0,
+            "goals": 0,
+            "assists": 0,
+            "shots90": 0,
+            "sot90": 0,
+            "fouls90": 0,
+            "tackles90": 0.14,
+            "mins": 630
+          },
+          {
             "name": "Gonçalo Inácio",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 7,
             "goals": 2,
             "assists": 0,
@@ -18707,7 +18738,7 @@
           {
             "name": "Iván Fresneda",
             "pos": "DF",
-            "start": 0.9,
+            "start": 1,
             "shots": 11,
             "goals": 0,
             "assists": 4,
@@ -18718,22 +18749,9 @@
             "mins": 1184
           },
           {
-            "name": "Sergi Altimira",
-            "pos": "MF",
-            "start": 0.9,
-            "shots": 11,
-            "goals": 1,
-            "assists": 1,
-            "shots90": 0.74,
-            "sot90": 0.13,
-            "fouls90": 1.54,
-            "tackles90": 3.15,
-            "mins": 1342
-          },
-          {
             "name": "Maxi Araújo",
             "pos": "MF",
-            "start": 0.85,
+            "start": 1,
             "shots": 18,
             "goals": 2,
             "assists": 3,
@@ -18744,9 +18762,74 @@
             "mins": 1088
           },
           {
+            "name": "Rodrigo Zalazar",
+            "pos": "MF",
+            "start": 1,
+            "shots": 18,
+            "goals": 6,
+            "assists": 2,
+            "shots90": 2.15,
+            "sot90": 1.2,
+            "fouls90": 0.48,
+            "tackles90": 1.67,
+            "mins": 753
+          },
+          {
+            "name": "Sergi Altimira",
+            "pos": "MF",
+            "start": 1,
+            "shots": 11,
+            "goals": 1,
+            "assists": 1,
+            "shots90": 0.74,
+            "sot90": 0.13,
+            "fouls90": 1.54,
+            "tackles90": 3.15,
+            "mins": 1342
+          },
+          {
+            "name": "Silas Andersen",
+            "pos": "MF",
+            "start": 1,
+            "shots": 3,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.41,
+            "sot90": 0,
+            "fouls90": 2.21,
+            "tackles90": 2.21,
+            "mins": 652
+          },
+          {
+            "name": "Issa Doumbia",
+            "pos": "MF",
+            "start": 1,
+            "shots": 13,
+            "goals": 0,
+            "assists": 2,
+            "shots90": 1.23,
+            "sot90": 0,
+            "fouls90": 1.32,
+            "tackles90": 1.98,
+            "mins": 953
+          },
+          {
+            "name": "Eduardo Felicíssimo",
+            "pos": "MF",
+            "start": 1,
+            "shots": 1,
+            "goals": 0,
+            "assists": 1,
+            "shots90": 0.5,
+            "sot90": 0.5,
+            "fouls90": 0.5,
+            "tackles90": 1,
+            "mins": 180
+          },
+          {
             "name": "Luis Suárez",
             "pos": "FW",
-            "start": 0.85,
+            "start": 1,
             "shots": 45,
             "goals": 9,
             "assists": 2,
@@ -18758,113 +18841,9 @@
             "mins": 1073
           },
           {
-            "name": "Issa Doumbia",
-            "pos": "MF",
-            "start": 0.78,
-            "shots": 13,
-            "goals": 0,
-            "assists": 2,
-            "shots90": 1.23,
-            "sot90": 0,
-            "fouls90": 1.32,
-            "tackles90": 1.98,
-            "mins": 953
-          },
-          {
-            "name": "Geny Catamo",
-            "pos": "MF",
-            "start": 0.72,
-            "shots": 22,
-            "goals": 2,
-            "assists": 4,
-            "shots90": 2.39,
-            "sot90": 1.09,
-            "fouls90": 1.09,
-            "tackles90": 0.43,
-            "mins": 829
-          },
-          {
-            "name": "Flávio Gonçalves",
-            "pos": "FW",
-            "start": 0.72,
-            "shots": 17,
-            "goals": 3,
-            "assists": 1,
-            "shots90": 1.99,
-            "sot90": 0.94,
-            "fouls90": 0.82,
-            "tackles90": 1.99,
-            "mins": 769
-          },
-          {
-            "name": "Rui Silva",
-            "pos": "GK",
-            "start": 0.58,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0,
-            "mins": 720
-          },
-          {
-            "name": "Rodrigo Zalazar",
-            "pos": "MF",
-            "start": 0.58,
-            "shots": 18,
-            "goals": 6,
-            "assists": 2,
-            "shots90": 2.15,
-            "sot90": 1.2,
-            "fouls90": 0.48,
-            "tackles90": 1.67,
-            "mins": 753
-          },
-          {
-            "name": "Kaique",
-            "pos": "GK",
-            "start": 0.52,
-            "shots": 0,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0,
-            "sot90": 0,
-            "fouls90": 0,
-            "tackles90": 0.14,
-            "mins": 630
-          },
-          {
-            "name": "Silas Andersen",
-            "pos": "MF",
-            "start": 0.52,
-            "shots": 3,
-            "goals": 0,
-            "assists": 1,
-            "shots90": 0.41,
-            "sot90": 0,
-            "fouls90": 2.21,
-            "tackles90": 2.21,
-            "mins": 652
-          },
-          {
-            "name": "Eduardo Quaresma",
-            "pos": "DF",
-            "start": 0.45,
-            "shots": 2,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.33,
-            "sot90": 0,
-            "fouls90": 1.33,
-            "tackles90": 1.99,
-            "mins": 543
-          },
-          {
             "name": "Luis Guilherme",
             "pos": "FW",
-            "start": 0.45,
+            "start": 1,
             "shots": 13,
             "goals": 3,
             "assists": 1,
@@ -18875,22 +18854,53 @@
             "mins": 570
           },
           {
-            "name": "Zeno Debast",
-            "pos": "DF",
-            "start": 0.38,
-            "shots": 1,
-            "goals": 0,
+            "name": "Geny Catamo",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 22,
+            "goals": 2,
+            "assists": 4,
+            "shots90": 2.39,
+            "sot90": 1.09,
+            "fouls90": 1.09,
+            "tackles90": 0.43,
+            "mins": 829
+          },
+          {
+            "name": "Pedro Lima",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 10,
+            "goals": 1,
             "assists": 0,
-            "shots90": 0.23,
-            "sot90": 0.23,
-            "fouls90": 1.13,
-            "tackles90": 0.23,
-            "mins": 399
+            "mins": 127
+          },
+          {
+            "name": "João Simões",
+            "pos": "MF",
+            "start": 0.12,
+            "shots": 4,
+            "goals": 0,
+            "assists": 1,
+            "mins": 154
+          },
+          {
+            "name": "Fotis Ioannidis",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 21,
+            "goals": 3,
+            "assists": 2,
+            "shots90": 5.42,
+            "sot90": 2.32,
+            "fouls90": 1.55,
+            "tackles90": 0.77,
+            "mins": 349
           },
           {
             "name": "Nestory Irankunda",
             "pos": "FW",
-            "start": 0.38,
+            "start": 0.12,
             "shots": 13,
             "goals": 0,
             "assists": 1,
@@ -18901,30 +18911,17 @@
             "mins": 448
           },
           {
-            "name": "Ibrahima Ba",
-            "pos": "DF",
-            "start": 0.25,
-            "shots": 3,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 1,
-            "sot90": 0,
-            "fouls90": 0.33,
-            "tackles90": 1.66,
-            "mins": 271
-          },
-          {
-            "name": "Georgios Vagiannidis",
-            "pos": "DF",
-            "start": 0.25,
-            "shots": 2,
-            "goals": 0,
-            "assists": 0,
-            "shots90": 0.73,
-            "sot90": 0.36,
-            "fouls90": 2.54,
-            "tackles90": 0.73,
-            "mins": 248
+            "name": "Flávio Gonçalves",
+            "pos": "FW",
+            "start": 0.12,
+            "shots": 17,
+            "goals": 3,
+            "assists": 1,
+            "shots90": 1.99,
+            "sot90": 0.94,
+            "fouls90": 0.82,
+            "tackles90": 1.99,
+            "mins": 769
           }
         ]
       },
