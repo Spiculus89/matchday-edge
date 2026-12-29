@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T18:49:00.675Z",
+  "updated": "2026-12-29T18:51:09.817Z",
   "updateNote": "Every Premier League, Championship, League One and League Two game tonight (user request), priced from Pinnacle, with form and season stats from football-data.co.uk; no previews or team news yet. New: Hidden gems, the side markets where the site's record beats its own numbers. No value bet.",
   "skeleton": true,
   "matches": [
@@ -13027,13 +13027,40 @@
       },
       "news": [],
       "lineups": {
-        "status": "pending",
+        "status": "confirmed",
         "home": {
-          "xi": []
+          "formation": "3-1-4-2",
+          "xi": [
+            "Louie Moulden",
+            "Connor O'Brien",
+            "David Tutonda",
+            "Farrend Rawson",
+            "Devon Matthews",
+            "Joseph Anderson",
+            "Stefan Mols",
+            "Josh Woods",
+            "Tyler Walton",
+            "Charlie Caton",
+            "Ronan Darcy"
+          ]
         },
         "away": {
-          "xi": []
-        }
+          "formation": "4-4-2",
+          "xi": [
+            "Ted Cann",
+            "Denzel Hall",
+            "Kieran Ngwenya",
+            "Brandon Cover",
+            "Dominic Iorfa",
+            "Sonny Aljofree",
+            "Ossama Ashley",
+            "Jayce Fitzgerald",
+            "Paul Mullin",
+            "Joshua Austerfield",
+            "Jili Buyabu"
+          ]
+        },
+        "source": "ESPN confirmed lineups, read 18:51 UTC"
       },
       "sources": [
         {
@@ -13043,6 +13070,10 @@
         {
           "title": "football-data.co.uk results and match stats (Accrington, Rotherham: last 20 and 20 league games)",
           "url": "https://www.football-data.co.uk/"
+        },
+        {
+          "title": "ESPN match page (confirmed lineups)",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401880688"
         }
       ],
       "form20": {
